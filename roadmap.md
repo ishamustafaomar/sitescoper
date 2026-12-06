@@ -2,7 +2,7 @@
 
 ## Google Ads connection (Oct 23, 2026)
 - [x] DECIDED Oct 23: owner is not running paid ads.
-- [ ] Dec 6: owner can now run paid ads — plan first campaign (brief: Files ads/briefs/free_audit_launch.md). Goal (free audit) + audience (founders with no signups) + countries (English-speaking) decided; waiting on budget and Google Ads billing.
+- [ ] Dec 6: owner can now run paid ads — plan first campaign (brief: Files ads/briefs/free_audit_launch.md). Goal (free audit) + audience (founders with no signups) + countries (English-speaking) decided; budget (~$30/month) decided; next: research offer, then campaign type. Google Ads billing still inactive.
 - [ ] Uneed directory: free-queue rejection received Oct 22 (saturated category); advised skipping the $39.99 paid queue. Awaiting owner decision.
 
 ## First-party marketing attribution (Oct 17, 2026)
