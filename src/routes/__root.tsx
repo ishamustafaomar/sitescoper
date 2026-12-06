@@ -18,6 +18,7 @@ import { MarketingAttribution } from "@/components/MarketingAttribution";
 import { GoogleAdsTag } from "@/components/GoogleAdsTag";
 import { AbProvider } from "@/lib/ab";
 import { CookieConsent } from "@/components/CookieConsent";
+import { CONSENT_DEFAULTS } from "@/lib/consent-defaults";
 import NotFound from "@/pages/NotFound";
 import { reportLovableError } from "@/lib/lovable-error-reporting";
 import appCss from "../styles.css?url";
@@ -123,7 +124,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "manifest", href: "/sitescoper-v9.webmanifest" },
       { rel: "dns-prefetch", href: "https://tmdnoailedngafchtaxj.supabase.co" },
     ],
-    scripts: [{ type: "application/ld+json", children: JSON_LD }],
+    scripts: [{ children: CONSENT_DEFAULTS }, { type: "application/ld+json", children: JSON_LD }],
   }),
   shellComponent: RootShell,
   component: RootComponent,

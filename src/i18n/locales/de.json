@@ -91,10 +91,15 @@
   },
   "consent": {
     "title": "Wir respektieren deine Privatsphäre",
-    "body": "Wir verwenden notwendige Cookies, um dich angemeldet zu halten und dein kostenloses Analyse-Kontingent zu speichern. Mit deiner Zustimmung nutzen wir auch eine kleine Menge Analyse-Daten zur Produktverbesserung. Lies unsere <privacy>Datenschutzrichtlinie</privacy>.",
+    "body": "Wir zählen Besuche, ohne dich zu identifizieren. Mit deiner Analyse-Zustimmung messen wir auch Klicks. Werbe-Cookies messen Audits, Registrierungen und Käufe. Das hilft uns, die Website zu verbessern und Werbung zu messen. Lies unsere <privacy>Datenschutzrichtlinie</privacy>.",
     "accept": "Alle akzeptieren",
-    "essential": "Nur notwendige",
-    "manage": "Mehr erfahren"
+    "essential": "Alle ablehnen",
+    "manage": "Cookie-Einstellungen",
+    "necessary": "Notwendig — immer aktiv",
+    "analytics": "Analyse, bereitgestellt von Lovable",
+    "advertising": "Werbung, bereitgestellt von Google",
+    "save": "Auswahl speichern",
+    "gpc": "Das Datenschutzsignal deines Browsers blockiert optionales Tracking."
   },
   "account": {
     "title": "Kontoeinstellungen",
@@ -710,7 +715,7 @@
     "s4Title": "4. Ihre Rechte",
     "s4Body": "Sie haben das Recht, auf Ihre personenbezogenen Daten zuzugreifen, sie zu berichtigen, zu exportieren oder zu löschen.",
     "s5Title": "5. Cookies & lokaler Speicher",
-    "s5Body": "Wir verwenden Cookies und lokalen Browser-Speicher, um Sie angemeldet zu halten und Ihre Nutzung kostenloser Analysen vor der Registrierung zu verfolgen. Wir verwenden keine Werbe-Cookies von Drittanbietern.",
+    "s5Body": "Cookies und Browserspeicher dienen Anmeldung, kostenlosen Audits, Sprache, Design, Kampagnenzuordnung und Cookie-Auswahl. Unser Hosting-Anbieter setzt ein unbedingt notwendiges Cookie, damit alle Seiten aus derselben Website-Version kommen. Es enthält keine Informationen über dich und läuft innerhalb von 7 Tagen ab. Deine Auswahl bleibt nach Ablehnung 6 Monate und nach Zustimmung 12 Monate gespeichert.",
     "s6Title": "6. Sicherheit",
     "s6Body": "Ihre Daten werden auf einer Infrastruktur gespeichert, die durch Sicherheit auf Zeilenebene und moderne Verschlüsselungsstandards geschützt ist. Kein System ist absolut sicher, aber wir befolgen bewährte Branchenpraktiken zum Schutz Ihrer Informationen.",
     "s7Title": "7. Kinder",
@@ -718,7 +723,10 @@
     "s8Title": "8. Änderungen dieser Richtlinie",
     "s8Body": "Wir können diese Richtlinie von Zeit zu Zeit aktualisieren. Das Datum „Zuletzt aktualisiert“ oben spiegelt die neuesten Änderungen wider.",
     "s9Title": "9. Werbemessung",
-    "s9Body": "Wenn Google-Ads-Messung eingerichtet ist, können wir Anzeigen-Klick-IDs und Kampagnenparameter deiner ersten Zielseite speichern und mit deinem ersten Audit, Konto und Checkout verknüpfen, um Registrierungen und Käufe zu messen. Google-Tags und Conversion-Ereignisse laufen nur dort, wo sie erlaubt sind. In Regionen mit Einwilligungspflicht oder unklarer Einwilligungslage bleiben sie deaktiviert; Global Privacy Control oder ein ausdrücklicher Widerspruch blockiert sie überall. Du kannst die Erlaubnis über das Datenschutzsignal deines Browsers widerrufen; die interne Besucherzuordnung bleibt davon getrennt."
+    "s9Body": "Wenn eingerichtet, erhält Google Ads Klick-IDs und Ereignisse für abgeschlossene Audits, Registrierungen, Fix-Pass-Käufe und Pro-Abos zur Messung und Optimierung der Werbung und kann Werbe-Cookies setzen. In Großbritannien, EU/EWR, Schweiz und unbekannten Regionen warten Tags und Ereignisse auf Werbe-Zustimmung. In USA, Kanada und Australien laufen sie ohne Banner, außer bei Ablehnung in Cookie-Einstellungen oder Global Privacy Control. Jede Auswahl ist jederzeit änderbar. Ablehnung stoppt neue Ereignisse und löscht lokale Klick-IDs; blockierte Ereignisse werden nicht nachgesendet. Erlaubte Klick-IDs und Kampagnenparameter können mit erstem Audit, Konto und Stripe-Checkout verknüpft werden. Keine bezahlten Conversion-Uploads sind aktiviert. Informationen: https://business.safety.google/privacy/.",
+    "s10Title": "10. Besucherstatistiken",
+    "s10Body": "Lovable-Analyse nutzt keine Cookies, speichert nichts auf deinem Gerät, behält keine IP-Adressen und identifiziert Besucher nicht. Erfasst werden Seiten, Herkunft, Land, Browser, Betriebssystem, Gerät, Verweildauer, Ladegeschwindigkeit, Fehler und Klicks. Details bleiben 90 Tage, tägliche Zusammenfassungen ein Jahr. Wo wir fragen, werden Klicks erst nach Analyse-Zustimmung erfasst; anderswo bis zur Ablehnung. Global Privacy Control blockiert Klicks. Grundlegende Besuche, Dauer, Geschwindigkeit und Fehler zählen bei allen, unabhängig von der Cookie-Auswahl, ohne Cookies und Identifizierung. Lovable erhebt diese Daten für uns.",
+    "lovablePolicy": "Lovables Datenschutzrichtlinie"
   },
   "legalTerms": {
     "title": "Nutzungsbedingungen",
@@ -1624,6 +1632,10 @@
       "preAdsFunnel": {
         "title": "Ein klarerer Weg vom Audit zu Pro",
         "desc": "Das erste Audit bleibt ohne Konto, Preise und Erstattungen sind konsistent, der 9-$-Fix-Pass hat eine öffentliche Seite, und wöchentliche Berichte sowie Ablauf-Erinnerungen helfen bei den Fixes."
+      },
+      "regionalConsent": {
+        "title": "Regionale Cookie-Auswahl",
+        "desc": "Werbung wartet in Einwilligungsregionen auf deine Auswahl; Analyse und Werbung haben eigene Einstellungen."
       }
     }
   },

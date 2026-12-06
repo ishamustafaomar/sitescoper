@@ -75,6 +75,12 @@ const Privacy = () => {
               <p>{t("legalPrivacy.s9Body")}</p>
             </div>
 
+            <div>
+              <h2 className="text-xl font-heading font-semibold mb-2">{t("legalPrivacy.s10Title")}</h2>
+              <p>{t("legalPrivacy.s10Body")}</p>
+              <a href="https://lovable.dev/privacy" className="underline">{t("legalPrivacy.lovablePolicy")}</a>
+            </div>
+
           </section>
         </motion.div>
       </main>

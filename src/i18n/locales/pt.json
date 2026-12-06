@@ -91,10 +91,15 @@
   },
   "consent": {
     "title": "Respeitamos a sua privacidade",
-    "body": "Utilizamos cookies essenciais para manter a sua sessão iniciada e para memorizar a sua quota de análises gratuitas. Com o seu consentimento, também utilizamos uma pequena quantidade de análise estatística para melhorar o produto. Leia a nossa <privacy>Política de Privacidade</privacy>.",
+    "body": "Contamos visitas sem o identificar. Se aceitar a análise, também medimos cliques. Cookies publicitários medem auditorias, registos e compras. Isto ajuda-nos a melhorar o site e medir publicidade. Leia a <privacy>Política de Privacidade</privacy>.",
     "accept": "Aceitar tudo",
-    "essential": "Apenas essenciais",
-    "manage": "Saber mais"
+    "essential": "Rejeitar tudo",
+    "manage": "Definições de cookies",
+    "necessary": "Necessários — sempre ativos",
+    "analytics": "Análise, fornecida pela Lovable",
+    "advertising": "Publicidade, fornecida pela Google",
+    "save": "Guardar escolhas",
+    "gpc": "O sinal de privacidade do navegador bloqueia o rastreio opcional."
   },
   "account": {
     "title": "Definições da conta",
@@ -710,7 +715,7 @@
     "s4Title": "4. Os seus direitos",
     "s4Body": "Tem o direito de aceder, corrigir, exportar ou eliminar os seus dados pessoais.",
     "s5Title": "5. Cookies e armazenamento local",
-    "s5Body": "Utilizamos cookies e armazenamento local do navegador para manter a sua sessão iniciada e acompanhar a sua utilização de análises gratuitas antes do registo. Não utilizamos cookies de publicidade de terceiros.",
+    "s5Body": "Cookies e armazenamento do navegador servem para sessão, auditorias gratuitas, idioma, tema, atribuição de campanhas e escolhas. O alojamento define um cookie estritamente necessário para que todas as páginas venham da mesma versão do site. Não contém informações sobre si e expira em até 7 dias. A escolha é guardada por 6 meses após rejeitar e 12 após aceitar.",
     "s6Title": "6. Segurança",
     "s6Body": "Os seus dados são armazenados em infraestrutura protegida por segurança ao nível de linha e normas de encriptação modernas. Nenhum sistema é perfeitamente seguro, mas seguimos as melhores práticas do setor para proteger as suas informações.",
     "s7Title": "7. Crianças",
@@ -718,7 +723,10 @@
     "s8Title": "8. Alterações a esta política",
     "s8Body": "Podemos atualizar esta política periodicamente. A data de \"Última atualização\" no topo reflete as alterações mais recentes.",
     "s9Title": "9. Medição de publicidade",
-    "s9Body": "Quando a medição do Google Ads estiver configurada, podemos guardar IDs de cliques de anúncios e parâmetros de campanha da primeira página de destino e associá-los à primeira auditoria, conta e registos de pagamento para medir inscrições e compras. As tags e os eventos de conversão da Google só funcionam onde são permitidos. Ficam desativados em regiões que exigem consentimento ou quando este não pode ser determinado; o Global Privacy Control ou uma recusa explícita bloqueia-os em todo o lado. Pode retirar a permissão através do sinal de privacidade do navegador; a atribuição interna de visitas permanece separada."
+    "s9Body": "Quando configurada, a Google Ads recebe IDs de cliques e eventos de auditorias concluídas, registos, compras Fix Pass e subscrições Pro para medir e otimizar publicidade; pode definir cookies publicitários. No Reino Unido, UE/EEE, Suíça e regiões desconhecidas, tags e eventos aguardam aceitação de publicidade. Nos EUA, Canadá e Austrália funcionam sem aviso, salvo recusa nas Definições de cookies ou Global Privacy Control. Pode mudar cada finalidade a qualquer momento. A recusa impede novos eventos e elimina IDs locais; eventos bloqueados não são reenviados. IDs permitidos e parâmetros podem ser associados à primeira auditoria, conta e pagamento Stripe. Não há envios de conversões pagas ativos. Informações: https://business.safety.google/privacy/.",
+    "s10Title": "10. Análise de visitantes",
+    "s10Body": "A análise da Lovable não usa cookies, não guarda nada no dispositivo, não conserva IPs nem identifica visitantes. Regista páginas, origem, país, navegador, sistema operativo, dispositivo, duração, velocidade, erros e cliques. Detalhes por 90 dias e resumos diários por um ano. Onde pedimos, cliques aguardam aceitação de análise; noutros locais, são registados até recusar. Global Privacy Control bloqueia cliques. Visitas, duração, velocidade e erros são contados para todos, independentemente da escolha, sem cookies nem identificação. A Lovable recolhe estes dados para nós.",
+    "lovablePolicy": "Política de privacidade da Lovable"
   },
   "legalTerms": {
     "title": "Termos de Serviço",
@@ -1624,6 +1632,10 @@
       "preAdsFunnel": {
         "title": "Um caminho mais simples da auditoria ao Pro",
         "desc": "A primeira auditoria continua sem conta, os preços e reembolsos são consistentes, o Fix Pass de $9 tem uma página pública e os relatórios semanais e lembretes de expiração ajudam a acompanhar as correções."
+      },
+      "regionalConsent": {
+        "title": "Escolhas regionais de cookies",
+        "desc": "Publicidade aguarda a sua escolha nas regiões aplicáveis, com definições separadas para análise e publicidade."
       }
     }
   },

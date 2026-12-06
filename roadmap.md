@@ -1,5 +1,10 @@
 # Roadmap — Organic search growth (Sep 21, 2026)
 
+## Regional consent and remaining funnel checks (Dec 6, 2026)
+- [ ] Replace skip-tracking with regional per-purpose consent, update privacy in nine languages, and test regional/GPC/withdrawal behavior.
+- [ ] Re-run a real guest audit from /landing-page-audit and verify mobile above-fold form.
+- [ ] Verify signed-in weekly preference persists and the Fix Pass retention offer; leave frontend unpublished.
+
 ## Pre-ads funnel fixes (Dec 6, 2026)
 - [ ] Verify and preserve one truly accountless first audit on the homepage and /landing-page-audit; unify free-tier and auth wording.
 - [ ] Unify Pro pricing/trial and refund wording everywhere, using the Terms policy as source of truth.

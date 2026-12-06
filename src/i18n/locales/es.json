@@ -91,10 +91,15 @@
   },
   "consent": {
     "title": "Respetamos tu privacidad",
-    "body": "Usamos cookies esenciales para mantener tu sesión y recordar tu cuota de análisis gratuito. Con tu consentimiento, usamos también analítica mínima para mejorar el producto. Lee nuestra <privacy>Política de privacidad</privacy>.",
+    "body": "Contamos visitas sin identificarte. Si aceptas la analítica, también medimos clics. Las cookies publicitarias miden auditorías, registros y compras. Esto nos ayuda a mejorar el sitio y medir nuestra publicidad. Lee nuestra <privacy>Política de privacidad</privacy>.",
     "accept": "Aceptar todo",
-    "essential": "Solo esenciales",
-    "manage": "Saber más"
+    "essential": "Rechazar todo",
+    "manage": "Configuración de cookies",
+    "necessary": "Necesarias — siempre activas",
+    "analytics": "Analítica, proporcionada por Lovable",
+    "advertising": "Publicidad, proporcionada por Google",
+    "save": "Guardar preferencias",
+    "gpc": "La señal de privacidad de tu navegador bloquea el seguimiento opcional."
   },
   "account": {
     "title": "Configuración de la cuenta",
@@ -710,7 +715,7 @@
     "s4Title": "4. Tus derechos",
     "s4Body": "Tienes derecho a acceder, corregir, exportar o eliminar tus datos personales.",
     "s5Title": "5. Cookies y almacenamiento local",
-    "s5Body": "Usamos cookies y el almacenamiento local del navegador para mantener tu sesión iniciada y hacer seguimiento del uso de análisis gratuitos antes del registro. No usamos cookies publicitarias de terceros.",
+    "s5Body": "Usamos cookies y almacenamiento del navegador para la sesión, el uso de auditorías gratuitas, idioma, tema, atribución de campañas y preferencias de cookies. Nuestro proveedor de alojamiento establece una cookie estrictamente necesaria para que todas las páginas procedan de la misma versión del sitio. No contiene información sobre ti y caduca en un máximo de 7 días. Tu elección se guarda durante 6 meses tras rechazar y 12 meses tras aceptar.",
     "s6Title": "6. Seguridad",
     "s6Body": "Tus datos se almacenan en infraestructura protegida por seguridad a nivel de fila y estándares modernos de cifrado. Ningún sistema es perfectamente seguro, pero seguimos las mejores prácticas del sector para proteger tu información.",
     "s7Title": "7. Menores",
@@ -718,7 +723,10 @@
     "s8Title": "8. Cambios en esta política",
     "s8Body": "Podemos actualizar esta política ocasionalmente. La fecha de \"Última actualización\" en la parte superior refleja los cambios más recientes.",
     "s9Title": "9. Medición publicitaria",
-    "s9Body": "Cuando la medición de Google Ads esté configurada, podemos guardar identificadores de clics publicitarios y parámetros de campaña de tu primera página de llegada y vincularlos a tu primera auditoría, cuenta y registros de pago para medir registros y compras. Las etiquetas y los eventos de conversión de Google solo funcionan donde están permitidos. Permanecen desactivados en regiones que exigen consentimiento o donde este no puede determinarse; la señal Global Privacy Control o un rechazo explícito los bloquea en todas partes. Puedes retirar el permiso mediante la señal de privacidad de tu navegador; la atribución básica de visitas de primera parte sigue siendo independiente."
+    "s9Body": "Cuando se configura, Google Ads recibe identificadores de clic y eventos de auditorías completadas, registros, compras del Fix Pass y suscripciones Pro para medir y optimizar publicidad; puede establecer cookies publicitarias. En Reino Unido, UE/EEE, Suiza y regiones desconocidas, la etiqueta y los eventos esperan a que aceptes publicidad. En EE. UU., Canadá y Australia funcionan sin aviso, salvo rechazo en Configuración de cookies o Global Privacy Control. Puedes cambiar cada finalidad cuando quieras. Rechazar detiene nuevos eventos y borra los identificadores locales; no se reenvían eventos bloqueados. Los identificadores permitidos y parámetros de campaña pueden vincularse a la primera auditoría, cuenta y pago en Stripe. No se han activado envíos de conversiones de pago. Más información: https://business.safety.google/privacy/.",
+    "s10Title": "10. Analítica de visitantes",
+    "s10Body": "La analítica de Lovable no usa cookies, no guarda nada en tu dispositivo, no conserva direcciones IP ni identifica visitantes. Registra páginas, procedencia, país, navegador, sistema operativo, dispositivo, tiempo de visita, velocidad, errores y clics. Conserva datos detallados 90 días y resúmenes diarios un año. Donde pedimos permiso, los clics se registran tras aceptar analítica; en otros lugares, hasta que rechaces. Global Privacy Control bloquea clics. Contamos visitas, tiempo, velocidad y errores de todos los visitantes independientemente de su elección, sin cookies ni identificación. Lovable recopila estos datos para nosotros.",
+    "lovablePolicy": "Política de privacidad de Lovable"
   },
   "legalTerms": {
     "title": "Términos de servicio",
@@ -1624,6 +1632,10 @@
       "preAdsFunnel": {
         "title": "Un camino más simple de la auditoría a Pro",
         "desc": "La primera auditoría sigue sin cuenta, precios y reembolsos son coherentes, el Fix Pass de 9 $ tiene página pública y los informes semanales y avisos de vencimiento ayudan a mantener las mejoras al día."
+      },
+      "regionalConsent": {
+        "title": "Preferencias regionales de cookies",
+        "desc": "La publicidad espera tu permiso donde se solicita, con ajustes separados de analítica y publicidad."
       }
     }
   },

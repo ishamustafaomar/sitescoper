@@ -1,4 +1,4 @@
-import { bootstrapGoogleConsent, permitsOrdinaryAds } from "@/lib/ad-consent";
+import { bootstrapGoogleConsent, permitsOrdinaryAds, updateGoogleAdConsent } from "@/lib/ad-consent";
 
 export type AdConversionName = "audit_completed" | "sign_up" | "fix_pass_purchase" | "pro_subscribe";
 
@@ -17,13 +17,14 @@ export async function initGoogleAds(): Promise<void> {
   if (typeof window === "undefined") return;
   ensureBootstrap();
   if (!(await permitsOrdinaryAds())) return;
+  updateGoogleAdConsent("granted");
   const id = (import.meta.env.VITE_GOOGLE_ADS_CONVERSION_ID as string | undefined)?.trim();
   if (!id || document.querySelector('script[data-sitescoper-google-ads="true"]')) return;
   window.gtag?.("js", new Date());
   window.gtag?.("config", id, { developer_id: "dZjgwMW" });
   const script = document.createElement("script");
   script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
-  script.async = true;
+  script.defer = true;
   script.dataset.sitescoperGoogleAds = "true";
   document.head.appendChild(script);
 }
@@ -37,6 +38,7 @@ export async function trackAdConversion(
   if (typeof window === "undefined") return false;
   ensureBootstrap();
   if (!(await permitsOrdinaryAds())) return false;
+  updateGoogleAdConsent("granted");
   const storageKey = dedupeKey ? `sitescoper:ad-event:${name}:${dedupeKey}` : null;
   try {
     if (storageKey && localStorage.getItem(storageKey)) return false;

@@ -91,10 +91,15 @@
   },
   "consent": {
     "title": "We respect your privacy",
-    "body": "We use essential cookies to keep you signed in and to remember your free-analysis quota. With your consent, we also use a small amount of analytics to improve the product. Read our <privacy>Privacy Policy</privacy>.",
+    "body": "We count visits without identifying you. If you accept analytics, we also measure clicks. Advertising cookies measure audits, signups and purchases. This helps us improve the site and measure our advertising. Read our <privacy>Privacy Policy</privacy>.",
     "accept": "Accept all",
-    "essential": "Essential only",
-    "manage": "Learn more"
+    "essential": "Reject all",
+    "manage": "Cookie settings",
+    "necessary": "Necessary — always on",
+    "analytics": "Analytics, provided by Lovable",
+    "advertising": "Advertising, provided by Google",
+    "save": "Save choices",
+    "gpc": "Your browser’s privacy signal blocks optional tracking."
   },
   "account": {
     "title": "Account settings",
@@ -710,7 +715,7 @@
     "s4Title": "4. Your rights",
     "s4Body": "You have the right to access, correct, export, or delete your personal data.",
     "s5Title": "5. Cookies & local storage",
-    "s5Body": "We use cookies and browser local storage to keep you signed in and to track your free-analysis usage before signup. We do not use third-party advertising cookies.",
+    "s5Body": "We use cookies and browser storage for sign-in, free-audit usage, language, theme, first-party campaign attribution and your cookie choices. Our hosting provider sets one strictly necessary cookie. It makes sure every page you load comes from the same version of the site. It holds no information about you and expires within 7 days. Your choice is saved in your browser for 6 months after you reject and 12 months after you accept.",
     "s6Title": "6. Security",
     "s6Body": "Your data is stored on infrastructure protected by row-level security and modern encryption standards. No system is perfectly secure, but we follow industry best practices to safeguard your information.",
     "s7Title": "7. Children",
@@ -718,7 +723,10 @@
     "s8Title": "8. Changes to this policy",
     "s8Body": "We may update this policy from time to time. The \"Last updated\" date at the top reflects the most recent changes.",
     "s9Title": "9. Advertising measurement",
-    "s9Body": "When Google Ads measurement is configured, we may store advertising click IDs and campaign parameters from your first landing page and attach them to your first audit, account and checkout records so we can measure audit signups and purchases. Google tags and conversion events run only where permitted. They stay off in regions that require consent or where consent cannot be determined, and Global Privacy Control or an explicit refusal blocks them everywhere. You can withdraw permission through your browser privacy signal; ordinary first-party visit attribution remains separate."
+    "s9Body": "When configured, Google Ads receives advertising click IDs and events for completed audits, signups, Fix Pass purchases and Pro subscriptions to measure and optimize advertising. Google may set advertising cookies. In the UK, EU/EEA, Switzerland and unknown regions, the tag and these events wait for advertising acceptance. In the US, Canada and Australia, tracking runs without a banner unless you refuse in Cookie settings or your browser sends Global Privacy Control. You can change each purpose at any time in Cookie settings. Refusal stops new advertising events and clears locally saved click IDs; previously blocked events are not replayed. Permitted click IDs and campaign parameters may be linked to your first audit, account and Stripe checkout records. No paid-conversion uploads are currently enabled. Google explains its data use at https://business.safety.google/privacy/.",
+    "s10Title": "10. Visitor analytics",
+    "s10Body": "Lovable’s analytics uses no cookies, stores nothing on your device, does not keep IP addresses and does not identify visitors. It records pages visited, where visitors came from, country, browser, operating system, device type, time on page, page speed, errors and clicks. Detailed data is kept for 90 days and daily summaries for a year. Where we ask first, we record clicks only after you accept analytics. Elsewhere, we record them until you say no. Global Privacy Control blocks clicks. We count basic visit statistics for every visitor, whatever you choose on our cookie banner: pages visited, time on page, page speed and errors. This uses no cookies and does not identify you. Lovable collects this data for us.",
+    "lovablePolicy": "Lovable’s privacy policy"
   },
   "legalTerms": {
     "title": "Terms of Service",
@@ -1624,6 +1632,10 @@
       "preAdsFunnel": {
         "title": "A smoother path from audit to Pro",
         "desc": "Your first audit stays accountless, pricing and refunds are consistent, the $9 Fix Pass has a public page, and weekly reports plus Fix Pass expiry reminders help keep fixes on track."
+      },
+      "regionalConsent": {
+        "title": "Regional cookie choices",
+        "desc": "Advertising waits for your choice in consent regions, with separate analytics and advertising settings."
       }
     }
   },

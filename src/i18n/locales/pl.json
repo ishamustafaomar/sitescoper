@@ -91,10 +91,15 @@
   },
   "consent": {
     "title": "Szanujemy Twoją prywatność",
-    "body": "Używamy niezbędnych plików cookie, aby utrzymać Twoje zalogowanie i zapamiętać limit darmowych analiz. Za Twoją zgodą korzystamy również z niewielkiej ilości danych analitycznych, aby ulepszać produkt. Przeczytaj naszą <privacy>Politykę prywatności</privacy>.",
+    "body": "Liczymy wizyty bez identyfikowania Ciebie. Po zgodzie na analitykę mierzymy też kliknięcia. Reklamowe cookie mierzą audyty, rejestracje i zakupy. Pomaga to ulepszać witrynę i mierzyć reklamy. Przeczytaj <privacy>Politykę prywatności</privacy>.",
     "accept": "Zaakceptuj wszystko",
-    "essential": "Tylko niezbędne",
-    "manage": "Dowiedz się więcej"
+    "essential": "Odrzuć wszystko",
+    "manage": "Ustawienia plików cookie",
+    "necessary": "Niezbędne — zawsze aktywne",
+    "analytics": "Analityka, dostawca Lovable",
+    "advertising": "Reklama, dostawca Google",
+    "save": "Zapisz wybór",
+    "gpc": "Sygnał prywatności przeglądarki blokuje opcjonalne śledzenie."
   },
   "account": {
     "title": "Ustawienia konta",
@@ -710,7 +715,7 @@
     "s4Title": "4. Twoje prawa",
     "s4Body": "Masz prawo do dostępu, poprawiania, eksportowania lub usuwania swoich danych osobowych.",
     "s5Title": "5. Pliki cookie i pamięć lokalna",
-    "s5Body": "Używamy plików cookie i pamięci lokalnej przeglądarki, aby utrzymać Twoje zalogowanie i śledzić wykorzystanie darmowych analiz przed rejestracją. Nie używamy plików cookie reklam stron trzecich.",
+    "s5Body": "Cookie i pamięć przeglądarki służą logowaniu, darmowym audytom, językowi, motywowi, atrybucji kampanii i wyborom. Hosting ustawia jedno niezbędne cookie, aby każda strona pochodziła z tej samej wersji witryny. Nie zawiera informacji o Tobie i wygasa w ciągu 7 dni. Wybór zapisujemy na 6 miesięcy po odmowie i 12 po zgodzie.",
     "s6Title": "6. Bezpieczeństwo",
     "s6Body": "Twoje dane są przechowywane na infrastrukturze chronionej zabezpieczeniami na poziomie wierszy i nowoczesnymi standardami szyfrowania. Żaden system nie jest w pełni bezpieczny, ale przestrzegamy najlepszych praktyk branżowych, aby chronić Twoje informacje.",
     "s7Title": "7. Dzieci",
@@ -718,7 +723,10 @@
     "s8Title": "8. Zmiany w tej polityce",
     "s8Body": "Możemy od czasu do czasu aktualizować tę politykę. Data „Ostatnia aktualizacja” na górze odzwierciedla najnowsze zmiany.",
     "s9Title": "9. Pomiar reklam",
-    "s9Body": "Po skonfigurowaniu pomiaru Google Ads możemy zapisywać identyfikatory kliknięć reklam i parametry kampanii z pierwszej strony docelowej oraz powiązać je z pierwszym audytem, kontem i danymi płatności, aby mierzyć rejestracje i zakupy. Tagi i zdarzenia konwersji Google działają tylko tam, gdzie jest to dozwolone. Pozostają wyłączone w regionach wymagających zgody lub gdy nie można jej ustalić; Global Privacy Control lub wyraźna odmowa blokuje je wszędzie. Możesz wycofać zgodę za pomocą sygnału prywatności przeglądarki; wewnętrzna atrybucja wizyt pozostaje oddzielna."
+    "s9Body": "Po konfiguracji Google Ads otrzymuje ID kliknięć i zdarzenia ukończonych audytów, rejestracji, zakupów Fix Pass i subskrypcji Pro do mierzenia i optymalizacji reklam; może ustawiać reklamowe cookie. W Wielkiej Brytanii, UE/EOG, Szwajcarii i nieznanych regionach tagi i zdarzenia czekają na zgodę reklamową. W USA, Kanadzie i Australii działają bez banera, chyba że odmówisz w Ustawieniach cookie lub włączysz Global Privacy Control. Każdy cel można zmienić w dowolnym momencie. Odmowa blokuje nowe zdarzenia i usuwa lokalne ID; zablokowane zdarzenia nie są ponawiane. Dozwolone ID i parametry można powiązać z pierwszym audytem, kontem i płatnością Stripe. Wysyłanie płatnych konwersji nie jest aktywne. Informacje: https://business.safety.google/privacy/.",
+    "s10Title": "10. Analityka odwiedzin",
+    "s10Body": "Analityka Lovable nie używa cookie, niczego nie zapisuje na urządzeniu, nie zachowuje IP ani nie identyfikuje odwiedzających. Rejestruje strony, źródło, kraj, przeglądarkę, system, urządzenie, czas, szybkość, błędy i kliknięcia. Szczegóły przechowuje 90 dni, podsumowania dzienne rok. Tam, gdzie pytamy, kliknięcia czekają na zgodę analityczną; gdzie indziej są rejestrowane do odmowy. Global Privacy Control blokuje kliknięcia. Wizyty, czas, szybkość i błędy liczymy dla wszystkich niezależnie od wyboru, bez cookie i identyfikacji. Lovable zbiera te dane dla nas.",
+    "lovablePolicy": "Polityka prywatności Lovable"
   },
   "legalTerms": {
     "title": "Warunki korzystania z usługi",
@@ -1624,6 +1632,10 @@
       "preAdsFunnel": {
         "title": "Prostsza ścieżka od audytu do Pro",
         "desc": "Pierwszy audyt nadal nie wymaga konta, ceny i zwroty są spójne, Fix Pass za 9 USD ma publiczną stronę, a cotygodniowe raporty i przypomnienia o wygaśnięciu pomagają śledzić poprawki."
+      },
+      "regionalConsent": {
+        "title": "Regionalne wybory cookie",
+        "desc": "Reklamy czekają na zgodę w odpowiednich regionach, z osobnymi ustawieniami analityki i reklam."
       }
     }
   },

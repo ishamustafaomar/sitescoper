@@ -91,10 +91,15 @@
   },
   "consent": {
     "title": "We respecteren je privacy",
-    "body": "We gebruiken essentiële cookies om je ingelogd te houden en je gratis-analysequotum te onthouden. Met jouw toestemming gebruiken we ook een kleine hoeveelheid analytics om het product te verbeteren. Lees ons <privacy>Privacybeleid</privacy>.",
+    "body": "We tellen bezoeken zonder je te identificeren. Bij toestemming voor analyse meten we ook klikken. Advertentiecookies meten audits, registraties en aankopen. Dit helpt de site te verbeteren en advertenties te meten. Lees ons <privacy>Privacybeleid</privacy>.",
     "accept": "Alles accepteren",
-    "essential": "Alleen essentieel",
-    "manage": "Meer informatie"
+    "essential": "Alles weigeren",
+    "manage": "Cookie-instellingen",
+    "necessary": "Noodzakelijk — altijd aan",
+    "analytics": "Analyse, geleverd door Lovable",
+    "advertising": "Advertenties, geleverd door Google",
+    "save": "Keuzes opslaan",
+    "gpc": "Het privacysignaal van je browser blokkeert optionele tracking."
   },
   "account": {
     "title": "Accountinstellingen",
@@ -710,7 +715,7 @@
     "s4Title": "4. Jouw rechten",
     "s4Body": "Je hebt het recht om toegang te krijgen tot, je persoonsgegevens te corrigeren, te exporteren of te verwijderen.",
     "s5Title": "5. Cookies & lokale opslag",
-    "s5Body": "We gebruiken cookies en lokale browseropslag om je ingelogd te houden en je gratis-analysegebruik vóór aanmelding bij te houden. We gebruiken geen advertentiecookies van derden.",
+    "s5Body": "Cookies en browseropslag dienen voor aanmelden, gratis audits, taal, thema, campagneattributie en keuzes. De hostingprovider plaatst één strikt noodzakelijke cookie zodat elke pagina uit dezelfde siteversie komt. Deze bevat geen informatie over jou en verloopt binnen 7 dagen. Je keuze blijft 6 maanden na weigering en 12 maanden na acceptatie bewaard.",
     "s6Title": "6. Beveiliging",
     "s6Body": "Je gegevens worden opgeslagen op infrastructuur die wordt beschermd door row-level security en moderne versleutelingsstandaarden. Geen enkel systeem is perfect veilig, maar we volgen best practices uit de sector om je informatie te beschermen.",
     "s7Title": "7. Kinderen",
@@ -718,7 +723,10 @@
     "s8Title": "8. Wijzigingen in dit beleid",
     "s8Body": "We kunnen dit beleid van tijd tot tijd bijwerken. De datum \"Laatst bijgewerkt\" bovenaan weerspiegelt de meest recente wijzigingen.",
     "s9Title": "9. Advertentiemeting",
-    "s9Body": "Wanneer Google Ads-meting is ingesteld, kunnen we advertentieklik-ID’s en campagneparameters van je eerste landingspagina opslaan en koppelen aan je eerste audit, account en checkoutgegevens om registraties en aankopen te meten. Google-tags en conversiegebeurtenissen werken alleen waar dat is toegestaan. Ze blijven uit in regio’s waar toestemming vereist is of niet kan worden vastgesteld; Global Privacy Control of een expliciete weigering blokkeert ze overal. Je kunt toestemming intrekken via het privacysignaal van je browser; interne bezoekersattributie blijft apart."
+    "s9Body": "Wanneer ingesteld ontvangt Google Ads klik-ID’s en gebeurtenissen voor voltooide audits, registraties, Fix Pass-aankopen en Pro-abonnementen om advertenties te meten en optimaliseren; Google kan advertentiecookies plaatsen. In VK, EU/EER, Zwitserland en onbekende regio’s wachten tags en gebeurtenissen op advertentietoestemming. In VS, Canada en Australië draaien ze zonder banner, tenzij je weigert in Cookie-instellingen of Global Privacy Control gebruikt. Elke keuze is altijd te wijzigen. Weigeren stopt nieuwe gebeurtenissen en wist lokale klik-ID’s; geblokkeerde gebeurtenissen worden niet opnieuw verstuurd. Toegestane ID’s en parameters kunnen aan eerste audit, account en Stripe-checkout worden gekoppeld. Betaalde conversie-uploads zijn niet actief. Informatie: https://business.safety.google/privacy/.",
+    "s10Title": "10. Bezoekersanalyse",
+    "s10Body": "Lovable-analyse gebruikt geen cookies, slaat niets op je apparaat op, bewaart geen IP-adressen en identificeert bezoekers niet. Ze registreert pagina’s, herkomst, land, browser, systeem, apparaat, duur, snelheid, fouten en klikken. Details blijven 90 dagen en dagsamenvattingen een jaar. Waar we toestemming vragen wachten klikken op analyse-acceptatie; elders tot weigering. Global Privacy Control blokkeert klikken. Bezoeken, duur, snelheid en fouten tellen voor iedereen, ongeacht cookiekeuze, zonder cookies of identificatie. Lovable verzamelt deze gegevens voor ons.",
+    "lovablePolicy": "Privacybeleid van Lovable"
   },
   "legalTerms": {
     "title": "Algemene voorwaarden",
@@ -1624,6 +1632,10 @@
       "preAdsFunnel": {
         "title": "Een eenvoudiger pad van audit naar Pro",
         "desc": "Je eerste audit blijft zonder account, prijzen en terugbetalingen zijn consistent, de $9 Fix Pass heeft een openbare pagina en wekelijkse rapporten plus verloopmeldingen helpen bij je fixes."
+      },
+      "regionalConsent": {
+        "title": "Regionale cookiekeuzes",
+        "desc": "Advertenties wachten op je keuze in toestemmingsregio’s, met aparte instellingen voor analyse en advertenties."
       }
     }
   },

@@ -91,10 +91,15 @@
   },
   "consent": {
     "title": "Nous respectons votre vie privée",
-    "body": "Nous utilisons des cookies essentiels pour garder votre session et mémoriser votre quota d'analyse gratuit. Avec votre consentement, nous utilisons aussi un peu d'analytique pour améliorer le produit. Lire notre <privacy>Politique de confidentialité</privacy>.",
+    "body": "Nous comptons les visites sans vous identifier. Si vous acceptez les statistiques, nous mesurons aussi les clics. Les cookies publicitaires mesurent audits, inscriptions et achats. Cela nous aide à améliorer le site et mesurer nos publicités. Consultez notre <privacy>Politique de confidentialité</privacy>.",
     "accept": "Tout accepter",
-    "essential": "Essentiels uniquement",
-    "manage": "En savoir plus"
+    "essential": "Tout refuser",
+    "manage": "Paramètres des cookies",
+    "necessary": "Nécessaires — toujours actifs",
+    "analytics": "Statistiques, fournies par Lovable",
+    "advertising": "Publicité, fournie par Google",
+    "save": "Enregistrer mes choix",
+    "gpc": "Le signal de confidentialité de votre navigateur bloque le suivi facultatif."
   },
   "account": {
     "title": "Paramètres du compte",
@@ -710,7 +715,7 @@
     "s4Title": "4. Vos droits",
     "s4Body": "Vous avez le droit d'accéder, de corriger, d'exporter ou de supprimer vos données personnelles.",
     "s5Title": "5. Cookies et stockage local",
-    "s5Body": "Nous utilisons des cookies et le stockage local du navigateur pour vous garder connecté et suivre votre utilisation des analyses gratuites avant l'inscription. Nous n'utilisons pas de cookies publicitaires tiers.",
+    "s5Body": "Nous utilisons cookies et stockage du navigateur pour la connexion, les audits gratuits, la langue, le thème, l’attribution des campagnes et vos choix. Notre hébergeur place un cookie strictement nécessaire pour charger toutes les pages depuis la même version du site. Il ne contient aucune information sur vous et expire sous 7 jours. Votre choix est conservé 6 mois après un refus et 12 mois après une acceptation.",
     "s6Title": "6. Sécurité",
     "s6Body": "Vos données sont stockées sur une infrastructure protégée par une sécurité au niveau des lignes et des normes de chiffrement modernes. Aucun système n'est parfaitement sécurisé, mais nous suivons les meilleures pratiques du secteur pour protéger vos informations.",
     "s7Title": "7. Enfants",
@@ -718,7 +723,10 @@
     "s8Title": "8. Modifications de cette politique",
     "s8Body": "Nous pouvons mettre à jour cette politique de temps à autre. La date de « Dernière mise à jour » en haut reflète les changements les plus récents.",
     "s9Title": "9. Mesure publicitaire",
-    "s9Body": "Lorsque la mesure Google Ads est configurée, nous pouvons conserver les identifiants de clics publicitaires et les paramètres de campagne de votre première page d’arrivée et les associer à votre premier audit, à votre compte et à vos paiements afin de mesurer les inscriptions et les achats. Les balises et événements de conversion Google ne fonctionnent que lorsqu’ils sont autorisés. Ils restent désactivés dans les régions exigeant un consentement ou lorsque celui-ci ne peut pas être déterminé. Global Privacy Control ou un refus explicite les bloque partout. Vous pouvez retirer votre autorisation via le signal de confidentialité de votre navigateur ; l’attribution interne des visites reste distincte."
+    "s9Body": "Une fois configuré, Google Ads reçoit les identifiants de clic et les événements d’audits terminés, inscriptions, achats Fix Pass et abonnements Pro pour mesurer et optimiser la publicité; il peut placer des cookies publicitaires. Au Royaume-Uni, dans l’UE/EEE, en Suisse et dans les régions inconnues, les balises et événements attendent votre accord publicitaire. Aux États-Unis, au Canada et en Australie, ils fonctionnent sans bannière sauf refus dans Paramètres des cookies ou signal Global Privacy Control. Chaque finalité peut être modifiée à tout moment. Le refus arrête les nouveaux événements et efface les identifiants locaux; les événements bloqués ne sont pas renvoyés. Les identifiants autorisés et paramètres de campagne peuvent être liés au premier audit, au compte et au paiement Stripe. Aucun envoi de conversion payante n’est activé. Plus d’informations: https://business.safety.google/privacy/.",
+    "s10Title": "10. Statistiques de visites",
+    "s10Body": "Les statistiques de Lovable n’utilisent aucun cookie, ne stockent rien sur votre appareil, ne conservent pas les adresses IP et n’identifient pas les visiteurs. Elles enregistrent pages, provenance, pays, navigateur, système, appareil, durée, vitesse, erreurs et clics. Les détails sont conservés 90 jours et les résumés quotidiens un an. Là où nous demandons votre accord, les clics attendent l’acceptation des statistiques; ailleurs ils sont enregistrés jusqu’au refus. Global Privacy Control bloque les clics. Les visites, durées, vitesses et erreurs sont comptées pour tous, quel que soit votre choix, sans cookie ni identification. Lovable collecte ces données pour nous.",
+    "lovablePolicy": "Politique de confidentialité de Lovable"
   },
   "legalTerms": {
     "title": "Conditions d'utilisation",
@@ -1624,6 +1632,10 @@
       "preAdsFunnel": {
         "title": "Un parcours plus simple de l’audit à Pro",
         "desc": "Le premier audit reste sans compte, les prix et remboursements sont cohérents, le Fix Pass à 9 $ a une page publique, et les rapports hebdomadaires et rappels d’expiration aident à suivre les correctifs."
+      },
+      "regionalConsent": {
+        "title": "Choix régionaux de cookies",
+        "desc": "La publicité attend votre accord dans les régions concernées, avec des choix distincts pour statistiques et publicité."
       }
     }
   },
