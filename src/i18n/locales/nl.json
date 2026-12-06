@@ -726,7 +726,9 @@
     "s9Body": "Wanneer ingesteld ontvangt Google Ads klik-ID’s en gebeurtenissen voor voltooide audits, registraties, Fix Pass-aankopen en Pro-abonnementen om advertenties te meten en optimaliseren; Google kan advertentiecookies plaatsen. In VK, EU/EER, Zwitserland en onbekende regio’s wachten tags en gebeurtenissen op advertentietoestemming. In VS, Canada en Australië draaien ze zonder banner, tenzij je weigert in Cookie-instellingen of Global Privacy Control gebruikt. Elke keuze is altijd te wijzigen. Weigeren stopt nieuwe gebeurtenissen en wist lokale klik-ID’s; geblokkeerde gebeurtenissen worden niet opnieuw verstuurd. Toegestane ID’s en parameters kunnen aan eerste audit, account en Stripe-checkout worden gekoppeld. Betaalde conversie-uploads zijn niet actief. Informatie: https://business.safety.google/privacy/.",
     "s10Title": "10. Bezoekersanalyse",
     "s10Body": "Lovable-analyse gebruikt geen cookies, slaat niets op je apparaat op, bewaart geen IP-adressen en identificeert bezoekers niet. Ze registreert pagina’s, herkomst, land, browser, systeem, apparaat, duur, snelheid, fouten en klikken. Details blijven 90 dagen en dagsamenvattingen een jaar. Waar we toestemming vragen wachten klikken op analyse-acceptatie; elders tot weigering. Global Privacy Control blokkeert klikken. Bezoeken, duur, snelheid en fouten tellen voor iedereen, ongeacht cookiekeuze, zonder cookies of identificatie. Lovable verzamelt deze gegevens voor ons.",
-    "lovablePolicy": "Privacybeleid van Lovable"
+    "lovablePolicy": "Privacybeleid van Lovable",
+    "s11Title": "11. Dienstverleners",
+    "s11Body": "Lovable Cloud bewaart accounts, sessies, audits en interne attributie. Google of Lovable verzorgt de gekozen aanmelding. AI- en crawlaanbieders ontvangen openbare URL’s, inhoud en afbeeldingen voor audits of gevraagde beelden. Stripe ontvangt betaal-, klant- en toegestane campagnegegevens. De e-mailprovider ontvangt je adres en account- of rapportgegevens voor servicemails. Externe badges laden afbeeldingen van hun uitgevers, die het verzoek en normale verbindingsgegevens ontvangen."
   },
   "legalTerms": {
     "title": "Algemene voorwaarden",

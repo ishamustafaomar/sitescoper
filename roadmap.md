@@ -1,9 +1,10 @@
 # Roadmap — Organic search growth (Sep 21, 2026)
 
 ## Regional consent and remaining funnel checks (Dec 6, 2026)
-- [ ] Replace skip-tracking with regional per-purpose consent, update privacy in nine languages, and test regional/GPC/withdrawal behavior.
-- [ ] Re-run a real guest audit from /landing-page-audit and verify mobile above-fold form.
-- [ ] Verify signed-in weekly preference persists and the Fix Pass retention offer; leave frontend unpublished.
+- [x] Replace skip-tracking with regional per-purpose consent, update privacy in nine languages, and test regional/GPC/withdrawal behavior.
+- [x] Real /landing-page-audit guest flow returned successful scrape, analysis and temporary report; URL form verified above fold at 390×844.
+- [x] Signed-in weekly preference persists after reload; day-25 and expired Fix Pass banners and pricing link verified with temporary test-owned records, then removed. Frontend not published.
+- [ ] Google receipt and live tag behavior await a real conversion ID; Stripe credit redemption and scheduled email delivery remain unverified outside this request's screen checks.
 
 ## Pre-ads funnel fixes (Dec 6, 2026)
 - [ ] Verify and preserve one truly accountless first audit on the homepage and /landing-page-audit; unify free-tier and auth wording.

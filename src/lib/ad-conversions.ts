@@ -19,6 +19,7 @@ export async function initGoogleAds(): Promise<void> {
   if (!(await permitsOrdinaryAds())) return;
   updateGoogleAdConsent("granted");
   const id = (import.meta.env.VITE_GOOGLE_ADS_CONVERSION_ID as string | undefined)?.trim();
+  if (id) (window as unknown as Record<string, unknown>)[`ga-disable-${id}`] = false;
   if (!id || document.querySelector('script[data-sitescoper-google-ads="true"]')) return;
   window.gtag?.("js", new Date());
   window.gtag?.("config", id, { developer_id: "dZjgwMW" });

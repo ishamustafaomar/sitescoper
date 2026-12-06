@@ -4,10 +4,14 @@ import { Trans, useTranslation } from "react-i18next";
 import { Cookie, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
+import { useLocation } from "@tanstack/react-router";
+import { useRef } from "react";
 import { needsAnswer, readChoice, saveChoices, onConsentChange } from "@/lib/consent";
 
 export function CookieConsent() {
   const { t } = useTranslation();
+  const location = useLocation();
+  const panel = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [settings, setSettings] = useState(false);
   const [analytics, setAnalytics] = useState(false);
@@ -47,11 +51,22 @@ export function CookieConsent() {
     return () => window.removeEventListener("keydown", onKey);
   }, [visible]);
 
+  useEffect(() => {
+    if (!visible || location.pathname !== "/privacy" || !panel.current) return;
+    const element = panel.current;
+    const previous = document.body.style.paddingBottom;
+    const resize = () => { document.body.style.paddingBottom = `${element.getBoundingClientRect().height + 32}px`; };
+    resize();
+    const observer = new ResizeObserver(resize);
+    observer.observe(element);
+    return () => { observer.disconnect(); document.body.style.paddingBottom = previous; };
+  }, [visible, settings, location.pathname]);
+
   return <>
     <div className="border-t border-border bg-background px-4 py-3 text-center">
       <Button variant="link" size="sm" onClick={() => window.dispatchEvent(new Event("sitescoper:cookie-settings"))}>{t("consent.manage")}</Button>
     </div>
-    {visible && <div className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:max-w-md z-50" role="dialog" aria-label={t("consent.title")}>
+    {visible && <div ref={panel} className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:max-w-md z-50" role="dialog" aria-label={t("consent.title")}>
       <div className="bg-card border border-border rounded-lg shadow-lg p-5 space-y-3">
         <div className="flex items-start gap-3">
           <Cookie className="h-4 w-4 text-primary shrink-0 mt-1" />

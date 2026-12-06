@@ -726,7 +726,9 @@
     "s9Body": "Po konfiguracji Google Ads otrzymuje ID kliknięć i zdarzenia ukończonych audytów, rejestracji, zakupów Fix Pass i subskrypcji Pro do mierzenia i optymalizacji reklam; może ustawiać reklamowe cookie. W Wielkiej Brytanii, UE/EOG, Szwajcarii i nieznanych regionach tagi i zdarzenia czekają na zgodę reklamową. W USA, Kanadzie i Australii działają bez banera, chyba że odmówisz w Ustawieniach cookie lub włączysz Global Privacy Control. Każdy cel można zmienić w dowolnym momencie. Odmowa blokuje nowe zdarzenia i usuwa lokalne ID; zablokowane zdarzenia nie są ponawiane. Dozwolone ID i parametry można powiązać z pierwszym audytem, kontem i płatnością Stripe. Wysyłanie płatnych konwersji nie jest aktywne. Informacje: https://business.safety.google/privacy/.",
     "s10Title": "10. Analityka odwiedzin",
     "s10Body": "Analityka Lovable nie używa cookie, niczego nie zapisuje na urządzeniu, nie zachowuje IP ani nie identyfikuje odwiedzających. Rejestruje strony, źródło, kraj, przeglądarkę, system, urządzenie, czas, szybkość, błędy i kliknięcia. Szczegóły przechowuje 90 dni, podsumowania dzienne rok. Tam, gdzie pytamy, kliknięcia czekają na zgodę analityczną; gdzie indziej są rejestrowane do odmowy. Global Privacy Control blokuje kliknięcia. Wizyty, czas, szybkość i błędy liczymy dla wszystkich niezależnie od wyboru, bez cookie i identyfikacji. Lovable zbiera te dane dla nas.",
-    "lovablePolicy": "Polityka prywatności Lovable"
+    "lovablePolicy": "Polityka prywatności Lovable",
+    "s11Title": "11. Dostawcy usług",
+    "s11Body": "Lovable Cloud przechowuje konta, sesje, audyty i wewnętrzną atrybucję. Google lub Lovable obsługuje wybrane logowanie. Dostawcy AI i skanowania otrzymują publiczne URL, treść i obrazy do audytów lub zamówionych grafik. Stripe otrzymuje dane płatnicze, klienta i dozwolonych kampanii. Dostawca poczty otrzymuje adres oraz dane konta lub raportu do wiadomości usługowych. Zewnętrzne odznaki wczytują obrazy wydawców, którzy otrzymują żądanie i typowe dane połączenia."
   },
   "legalTerms": {
     "title": "Warunki korzystania z usługi",

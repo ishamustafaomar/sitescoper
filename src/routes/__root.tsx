@@ -177,7 +177,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background text-foreground p-6">
+    <><div className="min-h-screen flex items-center justify-center bg-background text-foreground p-6">
       <div className="max-w-md w-full text-center space-y-4">
         <h1 className="text-xl font-heading font-semibold">This page didn't load</h1>
         <p className="text-sm text-muted-foreground">
@@ -198,6 +198,6 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
           </a>
         </div>
       </div>
-    </div>
+    </div><CookieConsent /></>
   );
 }

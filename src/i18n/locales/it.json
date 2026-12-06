@@ -726,7 +726,9 @@
     "s9Body": "Quando configurato, Google Ads riceve ID clic ed eventi di audit completati, iscrizioni, acquisti Fix Pass e abbonamenti Pro per misurare e ottimizzare la pubblicità e può impostare cookie pubblicitari. In Regno Unito, UE/SEE, Svizzera e regioni sconosciute, tag ed eventi attendono il consenso pubblicitario. In USA, Canada e Australia funzionano senza banner salvo rifiuto nelle Impostazioni cookie o Global Privacy Control. Puoi cambiare ogni finalità in qualsiasi momento. Rifiutare ferma nuovi eventi e cancella gli ID locali; eventi bloccati non vengono reinviati. ID consentiti e parametri possono essere associati a primo audit, account e pagamento Stripe. Nessun invio di conversioni pagate è attivo. Informazioni: https://business.safety.google/privacy/.",
     "s10Title": "10. Analisi dei visitatori",
     "s10Body": "L’analisi di Lovable non usa cookie, non salva nulla sul dispositivo, non conserva IP e non identifica visitatori. Registra pagine, provenienza, paese, browser, sistema operativo, dispositivo, durata, velocità, errori e clic. Dettagli per 90 giorni e riepiloghi giornalieri per un anno. Dove chiediamo il consenso, i clic attendono l’accettazione dell’analisi; altrove vengono registrati fino al rifiuto. Global Privacy Control blocca i clic. Visite, durata, velocità ed errori sono contati per tutti, indipendentemente dalle scelte, senza cookie né identificazione. Lovable raccoglie questi dati per noi.",
-    "lovablePolicy": "Privacy policy di Lovable"
+    "lovablePolicy": "Privacy policy di Lovable",
+    "s11Title": "11. Fornitori",
+    "s11Body": "Lovable Cloud conserva account, sessioni, audit e attribuzione interna. Google o Lovable gestisce l’accesso scelto. Fornitori IA e scansione ricevono URL pubblici, contenuti e immagini per audit o grafica richiesta. Stripe riceve dati di pagamento, cliente e campagne consentite. Il fornitore email riceve indirizzo e informazioni di account o report per messaggi del servizio. I badge esterni caricano immagini dai rispettivi editori, che ricevono richiesta e normali dati di connessione."
   },
   "legalTerms": {
     "title": "Termini di servizio",

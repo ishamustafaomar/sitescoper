@@ -726,7 +726,9 @@
     "s9Body": "Quando configurada, a Google Ads recebe IDs de cliques e eventos de auditorias concluídas, registos, compras Fix Pass e subscrições Pro para medir e otimizar publicidade; pode definir cookies publicitários. No Reino Unido, UE/EEE, Suíça e regiões desconhecidas, tags e eventos aguardam aceitação de publicidade. Nos EUA, Canadá e Austrália funcionam sem aviso, salvo recusa nas Definições de cookies ou Global Privacy Control. Pode mudar cada finalidade a qualquer momento. A recusa impede novos eventos e elimina IDs locais; eventos bloqueados não são reenviados. IDs permitidos e parâmetros podem ser associados à primeira auditoria, conta e pagamento Stripe. Não há envios de conversões pagas ativos. Informações: https://business.safety.google/privacy/.",
     "s10Title": "10. Análise de visitantes",
     "s10Body": "A análise da Lovable não usa cookies, não guarda nada no dispositivo, não conserva IPs nem identifica visitantes. Regista páginas, origem, país, navegador, sistema operativo, dispositivo, duração, velocidade, erros e cliques. Detalhes por 90 dias e resumos diários por um ano. Onde pedimos, cliques aguardam aceitação de análise; noutros locais, são registados até recusar. Global Privacy Control bloqueia cliques. Visitas, duração, velocidade e erros são contados para todos, independentemente da escolha, sem cookies nem identificação. A Lovable recolhe estes dados para nós.",
-    "lovablePolicy": "Política de privacidade da Lovable"
+    "lovablePolicy": "Política de privacidade da Lovable",
+    "s11Title": "11. Fornecedores",
+    "s11Body": "A Lovable Cloud guarda contas, sessões, auditorias e atribuição interna. Google ou Lovable gere o início de sessão escolhido. Fornecedores de IA e rastreio recebem URLs públicos, conteúdo e imagens para auditorias ou arte solicitada. Stripe recebe dados de pagamento, cliente e campanhas permitidas. O fornecedor de email recebe o endereço e dados de conta ou relatório para mensagens do serviço. Os emblemas externos carregam imagens dos seus editores, que recebem o pedido e dados normais de ligação."
   },
   "legalTerms": {
     "title": "Termos de Serviço",
