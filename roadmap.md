@@ -1,5 +1,16 @@
 # Roadmap — Organic search growth (Sep 21, 2026)
 
+## Pre-ads funnel fixes (Dec 6, 2026)
+- [ ] Verify and preserve one truly accountless first audit on the homepage and /landing-page-audit; unify free-tier and auth wording.
+- [ ] Unify Pro pricing/trial and refund wording everywhere, using the Terms policy as source of truth.
+- [ ] Align crawl-page and analysis-dimension claims with actual behavior.
+- [ ] Add an indexable Fix Pass sales view for non-buyers while preserving the owner view.
+- [ ] Add day-25 Site Watch retention email, real change counts, Pro credit and dashboard offer.
+- [ ] Add one-site weekly rescans and localized digests with entitlement-based detail and opt-out controls.
+- [ ] Extend first-party attribution to ad click IDs, first audit/signup, Stripe metadata and consent-gated conversion events with no invented Google ID.
+- [ ] Keep /landing-page-audit form above the fold with the agreed ad promise.
+- [ ] Test guest, signed-in, purchase/retention, consent and responsive flows; run focused tests and build; update What's New in nine locales.
+
 ## Google Ads connection (Oct 23, 2026)
 - [x] DECIDED Oct 23: owner is not running paid ads.
 - [ ] Dec 6: owner can now run paid ads — plan first campaign (brief: Files ads/briefs/free_audit_launch.md). Goal (free audit) + audience (founders with no signups) + countries (English-speaking) decided; budget (~$30/month) decided; next: research offer, then campaign type. Google Ads billing still inactive.
