@@ -1,12 +1,19 @@
 import { z } from 'zod';
+import { permitsOrdinaryAds } from '@/lib/ad-consent';
 
 export const ATTRIBUTION_KEY = 'sitescoper:marketing-landing:v1';
 export const SESSION_KEY = 'sitescoper:marketing-session:v1';
 export const VISITS_KEY = 'sitescoper:marketing-paths:v1';
+const optionalParam = z.string().max(200).nullable().default(null);
 export const attributionSchema = z.object({
   utm_source: z.string().min(1).max(200),
   utm_medium: z.string().min(1).max(200),
   utm_campaign: z.string().max(200).nullable(),
+  utm_term: optionalParam,
+  utm_content: optionalParam,
+  gclid: optionalParam,
+  gbraid: optionalParam,
+  wbraid: optionalParam,
   landing_page: z.string().min(1).max(2048).refine(p => p.startsWith('/') && !p.startsWith('//') && !/[?#]/.test(p)),
   referrer: z.string().max(2048),
   captured_at: z.string().datetime(),
@@ -29,6 +36,11 @@ export function landingAttribution(url: URL, referrer: string, now: string): Mar
     utm_source: url.searchParams.get('utm_source')?.trim().slice(0, 200) || 'direct',
     utm_medium: url.searchParams.get('utm_medium')?.trim().slice(0, 200) || 'none',
     utm_campaign: url.searchParams.get('utm_campaign')?.trim().slice(0, 200) || null,
+    utm_term: url.searchParams.get('utm_term')?.trim().slice(0, 200) || null,
+    utm_content: url.searchParams.get('utm_content')?.trim().slice(0, 200) || null,
+    gclid: null,
+    gbraid: null,
+    wbraid: null,
     landing_page: url.pathname.slice(0, 2048),
     referrer: safeReferrer(referrer),
     captured_at: now,
@@ -43,21 +55,52 @@ export function visitAttribution(url: URL, stored: MarketingAttribution) {
   };
 }
 
+export function mergeAdvertisingAttribution(stored: MarketingAttribution, url: URL): MarketingAttribution {
+  const next = { ...stored };
+  for (const key of ['gclid', 'gbraid', 'wbraid'] as const) {
+    const value = url.searchParams.get(key)?.trim().slice(0, 200) || null;
+    if (!next[key] && value) next[key] = value;
+  }
+  return next;
+}
+
+export function stripAdvertisingAttribution(stored: MarketingAttribution): MarketingAttribution {
+  return { ...stored, gclid: null, gbraid: null, wbraid: null };
+}
+
 let fallbackLanding: MarketingAttribution | undefined;
 let fallbackSession: string | undefined;
 const fallbackPaths = new Set<string>();
+
+function persistLanding(value: MarketingAttribution) {
+  fallbackLanding = value;
+  try { localStorage.setItem(ATTRIBUTION_KEY, JSON.stringify(value)); } catch { /* Best effort. */ }
+}
 
 export function readLandingAttribution(): MarketingAttribution {
   try {
     const raw = localStorage.getItem(ATTRIBUTION_KEY);
     if (raw) {
       const parsed = attributionSchema.safeParse(JSON.parse(raw));
-      if (parsed.success) return parsed.data;
+      if (parsed.success) {
+        fallbackLanding = parsed.data;
+        return parsed.data;
+      }
     }
   } catch { /* Storage denial must not block the app. */ }
   fallbackLanding ??= landingAttribution(new URL(window.location.href), document.referrer, new Date().toISOString());
-  try { localStorage.setItem(ATTRIBUTION_KEY, JSON.stringify(fallbackLanding)); } catch { /* Best effort. */ }
+  persistLanding(fallbackLanding);
   return fallbackLanding;
+}
+
+/** Captures only first-landing ad IDs, only where ordinary ad measurement is permitted. */
+export async function captureAdvertisingAttribution(url: URL): Promise<MarketingAttribution> {
+  const stored = readLandingAttribution();
+  const permitted = await permitsOrdinaryAds();
+  const latest = readLandingAttribution();
+  const next = permitted ? mergeAdvertisingAttribution(latest, url) : stripAdvertisingAttribution(latest);
+  if (JSON.stringify(next) !== JSON.stringify(stored) || !permitted) persistLanding(next);
+  return next;
 }
 
 /** A random identifier expires after 30 minutes of inactivity; no device characteristics are collected. */

@@ -1,8 +1,8 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate } from "@/lib/router-compat";
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
-import { Download, Trash2, Loader2, Shield, User as UserIcon, Globe } from "lucide-react";
+import { Bell, Download, Trash2, Loader2, Shield, User as UserIcon, Globe } from "lucide-react";
 import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/components/AuthProvider";
@@ -22,6 +22,8 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Input } from "@/components/ui/input";
+import { Switch } from "@/components/ui/switch";
+import { getWeeklyRescanPreference, setWeeklyRescanPreference } from "@/lib/weekly-rescan.functions";
 
 export default function Account() {
   const { t } = useTranslation();
@@ -31,6 +33,26 @@ export default function Account() {
   const [exporting, setExporting] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [confirmText, setConfirmText] = useState("");
+  const [weeklyEnabled, setWeeklyEnabled] = useState(true);
+  const [weeklySaving, setWeeklySaving] = useState(false);
+
+  useEffect(() => {
+    if (!user) return;
+    getWeeklyRescanPreference().then((value) => setWeeklyEnabled(value.enabled)).catch(() => {});
+  }, [user?.id]);
+
+  const changeWeeklyPreference = async (enabled: boolean) => {
+    setWeeklyEnabled(enabled);
+    setWeeklySaving(true);
+    try {
+      await setWeeklyRescanPreference({ data: { enabled } });
+    } catch {
+      setWeeklyEnabled(!enabled);
+      toast({ title: t("account.weeklyFailed"), variant: "destructive" });
+    } finally {
+      setWeeklySaving(false);
+    }
+  };
 
   const handleExport = async () => {
     if (!user) return;
@@ -124,6 +146,17 @@ export default function Account() {
 
           {/* Plan & billing */}
           <SubscriptionCard />
+
+          {/* Weekly re-scan email */}
+          <section className="bg-card border border-border rounded-2xl p-6 flex items-start justify-between gap-4">
+            <div className="space-y-1">
+              <h2 className="font-heading font-semibold flex items-center gap-2">
+                <Bell className="h-4 w-4 text-muted-foreground" /> {t("account.weeklyTitle")}
+              </h2>
+              <p className="text-sm text-muted-foreground font-body">{t("account.weeklyDesc")}</p>
+            </div>
+            <Switch checked={weeklyEnabled} disabled={weeklySaving} onCheckedChange={changeWeeklyPreference} aria-label={t("account.weeklyToggle")} />
+          </section>
 
           {/* GDPR */}
           <section className="bg-card border border-border rounded-2xl p-6 space-y-6">

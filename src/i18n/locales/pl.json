@@ -19,12 +19,12 @@
     "fixPass": "Pakiet poprawek $9"
   },
   "hero": {
-    "badge": "Napędzane przez Gemini 2.5 Pro · 20+ wymiarów analizy",
+    "badge": "Napędzane przez Gemini 2.5 Pro · 6–9 kategorii analizy",
     "title1": "Brutalnie szczery",
     "title2": "audyt Twojej strony",
     "title3": "w mniej niż 30 sekund.",
     "subtitle": "Otrzymaj taką opinię, jaką dałby doświadczony partner YC — z 7-dniowym planem działania, porównaniem do konkurencji i konkretnymi propozycjami tekstów, które możesz wdrożyć już dziś.",
-    "signUpForThree": "Wykonaj pierwszy audyt — bez konta",
+    "signUpForThree": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie.",
     "freemium": "Freemium — bez karty",
     "export": "Eksport do PDF i link do udostępnienia",
     "badgeFoundersLine": "Stworzone przez założycieli, dla założycieli",
@@ -33,14 +33,14 @@
     "actionableFixes": "Audyt strony z AI: poprawki UX i SEO w 60 sekund.",
     "description": "<1>Audytor stron opartych na AI</1>, który pomija 200-punktową listę kontrolną i podaje 3 poprawki UX, SEO i copy, które faktycznie warto wdrożyć w tym tygodniu — z planem działania w prostym języku, jaki zatwierdziłby doświadczony strateg produktu.",
     "freePlanBadge": "Plan darmowy · 3 pełne skany miesięcznie · Bez karty kredytowej",
-    "freeScansFootnote": "Pierwszy audyt bez konta · Bez karty · Wynik w około 60 sekund",
+    "freeScansFootnote": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie.",
     "multiPageCrawl": "Głębokie skanowanie wielu podstron",
     "createAccountCta": "Załóż darmowe konto",
     "createAccountSub": "— zachowuje historię raportów i pozwala ponownie skanować po każdej poprawce.",
     "upgradeCta": "Przejdź na Pro",
     "upgradeSub": "— nielimitowane skany, głębokie skanowanie wielu podstron, eksport do PDF i linki do udostępnienia.",
     "evidenceCaption": "Prawdziwy werdykt, nie lista kontrolna. Każdy skan oceniany jest w ten sam sposób.",
-    "proofNoCard": "Bez konta przy pierwszym audycie — 3 pełne audyty miesięcznie po rejestracji",
+    "proofNoCard": "Karta kredytowa nie jest wymagana",
     "proofSpeed": "Pełny raport w około 60 sekund",
     "proofSample": "Zobacz prawdziwy przykładowy raport"
   },
@@ -116,7 +116,11 @@
     "confirm": "Usuń trwale",
     "deleted": "Konto usunięte",
     "deletedDesc": "Twoje konto i wszystkie powiązane dane zostały usunięte.",
-    "exported": "Dane wyeksportowane"
+    "exported": "Dane wyeksportowane",
+    "weeklyTitle": "E-mail z cotygodniowym audytem",
+    "weeklyDesc": "Jeden automatyczny ponowny audyt najnowszej strony co tydzień. Wyłącz e-maile tutaj lub przez link rezygnacji dodawany do każdej wiadomości.",
+    "weeklyToggle": "E-mail z cotygodniowym audytem",
+    "weeklyFailed": "Nie udało się zapisać tego ustawienia"
   },
   "footer": {
     "tagline": "Analiza stron internetowych oparta na AI",
@@ -146,7 +150,7 @@
   },
   "pricing": {
     "title": "Prosty, uczciwy cennik",
-    "subtitle": "Wypróbuj SiteScoper za darmo — 3 skany miesięcznie, bez karty. Gdy będziesz gotowy działać szybciej, przejdź na Pro.",
+    "subtitle": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie. Pro: 19 USD/mies. lub 15 USD/mies. przy rozliczeniu rocznym (180 USD).",
     "subtitlePro": "Korzystasz z Pro — dziękujemy za wspieranie SiteScoper. W każdej chwili zarządzaj lub anuluj swój plan z poziomu konta.",
     "startFree": "Zacznij za darmo",
     "goDashboard": "Przejdź do panelu",
@@ -167,18 +171,20 @@
     "trialSubAnnual": "Za darmo przez 7 dni, potem 180 USD/rok. Anuluj w dowolnym momencie przed jego zakończeniem.",
     "freeNoChat": "Bez czatu AI, eksportu PDF i porównania z konkurencją",
     "guaranteeTitle": "30-dniowa gwarancja zwrotu pieniędzy",
-    "guaranteeBody": "Jeśli SiteScoper nie znajdzie co najmniej trzech poprawek wartych wdrożenia, napisz do nas w ciągu 30 dni, a zwrócimy całą kwotę. Bez formularzy, bez pytań.",
+    "guaranteeBody": "Tak — 30 dni, bez pytań. Napisz do nas, a zwrócimy pełną kwotę.",
     "faqTitle": "Pytania o cennik",
     "faq1q": "Czy potrzebuję karty kredytowej, aby wypróbować SiteScoper?",
-    "faq1a": "Nie. Darmowy plan daje Ci trzy pełne audyty miesięcznie bez karty. Karta jest potrzebna tylko, jeśli rozpoczynasz 7-dniowy okres próbny Pro.",
+    "faq1a": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie. Karta jest potrzebna tylko do rozpoczęcia 7-dniowego okresu próbnego Pro.",
     "faq2q": "Co się dzieje, gdy kończy się darmowy okres próbny?",
     "faq2a": "Rozliczenia Pro rozpoczynają się automatycznie zgodnie z wybranym planem. Anuluj w dowolnym momencie w trakcie okresu próbnego z poziomu konta, a nigdy nie zostaniesz obciążony opłatą.",
     "faq3q": "Czy mogę anulować w dowolnym momencie?",
     "faq3a": "Tak. Anuluj jednym kliknięciem ze strony swojego konta. Dostęp do Pro trwa do końca okresu, za który już zapłaciłeś.",
     "faq4q": "Jaka jest różnica między planem miesięcznym a rocznym?",
-    "faq4a": "Dokładnie te same funkcje. Plan roczny kosztuje 180 USD za rok, co daje 15 USD miesięcznie — dwa miesiące gratis w porównaniu z płatnością miesięczną.",
+    "faq4a": "Pro: 19 USD/mies. lub 15 USD/mies. przy rozliczeniu rocznym (180 USD).",
     "faq5q": "Czy oferujecie zwroty pieniędzy?",
-    "faq5a": "Tak — 30 dni, bez pytań. Napisz do nas, a zwrócimy pełną kwotę."
+    "faq5a": "Tak — 30 dni, bez pytań. Napisz do nas, a zwrócimy pełną kwotę.",
+    "proPriceSummary": "Pro: 19 USD/mies. lub 15 USD/mies. przy rozliczeniu rocznym (180 USD).",
+    "proTrialNote": "Zacznij od 7-dniowego bezpłatnego okresu próbnego."
   },
   "landing": {
     "cta": {
@@ -194,9 +200,9 @@
       "q1": "Czym różni się to od innych narzędzi SEO?",
       "a1": "Większość narzędzi SEO daje listę kontrolną problemów technicznych. SiteScoper działa jak doświadczony strateg produktu — ocenia Twój przekaz, pozycjonowanie, propozycję wartości i sygnały zaufania obok kwestii technicznych. Prawdziwa, konkretna opinia, którą naprawdę możesz wykorzystać.",
       "q2": "Czy naprawdę skanujecie całą moją stronę?",
-      "a2": "Skanujemy do 8 najważniejszych podstron — zwykle stronę główną, cennik, funkcje, dokumentację, o nas i rejestrację. Daje to AI wystarczający kontekst, aby zrozumieć Twój produkt, a nie tylko wejście na stronę.",
+      "a2": "Skanujemy do 9 najważniejszych podstron — zwykle stronę główną, cennik, funkcje, dokumentację, o nas i rejestrację. Daje to AI wystarczający kontekst, aby zrozumieć Twój produkt, a nie tylko wejście na stronę.",
       "q3": "Ile to kosztuje?",
-      "a3": "Otrzymujesz 3 darmowe skany strony miesięcznie bez karty kredytowej. Aby uzyskać nielimitowane skany, głęboką symulację produktu, porównanie z konkurencją, eksport do PDF i czat z raportem, przejdź na SiteScoper Pro na stronie cennika.",
+      "a3": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie. Nielimitowane audyty, Site Watch, śledzenie wyników, porównania z konkurencją, PDF i czat z raportem.",
       "q4": "Jak dokładna jest opinia AI?",
       "a4": "AI napędzane jest przez czołowe modele (GPT-5 / Gemini Pro) z promptami dopracowanymi przez doświadczonych projektantów produktu. Nie jest idealne — ale konsekwentnie wychwytuje problemy, które przeoczają nawet doświadczeni założyciele.",
       "q5": "Czy mogę wyeksportować analizę?",
@@ -248,7 +254,7 @@
     },
     "categories": {
       "badge": "Co analizujemy",
-      "title": "20+ wymiarów doskonałości strony internetowej",
+      "title": "6–9 kategorii analizy z ustalonymi priorytetami",
       "subtitle": "Wykraczamy daleko poza powierzchowne SEO, aby ocenić, co naprawdę sprawia, że strona konwertuje, zatrzymuje i rośnie.",
       "c1t": "Produkt i propozycja wartości",
       "c1d": "Czy Twoja propozycja wartości jest jasna w 5 sekund? Czy produkt rozwiązuje realny problem?",
@@ -282,7 +288,7 @@
       "f1t": "Brutalnie szczera AI",
       "f1d": "Otrzymaj prawdziwą opinię o produkcie, nie generyczne listy kontrolne SEO. Jak partner YC oceniający Twoją stronę.",
       "f2t": "Skanowanie wielu podstron",
-      "f2d": "Skanujemy do 8 najważniejszych podstron — cennik, funkcje, dokumentację, rejestrację — dla głębokiego kontekstu.",
+      "f2d": "Skanujemy do 9 najważniejszych podstron — cennik, funkcje, dokumentację, rejestrację — dla głębokiego kontekstu.",
       "f3t": "Wnioski strategii produktowej",
       "f3d": "Pozycjonowanie, przekaz, klarowność propozycji wartości i sygnały zaufania — analizowane przez AI, które to rozumie.",
       "f4t": "Audyt SEO i techniczny",
@@ -299,7 +305,7 @@
     "whyPay": {
       "badge": "Prosty cennik",
       "title": "Zacznij za darmo. Przejdź na wyższy plan, gdy będziesz gotowy.",
-      "subtitle": "Każdy założyciel otrzymuje 3 darmowe skany miesięcznie. Działaj szybciej z SiteScoper Pro — nielimitowane skany, głęboka symulacja produktu, porównanie z konkurencją, czat z raportem i eksport do PDF.",
+      "subtitle": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie. Nielimitowane audyty, Site Watch, śledzenie wyników, porównania z konkurencją, PDF i czat z raportem.",
       "free": "Darmowy",
       "pro": "Pro",
       "perMonth": "/miesiąc",
@@ -317,11 +323,15 @@
       "pro4": "Czat z Twoim raportem (AI)",
       "pro5": "Eksport do PDF jednym kliknięciem",
       "pro6": "Nielimitowana, przeszukiwalna historia",
-      "pro7": "Priorytetowe skany napędzane przez Gemini"
+      "pro7": "Priorytetowe skany napędzane przez Gemini",
+      "proPriceSummary": "Pro: 19 USD/mies. lub 15 USD/mies. przy rozliczeniu rocznym (180 USD).",
+      "proTrial": "Zacznij od 7-dniowego bezpłatnego okresu próbnego.",
+      "pro8": "Site Watch / cotygodniowy monitoring",
+      "pro9": "Śledzenie wyników w czasie"
     },
     "scope": {
       "title": "Co naprawdę obejmuje audyt SiteScoper",
-      "intro": "Każde skanowanie wykonuje te same cztery przejścia po stronie — ten sam zakres, który konsultant pokrywa w płatnym audycie, w około minutę i prostym językiem.",
+      "intro": "Każde skanowanie obejmuje 6–9 kategorii analizy — zakres płatnego audytu konsultanta, w około minutę i prostym językiem.",
       "seo": {
         "title": "Audyty SEO, które wskazują poprawkę",
         "body": "Tytuły, metaopisy, struktura nagłówków, tagi kanoniczne, linkowanie wewnętrzne, dane strukturalne i indeksowalność. Zamiast tabeli zaliczone/niezaliczone dostajesz przepisany tytuł, brakujący blok schema i powód, dla którego to ma znaczenie."
@@ -446,7 +456,13 @@
       "tabLinks": "Linki",
       "tabPerf": "Wydajność",
       "tabA11y": "Dostępność"
-    }
+    },
+    "fixPassOfferTitle": "Site Watch kończy się za {{days}} dni",
+    "fixPassOfferExpired": "Site Watch zakończył się",
+    "fixPassOfferChanges": "{{count}} zmian/regresji od Twojego audytu.",
+    "fixPassOfferCredit": "Twoje 9 USD zostanie odliczone od pierwszego miesiąca Pro.",
+    "fixPassOfferReport": "Otwórz najnowszy raport",
+    "fixPassOfferCta": "Użyj mojego kredytu Pro 9 USD"
   },
   "admin": {
     "title": "Panel administratora — SiteScoper",
@@ -700,7 +716,9 @@
     "s7Title": "7. Dzieci",
     "s7Body": "SiteScoper nie jest przeznaczony dla użytkowników poniżej 13 roku życia. Nie zbieramy świadomie danych od dzieci.",
     "s8Title": "8. Zmiany w tej polityce",
-    "s8Body": "Możemy od czasu do czasu aktualizować tę politykę. Data „Ostatnia aktualizacja” na górze odzwierciedla najnowsze zmiany."
+    "s8Body": "Możemy od czasu do czasu aktualizować tę politykę. Data „Ostatnia aktualizacja” na górze odzwierciedla najnowsze zmiany.",
+    "s9Title": "9. Pomiar reklam",
+    "s9Body": "Po skonfigurowaniu pomiaru Google Ads możemy zapisywać identyfikatory kliknięć reklam i parametry kampanii z pierwszej strony docelowej oraz powiązać je z pierwszym audytem, kontem i danymi płatności, aby mierzyć rejestracje i zakupy. Tagi i zdarzenia konwersji Google działają tylko tam, gdzie jest to dozwolone. Pozostają wyłączone w regionach wymagających zgody lub gdy nie można jej ustalić; Global Privacy Control lub wyraźna odmowa blokuje je wszędzie. Możesz wycofać zgodę za pomocą sygnału prywatności przeglądarki; wewnętrzna atrybucja wizyt pozostaje oddzielna."
   },
   "legalTerms": {
     "title": "Warunki korzystania z usługi",
@@ -924,7 +942,7 @@
       "faq4q": "Czym różni się to od Semrush, Ahrefs czy SEOptimer?",
       "faq4a": "Te narzędzia to doskonałe skanery oparte na regułach, skierowane do profesjonalistów SEO. SiteScoper jest zaprojektowany dla założycieli, indie hackerów i właścicieli małych firm, którzy chcą jasnej, uporządkowanej listy poprawek — a nie 200-wierszowego arkusza kalkulacyjnego.",
       "faq5q": "Czy jest darmowy audyt strony?",
-      "faq5a": "Tak. Każde nowe konto otrzymuje darmowy audyt, dzięki czemu możesz zobaczyć pełny raport przed przejściem na wyższy plan.",
+      "faq5a": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie.",
       "ctaTitle": "Przeaudytuj swoją stronę w 60 sekund",
       "ctaBody": "Darmowe wypróbowanie, bez karty kredytowej. Zobacz, co AI SiteScoper wykryje na Twojej stronie głównej przed kolejną premierą."
     },
@@ -1374,7 +1392,7 @@
   },
   "index": {
     "metaTitle": "Przestań zgadywać, zacznij rosnąć — Audytor stron AI w 60 sekund | SiteScoper",
-    "metaDescription": "SiteScoper to audytor stron AI, który dostarcza konkretne poprawki UX i SEO w 60 sekund. Zacznij za darmo — 3 pełne skany miesięcznie, bez karty kredytowej.",
+    "metaDescription": "Pierwszy audyt nie wymaga konta. Utwórz darmowe konto, aby wykonywać 3 audyty miesięcznie. Pełny raport w około 60 sekund.",
     "ogTitle": "Audytor UX stron AI i natychmiastowy sprawdzacz SEO | SiteScoper",
     "ogDescription": "Natychmiastowy audyt AI UX, SEO i konwersji Twojej strony. 3 poprawki naprawdę warte wdrożenia w tym tygodniu.",
     "visitSite": "Odwiedź stronę",
@@ -1409,17 +1427,17 @@
     "upsellP3": "Eksport do PDF i linki do udostępniania",
     "upsellP4": "Porównanie z konkurencją obok siebie",
     "upsellCta": "Rozpocznij 7-dniowy okres próbny",
-    "upsellSub": "Potem 15 USD/mies. rozliczane rocznie. Anuluj w dowolnym momencie, zwrot w 30 dni.",
+    "upsellSub": "Pro: 19 USD/mies. lub 15 USD/mies. przy rozliczeniu rocznym (180 USD). 30-dniowa gwarancja zwrotu pieniędzy, bez pytań.",
     "anonUsedTitle": "Wykorzystałeś darmowy audyt",
     "anonUsedDesc": "Załóż darmowe konto, aby wykonywać kolejne audyty i zachować raporty.",
     "downloadNeedsAccount": "Pobierz ten raport — darmowe konto",
     "guestGateTitle": "Twój raport jest gotowy. Zachowaj go.",
     "guestGateBody": "Ten audyt jest przechowywany przez 24 godziny. Załóż darmowe konto, a trafi prosto do panelu — nic nie przepadnie.",
-    "guestGateP1": "Pobierz ten raport w PDF",
-    "guestGateP2": "Zapisz go w panelu i skanuj ponownie po poprawkach",
-    "guestGateP3": "Raporty z Twoją marką dla klientów",
-    "guestGateP4": "Audytuj kolejne strony",
-    "guestGateCta": "Załóż darmowe konto, aby zapisać i pobrać ten raport",
+    "guestGateP1": "Zapisz ten raport w panelu",
+    "guestGateP2": "Wykonuj 3 audyty miesięcznie",
+    "guestGateP3": "Zachowaj historię raportów",
+    "guestGateP4": "Skanuj ponownie po każdej poprawce",
+    "guestGateCta": "Utwórz darmowe konto, aby zapisać ten raport",
     "guestGateSub": "Bez karty. Zajmuje około 20 sekund."
   },
   "semrush": {
@@ -1537,7 +1555,7 @@
       },
       "trialAndAnnual": {
         "title": "7-dniowy darmowy okres próbny, rozliczenie roczne i obietnica zwrotu pieniędzy",
-        "desc": "Pro zaczyna się teraz od 7-dniowego darmowego okresu próbnego. Jest plan roczny za 180 USD (dwa miesiące gratis, 15 USD/miesiąc), a każdy płatny plan jest objęty 30-dniową gwarancją zwrotu pieniędzy. Uruchomiono też dwie nowe strony referencyjne: porównanie narzędzi do audytu stron AI oraz stronę ze statystykami audytu stron opartymi na źródłach."
+        "desc": "Pro zaczyna się teraz od 7-dniowego darmowego okresu próbnego. Jest plan roczny za 180 USD (dwa miesiące gratis, 15 USD/miesiąc), a każdy płatny plan jest objęty 30-dniową gwarancją zwrotu pieniędzy. Uruchomiono też dwie nowe strony referencyjne: porównanie narzędzi do audytu stron AI oraz stronę ze statystykami audytu stron opartymi na źródłach. 30-dniowa gwarancja zwrotu pieniędzy, bez pytań."
       },
       "moreLanguages": {
         "title": "SiteScoper mówi teraz w 9 językach",
@@ -1602,6 +1620,10 @@
       "findingLabels": {
         "title": "Ustalenia oznaczone jako zweryfikowane lub hipoteza AI",
         "desc": "Każde ustalenie w raporcie jest oznaczone, aby odróżnić problemy potwierdzone technicznie od wniosków AI, a audyty nie podają już statystyk bez źródła jako faktów."
+      },
+      "preAdsFunnel": {
+        "title": "Prostsza ścieżka od audytu do Pro",
+        "desc": "Pierwszy audyt nadal nie wymaga konta, ceny i zwroty są spójne, Fix Pass za 9 USD ma publiczną stronę, a cotygodniowe raporty i przypomnienia o wygaśnięciu pomagają śledzić poprawki."
       }
     }
   },
@@ -1747,7 +1769,21 @@
     "wildcardTitle": "Przetestuj dowolny adres",
     "wildcardDesc": "Twoje konto może odblokować narzędzia Fix Pass dla dowolnego adresu. Wpisz go poniżej.",
     "signedOutTitle": "Zaloguj się, aby zobaczyć swój Fix Pass",
-    "signedOutDesc": "Kupiłeś pass za 9 $? Zaloguj się tym samym e-mailem co przy płatności, a poprawki, PDF i Site Watch pojawią się tutaj."
+    "signedOutDesc": "Kupiłeś pass za 9 $? Zaloguj się tym samym e-mailem co przy płatności, a poprawki, PDF i Site Watch pojawią się tutaj.",
+    "salesTitle": "Poprawki gotowe do wklejenia",
+    "salesSubtitle": "Zamień audyt w konkretne zmiany bez kolejnej subskrypcji.",
+    "salesCta": "Najpierw wykonaj darmowy audyt.",
+    "salesCtaNote": "Fix Pass kupisz wewnątrz raportu.",
+    "salesOneTime": "Jednorazowa płatność",
+    "salesIncludes": "Co zawiera",
+    "salesBenefit1": "Poprawki kodu gotowe do wklejenia",
+    "salesBenefit2": "Eksport PDF",
+    "salesBenefit3": "30 dni Site Watch",
+    "salesWhoTitle": "Dla kogo",
+    "salesWhoBody": "Dla founderów, którzy mają już raport i chcą samodzielnie wdrożyć najważniejsze poprawki.",
+    "salesCompare": "Fix Pass to jednorazowe wsparcie za 9 USD dla jednego raportu; Pro kosztuje 19 USD/mies. i oferuje nielimitowane audyty oraz stały monitoring.",
+    "salesSampleTitle": "Przykładowa poprawka kodu",
+    "salesSampleDesc": "Przykład ilustracyjny — twój pass generuje poprawki na podstawie własnego audytu."
   },
   "roastComparison": {
     "title": "Roast strony: cztery narzędzia w porównaniu",

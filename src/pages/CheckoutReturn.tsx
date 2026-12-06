@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { useSubscription } from "@/hooks/useSubscription";
 import { useAuth } from "@/components/AuthProvider";
 import { useTranslation } from "react-i18next";
+import { trackAdConversion } from "@/lib/ad-conversions";
 
 export default function CheckoutReturn() {
   const { t } = useTranslation();
@@ -37,6 +38,18 @@ export default function CheckoutReturn() {
       cancelled = true;
     };
   }, [sessionId, user?.id, fixPassDone]);
+
+  useEffect(() => {
+    if (fixPassDone && sessionId) {
+      void trackAdConversion("fix_pass_purchase", { value: 9, currency: "USD", transaction_id: sessionId }, sessionId);
+    }
+  }, [fixPassDone, sessionId]);
+
+  useEffect(() => {
+    if (isPro && sessionId) {
+      void trackAdConversion("pro_subscribe", { value: 19, currency: "USD", transaction_id: sessionId }, sessionId);
+    }
+  }, [isPro, sessionId]);
 
   useEffect(() => {
     if (isPro || fixPassDone || waited > 20) return;

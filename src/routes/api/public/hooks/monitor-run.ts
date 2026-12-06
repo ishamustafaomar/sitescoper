@@ -55,6 +55,8 @@ export const Route = createFileRoute("/api/public/hooks/monitor-run")({
         let checked = 0;
         let changed = 0;
         let digests = 0;
+        let retentionEmails = 0;
+        let weeklyRescans = 0;
 
         try {
           // ---- 1. check the monitors that are due -----------------------
@@ -230,6 +232,48 @@ export const Route = createFileRoute("/api/public/hooks/monitor-run")({
               .update({ last_digest_at: now.toISOString() })
               .eq("user_id", s.user_id);
           }
+
+          // ---- 3. Fix Pass day-25 retention ---------------------------
+          const { data: expiringPasses } = await supabaseAdmin
+            .from("fix_passes")
+            .select("id,user_id,url,analysis_id,stripe_session_id,environment,created_at,expires_at,day_25_email_sent_at,pro_credit_promotion_code_id,pro_credit_coupon_id,pro_credit_customer_id,pro_credit_created_at")
+            .eq("status", "active")
+            .is("day_25_email_sent_at", null)
+            .gt("expires_at", now.toISOString())
+            .lte("expires_at", new Date(now.getTime() + 5 * 86_400_000).toISOString())
+            .order("expires_at", { ascending: true })
+            .limit(10);
+          const { ensureFixPassProCredit, retentionDetails } = await import("@/lib/fix-pass-retention.server");
+          for (const pass of expiringPasses ?? []) {
+            const { data: authUser } = await supabaseAdmin.auth.admin.getUserById(pass.user_id);
+            const email = authUser?.user?.email;
+            if (!email) continue;
+            const details = await retentionDetails(supabaseAdmin, pass);
+            await ensureFixPassProCredit(supabaseAdmin, pass, email);
+            try {
+              await sendTemplateEmail("fix-pass-expiry", email, {
+                templateData: {
+                  changeCount: details.changeCount,
+                  reportUrl: `https://sitescoper.com${details.latestReportPath}`,
+                  daysLeft: 5,
+                },
+                idempotencyKey: `fix-pass-expiry-${pass.id}`,
+              });
+              await supabaseAdmin.from("fix_passes").update({ day_25_email_sent_at: now.toISOString() }).eq("id", pass.id);
+              retentionEmails += 1;
+            } catch (err) {
+              console.error("Fix Pass expiry email failed", pass.id, err);
+            }
+          }
+
+          // ---- 4. Weekly full-audit rescan ----------------------------
+          const { runWeeklyRescans } = await import("@/lib/weekly-rescan.server");
+          weeklyRescans = await runWeeklyRescans({
+            admin: supabaseAdmin,
+            now,
+            cronSecret: request.headers.get("x-cron-secret") ?? "",
+            sendEmail: sendTemplateEmail,
+          });
         } catch (err) {
           await supabaseAdmin
             .from("job_leases")
@@ -247,7 +291,7 @@ export const Route = createFileRoute("/api/public/hooks/monitor-run")({
           .update({ locked_until: new Date().toISOString() })
           .eq("job_name", JOB);
 
-        return Response.json({ ok: true, checked, changed, digests });
+        return Response.json({ ok: true, checked, changed, digests, retentionEmails, weeklyRescans });
       },
     },
   },

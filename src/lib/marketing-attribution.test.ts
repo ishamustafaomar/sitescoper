@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { landingAttribution, visitAttribution, visitSchema, safeReferrer, reserveVisit } from './marketing-attribution';
+import { landingAttribution, visitAttribution, visitSchema, safeReferrer, reserveVisit, mergeAdvertisingAttribution, stripAdvertisingAttribution } from './marketing-attribution';
 
 describe('first-party attribution rules', () => {
   const landing = landingAttribution(new URL('https://sitescoper.com/?utm_source=test&utm_medium=test&utm_campaign=launch'), 'https://example.com/article?email=private#secret', '2026-10-17T05:18:00.000Z');
@@ -23,6 +23,12 @@ describe('first-party attribution rules', () => {
   });
   it('does not collect referrer query strings or fragments', () => {
     expect(safeReferrer('https://example.com/article?email=private#secret')).toBe('https://example.com/article');
+  });
+  it('captures first-landing ad IDs without replacing them on later clicks', () => {
+    const first = mergeAdvertisingAttribution(landing, new URL('https://sitescoper.com/?gclid=first-click&gbraid=first-braid'));
+    const later = mergeAdvertisingAttribution(first, new URL('https://sitescoper.com/pricing?gclid=second-click&wbraid=app-click'));
+    expect(later).toMatchObject({ gclid: 'first-click', gbraid: 'first-braid', wbraid: 'app-click' });
+    expect(stripAdvertisingAttribution(later)).toMatchObject({ gclid: null, gbraid: null, wbraid: null });
   });
   it('rejects external paths and forged user IDs are stripped', () => {
     const input = { path: '/', ...landing, session_id: '31bd3112-dbb7-40fc-8f32-4e86b4acdb6c', user_id: 'forged' };

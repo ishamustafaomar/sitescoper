@@ -4,7 +4,7 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers":
-    "authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version, x-anon-session",
+    "authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version, x-anon-session, x-cron-secret, x-weekly-user-id",
 };
 
 const FIRECRAWL_V2 = "https://api.firecrawl.dev/v2";
@@ -300,7 +300,23 @@ serve(async (req) => {
   // then progress events are emitted as the crawl progresses.
   let userId: string | null = null;
   let inputUrl: string | null = null;
+  let systemRescan = false;
   try {
+    // The existing scheduler may run one weekly report for an existing account.
+    // This changes caller authentication only; crawl and analysis behavior is unchanged.
+    const cronSecret = req.headers.get("x-cron-secret");
+    const weeklyUserId = req.headers.get("x-weekly-user-id") ?? "";
+    if (cronSecret && /^[0-9a-f-]{36}$/i.test(weeklyUserId)) {
+      const cronAdmin = createClient(
+        Deno.env.get("SUPABASE_URL")!,
+        Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
+      );
+      const { data: cronRow } = await cronAdmin.from("internal_cron_secret").select("secret").eq("id", 1).maybeSingle();
+      if (cronRow?.secret && cronRow.secret === cronSecret) {
+        userId = weeklyUserId;
+        systemRescan = true;
+      }
+    }
     // Either an authenticated user, OR one free anonymous audit per browser session.
     const authHeader = req.headers.get("Authorization");
     const anonSession = (req.headers.get("x-anon-session") || "").trim();
@@ -369,7 +385,7 @@ serve(async (req) => {
           { status: 429, headers: { ...corsHeaders, "Content-Type": "application/json" } },
         );
       }
-    } else {
+    } else if (!systemRescan) {
       // Server-side quota enforcement. Duplicated intentionally so callers can't
       // skip the check-scan-quota function by invoking scrape-website directly.
       const FREE_SCANS_PER_MONTH = 3;
@@ -466,7 +482,7 @@ serve(async (req) => {
           .select("id")
           .maybeSingle();
         anonUsageId = usageRow?.id ?? null;
-      } else {
+      } else if (!systemRescan) {
         await admin.from("scan_usage").insert({ user_id: userId, url: inputUrl });
       }
     } catch (logErr) {

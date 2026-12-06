@@ -109,6 +109,7 @@ export type Database = {
           created_at: string
           custom_instructions: string | null
           id: string
+          marketing_attribution: Json | null
           overall_score: number
           scrape_data: Json | null
           share_token: string | null
@@ -123,6 +124,7 @@ export type Database = {
           created_at?: string
           custom_instructions?: string | null
           id?: string
+          marketing_attribution?: Json | null
           overall_score: number
           scrape_data?: Json | null
           share_token?: string | null
@@ -136,6 +138,7 @@ export type Database = {
           created_at?: string
           custom_instructions?: string | null
           id?: string
+          marketing_attribution?: Json | null
           overall_score?: number
           scrape_data?: Json | null
           share_token?: string | null
@@ -220,6 +223,7 @@ export type Database = {
           expires_at: string
           id: string
           ip_hash: string | null
+          marketing_attribution: Json | null
           overall_score: number
           scrape_data: Json | null
           session_id: string
@@ -236,6 +240,7 @@ export type Database = {
           expires_at?: string
           id?: string
           ip_hash?: string | null
+          marketing_attribution?: Json | null
           overall_score: number
           scrape_data?: Json | null
           session_id: string
@@ -251,6 +256,7 @@ export type Database = {
           expires_at?: string
           id?: string
           ip_hash?: string | null
+          marketing_attribution?: Json | null
           overall_score?: number
           scrape_data?: Json | null
           session_id?: string
@@ -409,10 +415,15 @@ export type Database = {
           amount_cents: number | null
           analysis_id: string | null
           created_at: string
+          day_25_email_sent_at: string | null
           environment: string
           expires_at: string
           id: string
           price_id: string | null
+          pro_credit_coupon_id: string | null
+          pro_credit_created_at: string | null
+          pro_credit_customer_id: string | null
+          pro_credit_promotion_code_id: string | null
           status: string
           stripe_session_id: string | null
           url: string
@@ -423,10 +434,15 @@ export type Database = {
           amount_cents?: number | null
           analysis_id?: string | null
           created_at?: string
+          day_25_email_sent_at?: string | null
           environment?: string
           expires_at?: string
           id?: string
           price_id?: string | null
+          pro_credit_coupon_id?: string | null
+          pro_credit_created_at?: string | null
+          pro_credit_customer_id?: string | null
+          pro_credit_promotion_code_id?: string | null
           status?: string
           stripe_session_id?: string | null
           url: string
@@ -436,10 +452,15 @@ export type Database = {
           amount_cents?: number | null
           analysis_id?: string | null
           created_at?: string
+          day_25_email_sent_at?: string | null
           environment?: string
           expires_at?: string
           id?: string
           price_id?: string | null
+          pro_credit_coupon_id?: string | null
+          pro_credit_created_at?: string | null
+          pro_credit_customer_id?: string | null
+          pro_credit_promotion_code_id?: string | null
           status?: string
           stripe_session_id?: string | null
           url?: string
@@ -630,23 +651,32 @@ export type Database = {
           email_enabled: boolean
           frequency: string
           last_digest_at: string | null
+          last_weekly_rescan_analysis_id: string | null
+          last_weekly_rescan_at: string | null
           updated_at: string
           user_id: string
+          weekly_rescan_email_enabled: boolean
         }
         ComputedFields: never
         Insert: {
           email_enabled?: boolean
           frequency?: string
           last_digest_at?: string | null
+          last_weekly_rescan_analysis_id?: string | null
+          last_weekly_rescan_at?: string | null
           updated_at?: string
           user_id: string
+          weekly_rescan_email_enabled?: boolean
         }
         Update: {
           email_enabled?: boolean
           frequency?: string
           last_digest_at?: string | null
+          last_weekly_rescan_analysis_id?: string | null
+          last_weekly_rescan_at?: string | null
           updated_at?: string
           user_id?: string
+          weekly_rescan_email_enabled?: boolean
         }
         Relationships: []
       }
@@ -816,6 +846,7 @@ export type Database = {
           created_at: string
           display_name: string | null
           id: string
+          marketing_attribution: Json | null
           onboarding_completed: boolean
           signup_landing_page: string | null
           signup_referrer: string | null
@@ -832,6 +863,7 @@ export type Database = {
           created_at?: string
           display_name?: string | null
           id?: string
+          marketing_attribution?: Json | null
           onboarding_completed?: boolean
           signup_landing_page?: string | null
           signup_referrer?: string | null
@@ -847,6 +879,7 @@ export type Database = {
           created_at?: string
           display_name?: string | null
           id?: string
+          marketing_attribution?: Json | null
           onboarding_completed?: boolean
           signup_landing_page?: string | null
           signup_referrer?: string | null
@@ -1398,6 +1431,7 @@ export type Database = {
           created_at: string
           custom_instructions: string | null
           id: string
+          marketing_attribution: Json | null
           overall_score: number
           scrape_data: Json | null
           share_token: string | null
@@ -1420,6 +1454,7 @@ export type Database = {
           created_at: string
           custom_instructions: string | null
           id: string
+          marketing_attribution: Json | null
           overall_score: number
           scrape_data: Json | null
           share_token: string | null

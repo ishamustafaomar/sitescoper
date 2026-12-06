@@ -29,6 +29,8 @@ const PRO_PERKS: string[] = [
   "1-click PDF export",
   "Unlimited, searchable history",
   "Priority Gemini-powered scans",
+  "Site Watch / weekly monitoring",
+  "Score tracking over time",
 ];
 
 /** Monthly $19; annual $180 = $15/mo, two months free. */
@@ -44,6 +46,12 @@ export default function Pricing() {
   const { t } = useTranslation();
   const [checkoutOpen, setCheckoutOpen] = useState(false);
   const [interval, setInterval] = useState<"monthly" | "annual">("annual");
+
+  useEffect(() => {
+    if (typeof window !== "undefined" && new URLSearchParams(window.location.search).get("interval") === "monthly") {
+      setInterval("monthly");
+    }
+  }, []);
 
   useEffect(() => {
     if (typeof window === "undefined" || window.location.hash !== "#fix-pass") return;
@@ -139,7 +147,7 @@ export default function Pricing() {
             </ul>
             <Button
               variant="outline"
-              onClick={() => navigate(user ? (isPro ? "/account" : "/dashboard") : "/auth")}
+              onClick={() => navigate(user ? (isPro ? "/account" : "/dashboard") : "/")}
               disabled={isPro && !FREE_PRO_MODE}
             >
               {FREE_PRO_MODE
@@ -170,11 +178,6 @@ export default function Pricing() {
               ) : (
                 <div className="text-right">
                   <div className="flex items-baseline gap-2 justify-end">
-                    {interval === "annual" && (
-                      <span className="text-lg font-heading font-bold text-muted-foreground line-through">
-                        ${MONTHLY_PRICE}
-                      </span>
-                    )}
                     <span className="text-4xl font-heading font-bold">
                       ${interval === "annual" ? ANNUAL_MONTHLY : MONTHLY_PRICE}
                     </span>
@@ -188,6 +191,12 @@ export default function Pricing() {
                 </div>
               )}
             </div>
+            {!FREE_PRO_MODE && (
+              <div className="mb-5 space-y-1 text-xs font-body text-muted-foreground">
+                <p>{t("pricing.proPriceSummary")}</p>
+                <p>{t("pricing.proTrialNote")}</p>
+              </div>
+            )}
             <ul className="space-y-2 mb-6 flex-1">
               {PRO_PERKS.map((p) => (
                 <li key={p} className="flex items-start gap-2 text-sm font-body">

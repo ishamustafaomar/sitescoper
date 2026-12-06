@@ -19,12 +19,12 @@
     "fixPass": "Fix Pass $9"
   },
   "hero": {
-    "badge": "Aangedreven door Gemini 2.5 Pro · 20+ analysedimensies",
+    "badge": "Aangedreven door Gemini 2.5 Pro · 6–9 analysecategorieën",
     "title1": "Een keihard eerlijke",
     "title2": "audit van je site",
     "title3": "in minder dan 30 seconden.",
     "subtitle": "Krijg het soort feedback dat een ervaren YC-partner je zou geven — met een 7-dagen actieplan, benchmarks van vergelijkbare sites en concrete tekstherschrijvingen die je vandaag nog kunt doorvoeren.",
-    "signUpForThree": "Doe je eerste audit — geen account nodig",
+    "signUpForThree": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand.",
     "freemium": "Freemium — geen kaart nodig",
     "export": "PDF- & deel-link-export",
     "badgeFoundersLine": "Gebouwd door founders, voor founders",
@@ -33,14 +33,14 @@
     "actionableFixes": "AI-websiteaudit: UX- en SEO-fixes in 60 seconden.",
     "description": "De <1>AI-website-auditor</1> die de checklist van 200 regels overslaat en je de 3 UX-, SEO- en tekstfixes geeft die deze week écht de moeite waard zijn — met een actieplan in gewone taal dat een senior productstrateeg zou goedkeuren.",
     "freePlanBadge": "Gratis plan · 3 volledige scans per maand · Geen creditcard",
-    "freeScansFootnote": "Eerste audit zonder account · Geen creditcard · Resultaat in ongeveer 60 seconden",
+    "freeScansFootnote": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand.",
     "multiPageCrawl": "Diepe multi-pagina crawl",
     "createAccountCta": "Maak een gratis account aan",
     "createAccountSub": "— bewaart je rapportgeschiedenis en laat je opnieuw scannen na elke fix.",
     "upgradeCta": "Ga Pro",
     "upgradeSub": "— onbeperkte scans, diepe multi-pagina crawls, PDF- en deel-link-exports.",
     "evidenceCaption": "Een echt oordeel, geen checklist. Elke scan wordt op dezelfde manier beoordeeld.",
-    "proofNoCard": "Geen account voor je eerste audit — 3 volledige audits per maand na aanmelden",
+    "proofNoCard": "Geen creditcard nodig",
     "proofSpeed": "Volledig rapport in ongeveer 60 seconden",
     "proofSample": "Bekijk een echt voorbeeldrapport"
   },
@@ -116,7 +116,11 @@
     "confirm": "Permanent verwijderen",
     "deleted": "Account verwijderd",
     "deletedDesc": "Je account en alle bijbehorende gegevens zijn verwijderd.",
-    "exported": "Gegevens geëxporteerd"
+    "exported": "Gegevens geëxporteerd",
+    "weeklyTitle": "Wekelijkse herscan-e-mail",
+    "weeklyDesc": "Elke week één automatische herscan van je nieuwste site. Schakel e-mails hier uit of via de afmeldlink in elke e-mail.",
+    "weeklyToggle": "Wekelijkse herscan-e-mail",
+    "weeklyFailed": "Kan deze instelling niet opslaan"
   },
   "footer": {
     "tagline": "AI-gedreven websiteanalyse",
@@ -146,7 +150,7 @@
   },
   "pricing": {
     "title": "Eenvoudige, eerlijke prijzen",
-    "subtitle": "Probeer SiteScoper gratis — 3 scans per maand, geen kaart nodig. Klaar om sneller te schakelen? Upgrade naar Pro.",
+    "subtitle": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand. Pro: $19/maand of $15/maand bij jaarlijkse facturering ($180).",
     "subtitlePro": "Je hebt Pro — bedankt voor je steun aan SiteScoper. Beheer of zeg je abonnement op elk moment op vanuit je account.",
     "startFree": "Gratis starten",
     "goDashboard": "Naar dashboard",
@@ -167,18 +171,20 @@
     "trialSubAnnual": "Gratis gedurende 7 dagen, daarna $180/jaar. Op elk moment op te zeggen voordat de proefperiode eindigt.",
     "freeNoChat": "Geen AI-chat, PDF-export of concurrentievergelijking",
     "guaranteeTitle": "30 dagen niet-goed-geld-terug-garantie",
-    "guaranteeBody": "Als SiteScoper niet minstens drie fixes vindt die de moeite waard zijn, mail ons dan binnen 30 dagen en we betalen alles terug. Geen formulieren, geen vragen.",
+    "guaranteeBody": "Ja — 30 dagen, zonder vragen. Mail ons en we betalen het volledige bedrag terug.",
     "faqTitle": "Vragen over prijzen",
     "faq1q": "Heb ik een creditcard nodig om SiteScoper te proberen?",
-    "faq1a": "Nee. Het gratis plan geeft je drie volledige audits per maand zonder kaart. Een kaart is alleen nodig als je de proefperiode van 7 dagen voor Pro start.",
+    "faq1a": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand. Een kaart is alleen nodig als je de Pro-proefperiode van 7 dagen start.",
     "faq2q": "Wat gebeurt er als de gratis proefperiode eindigt?",
     "faq2a": "De facturering voor Pro start automatisch bij het gekozen plan. Zeg tijdens de proefperiode op elk moment op vanuit je account en er wordt nooit iets in rekening gebracht.",
     "faq3q": "Kan ik op elk moment opzeggen?",
     "faq3a": "Ja. Zeg op met één klik vanuit je accountpagina. Pro-toegang loopt door tot het einde van de periode die je al hebt betaald.",
     "faq4q": "Wat is het verschil tussen maandelijks en jaarlijks?",
-    "faq4a": "Precies dezelfde functies. Jaarlijks is $180 per jaar, wat neerkomt op $15 per maand — twee maanden gratis ten opzichte van maandelijks betalen.",
+    "faq4a": "Pro: $19/maand of $15/maand bij jaarlijkse facturering ($180).",
     "faq5q": "Bieden jullie terugbetalingen aan?",
-    "faq5a": "Ja — 30 dagen, geen vragen gesteld. Mail ons en we betalen volledig terug."
+    "faq5a": "Ja — 30 dagen, zonder vragen. Mail ons en we betalen het volledige bedrag terug.",
+    "proPriceSummary": "Pro: $19/maand of $15/maand bij jaarlijkse facturering ($180).",
+    "proTrialNote": "Begin met een gratis proefperiode van 7 dagen."
   },
   "landing": {
     "cta": {
@@ -194,9 +200,9 @@
       "q1": "Hoe is dit anders dan andere SEO-tools?",
       "a1": "De meeste SEO-tools geven je een checklist met technische problemen. SiteScoper gedraagt zich als een senior productstrateeg — het beoordeelt je boodschap, positionering, waardepropositie en vertrouwenssignalen naast de technische zaken. Echte, uitgesproken feedback die je daadwerkelijk kunt gebruiken.",
       "q2": "Crawlen jullie echt mijn hele site?",
-      "a2": "We crawlen tot 8 van je belangrijkste pagina's — meestal homepage, prijzen, functies, documentatie, over ons en aanmelden. Dit geeft de AI genoeg context om je product te begrijpen, niet alleen je voordeur.",
+      "a2": "We crawlen tot 9 van je belangrijkste pagina's — meestal homepage, prijzen, functies, documentatie, over ons en aanmelden. Dit geeft de AI genoeg context om je product te begrijpen, niet alleen je voordeur.",
       "q3": "Wat kost het?",
-      "a3": "Je krijgt 3 gratis websitescans per maand zonder creditcard. Voor onbeperkte scans, diepe productsimulatie, concurrentievergelijking, PDF-exports en chatten met je rapport, upgrade naar SiteScoper Pro op de prijzenpagina.",
+      "a3": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand. Onbeperkte audits, Site Watch, scoretracking, concurrentievergelijking, PDF-exports en chat met je rapport.",
       "q4": "Hoe accuraat is de AI-feedback?",
       "a4": "De AI wordt aangedreven door geavanceerde modellen (GPT-5 / Gemini Pro) met prompts afgestemd door ervaren productdesigners. Het is niet perfect — maar het spoort consistent problemen op die zelfs ervaren founders missen.",
       "q5": "Kan ik de analyse exporteren?",
@@ -248,7 +254,7 @@
     },
     "categories": {
       "badge": "Wat we analyseren",
-      "title": "20+ dimensies van website-excellentie",
+      "title": "6–9 analysecategorieën, voor jou geprioriteerd",
       "subtitle": "We gaan veel verder dan oppervlakkige SEO om te beoordelen wat een website écht laat converteren, behouden en groeien.",
       "c1t": "Product & waardepropositie",
       "c1d": "Is je waardepropositie in 5 seconden duidelijk? Lost het product een echt probleem op?",
@@ -282,7 +288,7 @@
       "f1t": "Keihard eerlijke AI",
       "f1d": "Krijg echte productfeedback, geen generieke SEO-checklists. Alsof een YC-partner je site beoordeelt.",
       "f2t": "Multi-pagina crawling",
-      "f2d": "We crawlen tot 8 van je belangrijkste pagina's — prijzen, functies, documentatie, aanmelden — voor diepere context.",
+      "f2d": "We crawlen tot 9 van je belangrijkste pagina's — prijzen, functies, documentatie, aanmelden — voor diepere context.",
       "f3t": "Productstrategie-inzichten",
       "f3d": "Positionering, boodschap, duidelijkheid van waardepropositie en vertrouwenssignalen — geanalyseerd door AI die het begrijpt.",
       "f4t": "SEO- & technische audit",
@@ -299,7 +305,7 @@
     "whyPay": {
       "badge": "Eenvoudige prijzen",
       "title": "Start gratis. Upgrade wanneer je serieus wordt.",
-      "subtitle": "Elke founder krijgt 3 gratis scans per maand. Schakel sneller met SiteScoper Pro — onbeperkte scans, diepe productsimulatie, concurrentievergelijking, chatten met je rapport en PDF-exports.",
+      "subtitle": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand. Onbeperkte audits, Site Watch, scoretracking, concurrentievergelijking, PDF-exports en chat met je rapport.",
       "free": "Gratis",
       "pro": "Pro",
       "perMonth": "/maand",
@@ -317,11 +323,15 @@
       "pro4": "Chat met je rapport (AI)",
       "pro5": "PDF-export met één klik",
       "pro6": "Onbeperkte, doorzoekbare geschiedenis",
-      "pro7": "Prioritaire, Gemini-aangedreven scans"
+      "pro7": "Prioritaire, Gemini-aangedreven scans",
+      "proPriceSummary": "Pro: $19/maand of $15/maand bij jaarlijkse facturering ($180).",
+      "proTrial": "Begin met een gratis proefperiode van 7 dagen.",
+      "pro8": "Site Watch / wekelijkse monitoring",
+      "pro9": "Scoretracking in de loop van de tijd"
     },
     "scope": {
       "title": "Wat een SiteScoper-audit echt bekijkt",
-      "intro": "Elke scan doet vier passages over je pagina — hetzelfde terrein dat een consultant in een betaalde audit afloopt, in ongeveer een minuut en in gewone taal.",
+      "intro": "Elke scan beoordeelt 6–9 analysecategorieën — hetzelfde terrein dat een consultant in een betaalde audit afloopt, in ongeveer een minuut en in gewone taal.",
       "seo": {
         "title": "SEO-audits die de oplossing benoemen",
         "body": "Titels, metabeschrijvingen, kopstructuur, canonieke tags, interne links, gestructureerde data en indexeerbaarheid. In plaats van een geslaagd/niet-geslaagd-tabel krijg je de herschreven titeltag, het ontbrekende schema-blok en waarom het uitmaakt."
@@ -446,7 +456,13 @@
       "tabLinks": "Links",
       "tabPerf": "Prestaties",
       "tabA11y": "Toegankelijkheid"
-    }
+    },
+    "fixPassOfferTitle": "Site Watch eindigt over {{days}} dagen",
+    "fixPassOfferExpired": "Site Watch is beëindigd",
+    "fixPassOfferChanges": "{{count}} wijzigingen/regressies gevonden sinds je audit.",
+    "fixPassOfferCredit": "Je $9 wordt verrekend met je eerste maand Pro.",
+    "fixPassOfferReport": "Open nieuwste rapport",
+    "fixPassOfferCta": "Gebruik mijn $9 Pro-tegoed"
   },
   "admin": {
     "title": "Beheerpaneel — SiteScoper",
@@ -700,7 +716,9 @@
     "s7Title": "7. Kinderen",
     "s7Body": "SiteScoper is niet bedoeld voor gebruikers onder de 13 jaar. We verzamelen niet bewust gegevens van kinderen.",
     "s8Title": "8. Wijzigingen in dit beleid",
-    "s8Body": "We kunnen dit beleid van tijd tot tijd bijwerken. De datum \"Laatst bijgewerkt\" bovenaan weerspiegelt de meest recente wijzigingen."
+    "s8Body": "We kunnen dit beleid van tijd tot tijd bijwerken. De datum \"Laatst bijgewerkt\" bovenaan weerspiegelt de meest recente wijzigingen.",
+    "s9Title": "9. Advertentiemeting",
+    "s9Body": "Wanneer Google Ads-meting is ingesteld, kunnen we advertentieklik-ID’s en campagneparameters van je eerste landingspagina opslaan en koppelen aan je eerste audit, account en checkoutgegevens om registraties en aankopen te meten. Google-tags en conversiegebeurtenissen werken alleen waar dat is toegestaan. Ze blijven uit in regio’s waar toestemming vereist is of niet kan worden vastgesteld; Global Privacy Control of een expliciete weigering blokkeert ze overal. Je kunt toestemming intrekken via het privacysignaal van je browser; interne bezoekersattributie blijft apart."
   },
   "legalTerms": {
     "title": "Algemene voorwaarden",
@@ -924,7 +942,7 @@
       "faq4q": "Hoe is dit anders dan Semrush, Ahrefs of SEOptimer?",
       "faq4a": "Die tools zijn uitstekende op regels gebaseerde scanners gericht op SEO-professionals. SiteScoper is ontworpen voor founders, indie hackers en kleine ondernemers die een duidelijke, geprioriteerde lijst met fixes willen — geen spreadsheet van 200 regels.",
       "faq5q": "Is er een gratis website-audit?",
-      "faq5a": "Ja. Elk nieuw account krijgt een gratis audit zodat je het volledige rapport kunt bekijken voordat je upgradet.",
+      "faq5a": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand.",
       "ctaTitle": "Auditeer je site in 60 seconden",
       "ctaBody": "Gratis om te proberen, geen creditcard. Bekijk wat de AI van SiteScoper signaleert op je homepage vóór je volgende lancering."
     },
@@ -1374,7 +1392,7 @@
   },
   "index": {
     "metaTitle": "Stop met gokken, begin met groeien — AI-website-auditor in 60 seconden | SiteScoper",
-    "metaDescription": "SiteScoper is de AI-website-auditor die direct toepasbare UX- en SEO-fixes levert in 60 seconden. Start gratis — 3 volledige scans per maand, geen creditcard.",
+    "metaDescription": "Voor de eerste audit heb je geen account nodig. Maak een gratis account voor 3 audits per maand. Volledig rapport in ongeveer 60 seconden.",
     "ogTitle": "AI-website-UX-auditor & directe SEO-checker | SiteScoper",
     "ogDescription": "Directe AI-audit van de UX, SEO en conversie van je site. De 3 fixes die deze week écht de moeite waard zijn.",
     "visitSite": "Bezoek site",
@@ -1409,17 +1427,17 @@
     "upsellP3": "PDF-export en deel-links",
     "upsellP4": "Zij-aan-zij met concurrent",
     "upsellCta": "Start gratis proefperiode van 7 dagen",
-    "upsellSub": "Daarna $15/mnd jaarlijks gefactureerd. Op elk moment op te zeggen, 30 dagen terugbetaling.",
+    "upsellSub": "Pro: $19/maand of $15/maand bij jaarlijkse facturering ($180). 30 dagen geld-terug-garantie, zonder vragen.",
     "anonUsedTitle": "Je gratis audit is gebruikt",
     "anonUsedDesc": "Maak een gratis account om meer audits te draaien en je rapporten te bewaren.",
     "downloadNeedsAccount": "Dit rapport downloaden — gratis account",
     "guestGateTitle": "Je rapport is klaar. Bewaar het.",
     "guestGateBody": "Deze audit wordt 24 uur bewaard. Maak een gratis account en hij verhuist direct naar je dashboard — je verliest niets.",
-    "guestGateP1": "Download dit rapport als pdf",
-    "guestGateP2": "Bewaar het in je dashboard en scan opnieuw na fixes",
-    "guestGateP3": "Rapporten met je eigen merk voor klanten",
-    "guestGateP4": "Audits op meer sites draaien",
-    "guestGateCta": "Maak een gratis account om dit rapport te bewaren en downloaden",
+    "guestGateP1": "Bewaar dit rapport in je dashboard",
+    "guestGateP2": "Voer 3 audits per maand uit",
+    "guestGateP3": "Bewaar je rapporthistoriek",
+    "guestGateP4": "Scan opnieuw na elke fix",
+    "guestGateCta": "Maak een gratis account om dit rapport te bewaren",
     "guestGateSub": "Geen creditcard. Duurt zo'n 20 seconden."
   },
   "semrush": {
@@ -1537,7 +1555,7 @@
       },
       "trialAndAnnual": {
         "title": "Een gratis proefperiode van 7 dagen, jaarlijkse facturering en een terugbetalingsbelofte",
-        "desc": "Pro start nu met een gratis proefperiode van 7 dagen. Er is een jaarabonnement van $180 (twee maanden gratis, $15/maand), en elk betaald abonnement wordt gedekt door een niet-goed-geld-terug-garantie van 30 dagen. Ook zijn er twee nieuwe referentiepagina's live gegaan: een vergelijkende lijst van AI-websiteaudittools en een onderbouwde pagina met website-auditstatistieken."
+        "desc": "Pro start nu met een gratis proefperiode van 7 dagen. Er is een jaarabonnement van $180 (twee maanden gratis, $15/maand), en elk betaald abonnement wordt gedekt door een niet-goed-geld-terug-garantie van 30 dagen. Ook zijn er twee nieuwe referentiepagina's live gegaan: een vergelijkende lijst van AI-websiteaudittools en een onderbouwde pagina met website-auditstatistieken. 30 dagen geld-terug-garantie, zonder vragen."
       },
       "moreLanguages": {
         "title": "SiteScoper spreekt nu 9 talen",
@@ -1602,6 +1620,10 @@
       "findingLabels": {
         "title": "Bevindingen tonen nu Geverifieerd of AI-hypothese",
         "desc": "Elke bevinding in het rapport is gelabeld, zodat je technisch bevestigde problemen van AI-inschattingen onderscheidt; audits presenteren geen ongefundeerde statistieken meer als feit."
+      },
+      "preAdsFunnel": {
+        "title": "Een eenvoudiger pad van audit naar Pro",
+        "desc": "Je eerste audit blijft zonder account, prijzen en terugbetalingen zijn consistent, de $9 Fix Pass heeft een openbare pagina en wekelijkse rapporten plus verloopmeldingen helpen bij je fixes."
       }
     }
   },
@@ -1747,7 +1769,21 @@
     "wildcardTitle": "Test elk adres",
     "wildcardDesc": "Je account kan de Fix Pass-tools voor elk adres ontgrendelen. Vul er hieronder een in.",
     "signedOutTitle": "Log in om je Fix Pass te zien",
-    "signedOutDesc": "Heb je de pas van $9 gekocht? Log in met hetzelfde e-mailadres als bij de betaling en je fixes, PDF-export en Site Watch verschijnen hier."
+    "signedOutDesc": "Heb je de pas van $9 gekocht? Log in met hetzelfde e-mailadres als bij de betaling en je fixes, PDF-export en Site Watch verschijnen hier.",
+    "salesTitle": "Fixes die je direct kunt plakken",
+    "salesSubtitle": "Zet je audit om in concrete wijzigingen zonder nóg een abonnement.",
+    "salesCta": "Voer eerst je gratis audit uit.",
+    "salesCtaNote": "De Fix Pass koop je vanuit je rapport.",
+    "salesOneTime": "Eenmalige betaling",
+    "salesIncludes": "Wat is inbegrepen",
+    "salesBenefit1": "Codefixes om te kopiëren en plakken",
+    "salesBenefit2": "PDF-export",
+    "salesBenefit3": "30 dagen Site Watch",
+    "salesWhoTitle": "Voor wie",
+    "salesWhoBody": "Voor founders die al een rapport hebben en de belangrijkste fixes zelf willen doorvoeren.",
+    "salesCompare": "De Fix Pass is een eenmalige boost van $9 voor één rapport; Pro kost $19/maand met onbeperkte audits en doorlopende monitoring.",
+    "salesSampleTitle": "Voorbeeld van een codefix",
+    "salesSampleDesc": "Ter illustratie — jouw pass genereert fixes op basis van je eigen audit."
   },
   "roastComparison": {
     "title": "Roast mijn website: vier tools vergeleken",

@@ -1,6 +1,8 @@
 import type { ComponentType } from 'react'
 import { template as founderRefundNote } from './founder-refund-note'
 import { template as monitorDigest } from './monitor-digest'
+import { template as fixPassExpiry } from './fix-pass-expiry'
+import { template as weeklyRescanDigest } from './weekly-rescan-digest'
 
 export interface TemplateEntry {
   component: ComponentType<any>
@@ -20,4 +22,6 @@ export interface TemplateEntry {
 export const TEMPLATES: Record<string, TemplateEntry> = {
   'founder-refund-note': founderRefundNote,
   'monitor-digest': monitorDigest,
+  'fix-pass-expiry': fixPassExpiry,
+  'weekly-rescan-digest': weeklyRescanDigest,
 }

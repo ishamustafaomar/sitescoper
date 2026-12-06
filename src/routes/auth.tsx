@@ -4,6 +4,6 @@ import Auth from "@/pages/Auth";
 
 export const Route = createFileRoute("/auth")({
   staticData: { sitemap: false },
-  head: () => pageHead({ path: "/auth", title: "Sign in — SiteScoper", description: "Sign in to SiteScoper to run AI website audits.", noindex: true }),
+  head: () => pageHead({ path: "/auth", title: "Sign in — SiteScoper", description: "Sign in to save reports and get 3 audits a month. Your first audit needs no account.", noindex: true }),
   component: Auth,
 });

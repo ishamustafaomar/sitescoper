@@ -1,4 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
+import type { MarketingAttribution } from "@/lib/marketing-attribution";
 
 const SESSION_KEY = "sitescoper_anon_session";
 const USED_KEY = "sitescoper_anon_audit_used";
@@ -39,6 +40,7 @@ export async function saveAnonymousAudit(payload: {
   categories: unknown;
   scrape_data?: unknown;
   custom_instructions?: string;
+  marketing_attribution?: MarketingAttribution;
 }): Promise<void> {
   try {
     await fetch("/api/public/save-anonymous-audit", {

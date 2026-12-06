@@ -24,7 +24,7 @@ export const tools: ToolRow[] = [
   {
     name: "SiteScoper",
     bestFor: "Founders and small teams who want a decision, not a checklist",
-    pricing: "Free for 3 audits a month; Pro $19/mo or $180/yr",
+    pricing: "First audit needs no account. Free account: 3 audits/month. Pro: $19/month, or $15/month billed yearly ($180)",
     verdict:
       "Reads your pages with frontier models and returns an opinionated, ranked action plan across UX, SEO, copy, conversion and accessibility. Strongest when you want to know what to ship this week.",
     aiVerdict: true,
@@ -217,9 +217,9 @@ export default function BestAiWebsiteAuditTools() {
           <h2 className="font-heading text-2xl mb-2">Try the AI verdict on your own site</h2>
           <p className="font-body text-sm text-muted-foreground leading-relaxed mb-5">
             Paste a URL and SiteScoper returns a scored report and a ranked list
-            of fixes in about a minute. Three audits a month are free and no
-            card is required. Pro adds unlimited scans, PDF export and chat with
-            your report, with a 7-day free trial and a 30-day refund.
+            of fixes in about a minute. First audit needs no account. Create a free account for 3 audits a month.
+            Pro: $19/month, or $15/month billed yearly ($180), with unlimited scans, PDF export and chat with
+            your report, a 7-day free trial and a 30-day money-back guarantee, no questions asked.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button asChild>

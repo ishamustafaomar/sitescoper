@@ -50,7 +50,7 @@ const About = () => (
           <div>
             <h2 className="font-heading text-2xl md:text-3xl font-semibold tracking-tight mb-3">How an audit is produced</h2>
             <ol className="list-decimal pl-5 space-y-3">
-              <li><strong>Crawl.</strong> We fetch the URL you give us and follow internal links to the pages that matter most: home, pricing, product or service pages, signup and the top content pages, up to eight pages per audit. Pages are rendered with JavaScript so single-page apps are evaluated as a visitor sees them, not as an empty shell.</li>
+              <li><strong>Crawl.</strong> We fetch the URL you give us and follow internal links to the pages that matter most: home, pricing, product or service pages, signup and the top content pages, up to nine pages per audit. Pages are rendered with JavaScript so single-page apps are evaluated as a visitor sees them, not as an empty shell.</li>
               <li><strong>Extract evidence.</strong> From each page we pull the rendered text, headings, metadata, structured data, links, forms, images with their dimensions and alt text, load timing and layout measurements. This evidence, not the raw HTML, is what gets analysed.</li>
               <li><strong>Analyse.</strong> Frontier language models review the evidence against a fixed rubric for each category below. The rubric is the same for every site; the model's job is to apply it to your specific pages and explain the reasoning, not to invent criteria.</li>
               <li><strong>Score and rank.</strong> Each category gets a 0–100 score. Every finding carries a severity and an estimated impact, and the report is ordered by impact so the top of the page is the to-do list. The overall score is a weighted blend that leans toward conversion and clarity, because those are what move revenue.</li>
@@ -87,7 +87,7 @@ const About = () => (
           <div>
             <h2 className="font-heading text-2xl md:text-3xl font-semibold tracking-tight mb-3">Pricing and data, briefly</h2>
             <p>
-              The first audit is free with no account. Free accounts get a small number of audits per month. Pro is $19 per month or $180 per year and adds unlimited audits, weekly monitoring, competitor tracking, PDF export and white-label reports; a $9 one-time Audit &amp; Fix Pass covers a single site. Audit results are stored so you can return to them; pages you audit are not sold, shared or used to train models. Details are in the <Link to="/privacy" className="underline underline-offset-4 hover:text-primary">privacy policy</Link>, and account deletion is available from the account page at any time.
+              First audit needs no account. Create a free account for 3 audits a month. Pro: $19/month, or $15/month billed yearly ($180), with a 7-day free trial. Pro adds unlimited audits, weekly monitoring, score tracking, competitor tracking, PDF export and white-label reports; a $9 one-time Audit &amp; Fix Pass covers a single site. Audit results are stored so you can return to them; pages you audit are not sold, shared or used to train models. Details are in the <Link to="/privacy" className="underline underline-offset-4 hover:text-primary">privacy policy</Link>, and account deletion is available from the account page at any time.
             </p>
           </div>
 

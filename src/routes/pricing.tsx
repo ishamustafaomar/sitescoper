@@ -13,9 +13,9 @@ export const Route = createFileRoute("/pricing")({
   head: () =>
     pageHead({
       path: "/pricing",
-      title: "Pricing — Free Website Audits, Pro from $15/mo | SiteScoper",
+      title: "Pricing — Pro $19/month or $15/month Yearly | SiteScoper",
       description:
-        "Three full AI website audits a month, free and no card. Pro is $19/month or $180/year with a 7-day free trial and a 30-day money-back guarantee.",
+        "First audit needs no account. Create a free account for 3 audits a month. Pro: $19/month, or $15/month billed yearly ($180). 7-day free trial; 30 days, no questions asked.",
       jsonLd: [
         {
           "@context": "https://schema.org",

@@ -16,6 +16,7 @@ import { AddWebsiteForm } from "@/components/dashboard/AddWebsiteForm";
 import { WebsiteCard, Website } from "@/components/dashboard/WebsiteCard";
 import { SEODetailPanel } from "@/components/dashboard/SEODetailPanel";
 import { averageHealthScore } from "@/lib/dashboard-health";
+import { FixPassRetentionBanner } from "@/components/dashboard/FixPassRetentionBanner";
 
 interface AnalysisRecord {
   id: string;
@@ -197,6 +198,7 @@ export default function Dashboard() {
 
       <main className="max-w-6xl mx-auto px-4 py-8 space-y-8">
         <h1 className="font-heading text-3xl sm:text-4xl">{t("dashboard.srH1")}</h1>
+        <FixPassRetentionBanner />
         <StatsOverview
           websiteCount={websites.length}
           historyCount={history.length}

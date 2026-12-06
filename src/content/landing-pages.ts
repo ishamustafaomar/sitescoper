@@ -49,11 +49,11 @@ A UX audit is a structured review of how easily real people can understand and u
 3. **Action** — is the next step obvious, low-friction and worth taking?
 4. **Trust** — is there enough evidence (proof, clarity, professionalism) for them to act?
 
-Most agencies deliver this as a 40-page slide deck after two weeks. SiteScoper runs the same review in about a minute by crawling up to eight of your most important pages, rendering them like a visitor would, and asking frontier AI models to evaluate them against a rubric a senior product designer would use. The result is a scored report with the three to five fixes that matter most, not a wall of nitpicks.
+Most agencies deliver this as a 40-page slide deck after two weeks. SiteScoper runs the same review in about a minute by crawling up to nine of your most important pages, rendering them like a visitor would, and asking frontier AI models to evaluate them against a rubric a senior product designer would use. The result is a scored report with the three to five fixes that matter most, not a wall of nitpicks.
 
 ## How the SiteScoper UX audit works
 
-- **Crawl and render.** We load your homepage and follow the links a visitor is most likely to click (pricing, features, signup, contact) — up to eight pages.
+- **Crawl and render.** We load your homepage and follow the links a visitor is most likely to click (pricing, features, signup, contact) — up to nine pages.
 - **Read like a human.** The audit uses the actual copy, layout and screenshots, so it catches problems crawlers miss: a headline that describes features instead of outcomes, a pricing table with no anchor, a form asking for a phone number nobody wants to give.
 - **Score and rank.** Each category (clarity, navigation, conversion path, trust, mobile, accessibility) gets a 0–100 score. Findings are ranked by expected impact so the report reads as a to-do list.
 - **Explain the fix.** Every finding comes with a concrete recommendation, and often a rewrite you can paste in. You can chat with the report to ask "why" or "show me an example".
@@ -93,11 +93,11 @@ A UX score, a per-category breakdown, a ranked action plan, side-by-side "before
     faq: [
       {
         q: "Is the UX audit really free?",
-        a: "Yes. Your first audit needs no account. A free account gives you three audits a month; Pro is unlimited and adds PDF export, competitor compare and weekly site watching.",
+        a: "First audit needs no account. Create a free account for 3 audits a month. Pro is unlimited and adds PDF export, competitor compare and weekly site watching.",
       },
       {
         q: "How long does a UX audit take?",
-        a: "About 60 seconds for the crawl and analysis of up to eight pages. A manual agency UX audit typically takes one to three weeks.",
+        a: "About 60 seconds for the crawl and analysis of up to nine pages. A manual agency UX audit typically takes one to three weeks.",
       },
       {
         q: "Does it work on web apps behind a login?",
@@ -171,7 +171,7 @@ List the reasons someone would hesitate — price, switching cost, "will it work
 
 ## How SiteScoper runs the audit
 
-We crawl your homepage plus the pages on the conversion path (pricing, features, signup, contact — up to eight), capture screenshots, and evaluate each page against the five layers above. The model reads your actual copy, so it can tell you that the headline is feature-led, that the pricing page never names the recommended plan, or that the signup form asks for a company size before it has earned it.
+We crawl your homepage plus the pages on the conversion path (pricing, features, signup, contact — up to nine), capture screenshots, and evaluate each page against the five layers above. The model reads your actual copy, so it can tell you that the headline is feature-led, that the pricing page never names the recommended plan, or that the signup form asks for a company size before it has earned it.
 
 The output is a scored report with a ranked action plan. Each item names the page, the problem, the expected impact and a concrete fix — often with rewritten copy. You can ask the report follow-up questions, and Pro users can compare their conversion path against a competitor's side by side.
 
@@ -226,9 +226,9 @@ Sort by impact, not by ease. Ship the top three, wait two weeks, look at the num
       "Audit any landing page in 60 seconds: headline, offer, proof, CTA, speed and SEO. SiteScoper scores the page like a conversion strategist and tells you what to fix before you spend on ads.",
     breadcrumb: "Landing page audit",
     eyebrow: "Landing page audit",
-    h1: "Landing page audit: know what is wrong before you pay for the traffic",
+    h1: "AI landing page audit for SaaS founders",
     intro:
-      "A landing page has one job. This audit checks whether yours does it — message, offer, proof, call to action, speed and search visibility — and ranks the fixes by how much they are likely to move conversions.",
+      "The 3 fixes worth shipping this week, in about 60 seconds. First audit free, no account.",
     bullets: [
       "Headline and sub-headline clarity, scored from a visitor's point of view",
       "Offer, urgency and objection handling",
@@ -305,7 +305,7 @@ For the full version see our [landing page checklist](/blog/free-website-audit-c
       },
       {
         q: "Does it audit only one page?",
-        a: "By default the audit follows the links a visitor would click, up to eight pages. For a standalone landing page that usually means the page itself plus the pricing or signup page it links to.",
+        a: "By default the audit follows the links a visitor would click, up to nine pages. For a standalone landing page that usually means the page itself plus the pricing or signup page it links to.",
       },
       {
         q: "Will it help with Google Ads Quality Score?",
@@ -399,7 +399,7 @@ If you want to do this by hand first, follow our [step-by-step website audit gui
       },
       {
         q: "How many pages does the report cover?",
-        a: "Up to eight per audit, chosen by following the links a visitor would take from the URL you enter. That is enough to find site-wide patterns; run additional audits on specific sections if you need more.",
+        a: "Up to nine per audit, chosen by following the links a visitor would take from the URL you enter. That is enough to find site-wide patterns; run additional audits on specific sections if you need more.",
       },
       {
         q: "Can I white-label the report for clients?",
@@ -411,7 +411,7 @@ If you want to do this by hand first, follow our [step-by-step website audit gui
       },
       {
         q: "Is the SEO audit report free?",
-        a: "The first audit needs no account. Free accounts get three audits a month. Pro is $19 a month or $180 a year with a 7-day free trial.",
+        a: "First audit needs no account. Create a free account for 3 audits a month. Pro: $19/month, or $15/month billed yearly ($180), with a 7-day free trial.",
       },
     ],
     ctaTitle: "Get your SEO audit report",

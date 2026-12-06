@@ -31,6 +31,7 @@ export const startFixPass = createServerFn({ method: "POST" })
   })
   .handler(async ({ data }): Promise<{ clientSecret?: string | null; error?: string }> => {
     const { requireSupabaseAuth, adminClient } = await import("@/lib/supabase.server");
+    const { checkoutAttributionMetadata } = await import("@/lib/checkout-attribution");
     const { user } = await requireSupabaseAuth();
     const { stripe } = await stripeFor(data.environment);
     const url = normalizeUrl(data.url);
@@ -63,6 +64,12 @@ export const startFixPass = createServerFn({ method: "POST" })
         })
       ).id;
 
+    const { data: profile } = await adminClient()
+      .from("profiles")
+      .select("marketing_attribution")
+      .eq("user_id", user.id)
+      .maybeSingle();
+
     const session = await stripe.checkout.sessions.create({
       line_items: [{ price: price.id, quantity: 1 }],
       mode: "payment",
@@ -71,7 +78,7 @@ export const startFixPass = createServerFn({ method: "POST" })
       customer: customerId,
       payment_intent_data: { description: "SiteScoper Audit & Fix Pass" },
       metadata: {
-        userId: user.id,
+        ...checkoutAttributionMetadata(user.id, user.email, profile?.marketing_attribution),
         kind: "fix_pass",
         url,
         ...(data.analysisId ? { analysisId: data.analysisId } : {}),
@@ -101,7 +108,12 @@ export const confirmFixPass = createServerFn({ method: "POST" })
 
     const url = session.metadata?.url ?? "";
     const admin = adminClient();
-    const expiresAt = new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString();
+    const { data: existingPass } = await admin
+      .from("fix_passes")
+      .select("expires_at")
+      .eq("stripe_session_id", session.id)
+      .maybeSingle();
+    const expiresAt = existingPass?.expires_at ?? new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString();
 
     await admin.from("fix_passes").upsert(
       {

@@ -48,8 +48,9 @@ export const createCheckout = createServerFn({ method: "POST" })
     return data as Input;
   })
   .handler(async ({ data }): Promise<{ clientSecret?: string | null; error?: string }> => {
-    const { requireSupabaseAuth } = await import("@/lib/supabase.server");
+    const { requireSupabaseAuth, adminClient } = await import("@/lib/supabase.server");
     const { createStripeClient } = await import("@/lib/stripe-gateway.server");
+    const { checkoutAttributionMetadata } = await import("@/lib/checkout-attribution");
 
     const { user } = await requireSupabaseAuth();
     const env: StripeEnv = data.environment === "live" ? "live" : "sandbox";
@@ -79,14 +80,45 @@ export const createCheckout = createServerFn({ method: "POST" })
       if (blocking) return { error: "already_subscribed" };
     }
 
+    const { data: profile } = await adminClient()
+      .from("profiles")
+      .select("marketing_attribution")
+      .eq("user_id", user.id)
+      .maybeSingle();
+    const metadata = checkoutAttributionMetadata(user.id, user.email, profile?.marketing_attribution);
+
+    let creditPromotionCode: string | null = null;
+    if (data.priceId === "pro_monthly") {
+      const { data: pass } = await adminClient()
+        .from("fix_passes")
+        .select("pro_credit_promotion_code_id,pro_credit_customer_id")
+        .eq("user_id", user.id)
+        .not("pro_credit_promotion_code_id", "is", null)
+        .order("pro_credit_created_at", { ascending: false })
+        .limit(1)
+        .maybeSingle();
+      if (pass?.pro_credit_promotion_code_id && pass.pro_credit_customer_id === customerId) {
+        const code = await stripe.promotionCodes.retrieve(pass.pro_credit_promotion_code_id);
+        const available = code.active && (!code.expires_at || code.expires_at * 1000 > Date.now()) && (!code.max_redemptions || code.times_redeemed < code.max_redemptions);
+        const coupon = typeof code.promotion.coupon === "object" && code.promotion.coupon
+          ? code.promotion.coupon
+          : code.promotion.coupon
+            ? await stripe.coupons.retrieve(code.promotion.coupon)
+            : null;
+        if (available && coupon?.amount_off === 900 && coupon.duration === "once") {
+          creditPromotionCode = code.id;
+        }
+      }
+    }
+
     const session = await stripe.checkout.sessions.create({
       line_items: [{ price: stripePrice.id, quantity: 1 }],
       mode: isRecurring ? "subscription" : "payment",
       ui_mode: "embedded_page" as Stripe.Checkout.SessionCreateParams.UiMode,
       return_url: data.returnUrl,
       customer: customerId,
-      metadata: { userId: user.id },
-      allow_promotion_codes: true,
+      metadata,
+      ...(creditPromotionCode ? { discounts: [{ promotion_code: creditPromotionCode }] } : { allow_promotion_codes: true }),
       ...(isRecurring && {
         subscription_data: {
           metadata: { userId: user.id },

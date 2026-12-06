@@ -19,12 +19,12 @@
     "fixPass": "Passe de correções $9"
   },
   "hero": {
-    "badge": "Com tecnologia Gemini 2.5 Pro · 20+ dimensões de análise",
+    "badge": "Com tecnologia Gemini 2.5 Pro · 6–9 categorias de análise",
     "title1": "Uma auditoria brutalmente honesta",
     "title2": "ao seu site",
     "title3": "em menos de 30 segundos.",
     "subtitle": "Receba o tipo de feedback que um sócio sénior da YC lhe daria — com um plano de ação de 7 dias, comparações com pares e reescritas de texto concretas que pode publicar hoje.",
-    "signUpForThree": "Faça a sua primeira auditoria — sem conta",
+    "signUpForThree": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês.",
     "freemium": "Gratuito — sem cartão necessário",
     "export": "Exportação em PDF e link partilhável",
     "badgeFoundersLine": "Criado por fundadores, para fundadores",
@@ -33,14 +33,14 @@
     "actionableFixes": "Auditoria de site com IA: correções de UX e SEO em 60 segundos.",
     "description": "O <1>auditor de sites com IA</1> que ignora a lista de verificação de 200 linhas e entrega as 3 correções de UX, SEO e texto que realmente valem a pena implementar esta semana — com um plano de ação em linguagem simples que um estratega de produto sénior aprovaria.",
     "freePlanBadge": "Plano gratuito · 3 análises completas por mês · Sem cartão de crédito",
-    "freeScansFootnote": "A primeira auditoria não precisa de conta · Sem cartão · Resultados em cerca de 60 segundos",
+    "freeScansFootnote": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês.",
     "multiPageCrawl": "Rastreio profundo multi-página",
     "createAccountCta": "Crie uma conta gratuita",
     "createAccountSub": "— mantém o histórico de relatórios e permite reanalisar após cada correção.",
     "upgradeCta": "Passar a Pro",
     "upgradeSub": "— análises ilimitadas, rastreios multi-página profundos, exportação em PDF e links partilháveis.",
     "evidenceCaption": "Um veredicto real, não uma checklist. Todas as análises são pontuadas da mesma forma.",
-    "proofNoCard": "Sem conta na primeira auditoria — 3 auditorias completas por mês após o registo",
+    "proofNoCard": "Não é necessário cartão de crédito",
     "proofSpeed": "Relatório completo em cerca de 60 segundos",
     "proofSample": "Ver um relatório de exemplo real"
   },
@@ -116,7 +116,11 @@
     "confirm": "Eliminar permanentemente",
     "deleted": "Conta eliminada",
     "deletedDesc": "A sua conta e todos os dados associados foram removidos.",
-    "exported": "Dados exportados"
+    "exported": "Dados exportados",
+    "weeklyTitle": "Email de reanálise semanal",
+    "weeklyDesc": "Uma reanálise automática do seu site mais recente todas as semanas. Desative os emails aqui ou com a ligação para cancelar a subscrição incluída em todos os emails.",
+    "weeklyToggle": "Email de reanálise semanal",
+    "weeklyFailed": "Não foi possível guardar esta definição"
   },
   "footer": {
     "tagline": "Análise de sites com IA",
@@ -146,7 +150,7 @@
   },
   "pricing": {
     "title": "Preços simples e honestos",
-    "subtitle": "Experimente o SiteScoper gratuitamente — 3 análises por mês, sem necessidade de cartão. Quando estiver pronto para avançar mais depressa, atualize para Pro.",
+    "subtitle": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês. Pro: $19/mês ou $15/mês com faturação anual ($180).",
     "subtitlePro": "Está no plano Pro — obrigado por apoiar o SiteScoper. Faça a gestão ou cancele o seu plano a qualquer momento a partir da sua conta.",
     "startFree": "Começar grátis",
     "goDashboard": "Ir para o painel",
@@ -167,18 +171,20 @@
     "trialSubAnnual": "Gratuito durante 7 dias, depois $180/ano. Cancele a qualquer momento antes do fim.",
     "freeNoChat": "Sem chat com IA, exportação em PDF ou comparação com concorrentes",
     "guaranteeTitle": "Garantia de reembolso de 30 dias",
-    "guaranteeBody": "Se o SiteScoper não encontrar pelo menos três correções que valha a pena implementar, envie-nos um e-mail no prazo de 30 dias e reembolsamos tudo. Sem formulários, sem perguntas.",
+    "guaranteeBody": "Sim — 30 dias, sem perguntas. Envie-nos um e-mail e reembolsamos o valor total.",
     "faqTitle": "Perguntas sobre preços",
     "faq1q": "Preciso de um cartão de crédito para experimentar o SiteScoper?",
-    "faq1a": "Não. O plano gratuito oferece três auditorias completas por mês sem necessidade de cartão. Só é necessário um cartão se iniciar o teste Pro de 7 dias.",
+    "faq1a": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês. O cartão só é necessário para iniciar o teste Pro de 7 dias.",
     "faq2q": "O que acontece quando o teste gratuito terminar?",
     "faq2a": "A faturação Pro começa automaticamente no plano que escolheu. Cancele a qualquer momento durante o teste a partir da sua conta e nunca será cobrado.",
     "faq3q": "Posso cancelar a qualquer momento?",
     "faq3a": "Sim. Cancele com um clique a partir da página da sua conta. O acesso Pro continua até ao final do período que já pagou.",
     "faq4q": "Qual é a diferença entre mensal e anual?",
-    "faq4a": "Exatamente as mesmas funcionalidades. O anual custa $180 por ano, o que equivale a $15 por mês — dois meses grátis em comparação com o pagamento mensal.",
+    "faq4a": "Pro: $19/mês ou $15/mês com faturação anual ($180).",
     "faq5q": "Oferecem reembolsos?",
-    "faq5a": "Sim — 30 dias, sem perguntas. Envie-nos um e-mail e reembolsamos na totalidade."
+    "faq5a": "Sim — 30 dias, sem perguntas. Envie-nos um e-mail e reembolsamos o valor total.",
+    "proPriceSummary": "Pro: $19/mês ou $15/mês com faturação anual ($180).",
+    "proTrialNote": "Comece com um teste gratuito de 7 dias."
   },
   "landing": {
     "cta": {
@@ -194,9 +200,9 @@
       "q1": "Em que é que isto é diferente de outras ferramentas de SEO?",
       "a1": "A maioria das ferramentas de SEO dá-lhe uma checklist de problemas técnicos. O SiteScoper atua como um estratega de produto sénior — avalia a sua mensagem, posicionamento, proposta de valor e sinais de confiança a par dos aspetos técnicos. Feedback real e com opinião, que pode realmente usar.",
       "q2": "Rastreiam mesmo todo o meu site?",
-      "a2": "Rastreamos até 8 das suas páginas mais importantes — normalmente a página inicial, preços, funcionalidades, documentação, sobre nós e registo. Isto dá à IA contexto suficiente para entender o seu produto, não apenas a sua porta de entrada.",
+      "a2": "Rastreamos até 9 das suas páginas mais importantes — normalmente a página inicial, preços, funcionalidades, documentação, sobre nós e registo. Isto dá à IA contexto suficiente para entender o seu produto, não apenas a sua porta de entrada.",
       "q3": "Quanto custa?",
-      "a3": "Tem 3 análises gratuitas de sites por mês, sem cartão de crédito. Para análises ilimitadas, simulação profunda de produto, comparação com concorrentes, exportações em PDF e chat com o seu relatório, atualize para o SiteScoper Pro na página de preços.",
+      "a3": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês. Auditorias ilimitadas, Site Watch, acompanhamento de pontuações, comparação com concorrentes, PDF e chat com o relatório.",
       "q4": "Quão preciso é o feedback da IA?",
       "a4": "A IA é alimentada por modelos de ponta (GPT-5 / Gemini Pro) com prompts ajustados por designers de produto experientes. Não é perfeita — mas identifica consistentemente problemas que até fundadores experientes não notam.",
       "q5": "Posso exportar a análise?",
@@ -248,7 +254,7 @@
     },
     "categories": {
       "badge": "O que analisamos",
-      "title": "Mais de 20 dimensões de excelência de sites",
+      "title": "6–9 categorias de análise, priorizadas para si",
       "subtitle": "Vamos muito além do SEO superficial para avaliar o que realmente faz um site converter, reter e crescer.",
       "c1t": "Produto e proposta de valor",
       "c1d": "A sua proposta de valor é clara em 5 segundos? O produto resolve um problema real?",
@@ -282,7 +288,7 @@
       "f1t": "IA brutalmente honesta",
       "f1d": "Receba feedback real de produto, não checklists genéricas de SEO. Como um sócio da YC a rever o seu site.",
       "f2t": "Rastreio multi-página",
-      "f2d": "Rastreamos até 8 das suas páginas mais importantes — preços, funcionalidades, documentação, registo — para contexto profundo.",
+      "f2d": "Rastreamos até 9 das suas páginas mais importantes — preços, funcionalidades, documentação, registo — para contexto profundo.",
       "f3t": "Perceções de estratégia de produto",
       "f3d": "Posicionamento, mensagem, clareza da proposta de valor e sinais de confiança — analisados por IA que percebe do assunto.",
       "f4t": "Auditoria de SEO e técnica",
@@ -299,7 +305,7 @@
     "whyPay": {
       "badge": "Preços simples",
       "title": "Comece grátis. Atualize quando estiver a sério.",
-      "subtitle": "Todos os fundadores têm 3 análises gratuitas por mês. Avance mais depressa com o SiteScoper Pro — análises ilimitadas, simulação profunda de produto, comparação com concorrentes, chat com o relatório e exportações em PDF.",
+      "subtitle": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês. Auditorias ilimitadas, Site Watch, acompanhamento de pontuações, comparação com concorrentes, PDF e chat com o relatório.",
       "free": "Gratuito",
       "pro": "Pro",
       "perMonth": "/mês",
@@ -317,11 +323,15 @@
       "pro4": "Chat com o seu relatório (IA)",
       "pro5": "Exportação em PDF com um clique",
       "pro6": "Histórico ilimitado e pesquisável",
-      "pro7": "Análises prioritárias com tecnologia Gemini"
+      "pro7": "Análises prioritárias com tecnologia Gemini",
+      "proPriceSummary": "Pro: $19/mês ou $15/mês com faturação anual ($180).",
+      "proTrial": "Comece com um teste gratuito de 7 dias.",
+      "pro8": "Site Watch / monitorização semanal",
+      "pro9": "Acompanhamento das pontuações ao longo do tempo"
     },
     "scope": {
       "title": "O que uma auditoria da SiteScoper cobre de facto",
-      "intro": "Cada análise faz as mesmas quatro passagens pela tua página — o mesmo terreno que um consultor cobre numa auditoria paga, em cerca de um minuto e em linguagem simples.",
+      "intro": "Cada análise revê 6–9 categorias — o mesmo âmbito de uma auditoria paga feita por um consultor, em cerca de um minuto e em linguagem simples.",
       "seo": {
         "title": "Auditorias de SEO que indicam a correção",
         "body": "Títulos, meta descrições, estrutura de cabeçalhos, tags canónicas, links internos, dados estruturados e indexabilidade. Em vez de uma grelha de aprovado/reprovado, recebes o título reescrito, o bloco de schema em falta e a razão de cada ponto."
@@ -446,7 +456,13 @@
       "tabLinks": "Ligações",
       "tabPerf": "Desempenho",
       "tabA11y": "Acessibilidade"
-    }
+    },
+    "fixPassOfferTitle": "O Site Watch termina em {{days}} dias",
+    "fixPassOfferExpired": "O Site Watch terminou",
+    "fixPassOfferChanges": "{{count}} alterações/regressões desde a sua auditoria.",
+    "fixPassOfferCredit": "Os seus $9 são deduzidos do primeiro mês de Pro.",
+    "fixPassOfferReport": "Abrir relatório mais recente",
+    "fixPassOfferCta": "Usar o meu crédito Pro de $9"
   },
   "admin": {
     "title": "Painel de administração — SiteScoper",
@@ -700,7 +716,9 @@
     "s7Title": "7. Crianças",
     "s7Body": "O SiteScoper não se destina a utilizadores com menos de 13 anos. Não recolhemos intencionalmente dados de crianças.",
     "s8Title": "8. Alterações a esta política",
-    "s8Body": "Podemos atualizar esta política periodicamente. A data de \"Última atualização\" no topo reflete as alterações mais recentes."
+    "s8Body": "Podemos atualizar esta política periodicamente. A data de \"Última atualização\" no topo reflete as alterações mais recentes.",
+    "s9Title": "9. Medição de publicidade",
+    "s9Body": "Quando a medição do Google Ads estiver configurada, podemos guardar IDs de cliques de anúncios e parâmetros de campanha da primeira página de destino e associá-los à primeira auditoria, conta e registos de pagamento para medir inscrições e compras. As tags e os eventos de conversão da Google só funcionam onde são permitidos. Ficam desativados em regiões que exigem consentimento ou quando este não pode ser determinado; o Global Privacy Control ou uma recusa explícita bloqueia-os em todo o lado. Pode retirar a permissão através do sinal de privacidade do navegador; a atribuição interna de visitas permanece separada."
   },
   "legalTerms": {
     "title": "Termos de Serviço",
@@ -924,7 +942,7 @@
       "faq4q": "Em que é que isto é diferente do Semrush, Ahrefs ou SEOptimer?",
       "faq4a": "Essas ferramentas são excelentes verificadores baseados em regras, destinados a profissionais de SEO. O SiteScoper foi concebido para fundadores, indie hackers e proprietários de pequenos negócios que querem uma lista clara e priorizada de correções — não uma folha de cálculo de 200 linhas.",
       "faq5q": "Existe uma auditoria gratuita de sites?",
-      "faq5a": "Sim. Todas as novas contas têm direito a uma auditoria gratuita para poder ver o relatório completo antes de atualizar.",
+      "faq5a": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês.",
       "ctaTitle": "Audite o seu site em 60 segundos",
       "ctaBody": "Grátis para experimentar, sem cartão de crédito. Veja o que a IA do SiteScoper assinala na sua página inicial antes do seu próximo lançamento."
     },
@@ -1374,7 +1392,7 @@
   },
   "index": {
     "metaTitle": "Pare de adivinhar, comece a crescer — Auditor de sites com IA em 60 segundos | SiteScoper",
-    "metaDescription": "O SiteScoper é o auditor de sites com IA que oferece correções práticas de UX e SEO em 60 segundos. Comece grátis — 3 análises completas por mês, sem cartão de crédito.",
+    "metaDescription": "A primeira auditoria não precisa de conta. Crie uma conta gratuita para 3 auditorias por mês. Relatório completo em cerca de 60 segundos.",
     "ogTitle": "Auditor de UX de sites com IA e verificador de SEO instantâneo | SiteScoper",
     "ogDescription": "Auditoria instantânea com IA da UX, SEO e conversão do seu site. As 3 correções que realmente vale a pena implementar esta semana.",
     "visitSite": "Visitar site",
@@ -1409,17 +1427,17 @@
     "upsellP3": "Exportação em PDF e links de partilha",
     "upsellP4": "Comparação lado a lado com concorrentes",
     "upsellCta": "Começar teste gratuito de 7 dias",
-    "upsellSub": "Depois $15/mês faturado anualmente. Cancele a qualquer momento, reembolso em 30 dias.",
+    "upsellSub": "Pro: $19/mês ou $15/mês com faturação anual ($180). Garantia de reembolso de 30 dias, sem perguntas.",
     "anonUsedTitle": "Já usou a sua auditoria gratuita",
     "anonUsedDesc": "Crie uma conta gratuita para fazer mais auditorias e guardar os seus relatórios.",
     "downloadNeedsAccount": "Descarregar este relatório — conta gratuita",
     "guestGateTitle": "O seu relatório está pronto. Guarde-o.",
     "guestGateBody": "Esta auditoria fica guardada 24 horas. Crie uma conta gratuita e ela passa diretamente para o seu painel — não perde nada.",
-    "guestGateP1": "Descarregue este relatório em PDF",
-    "guestGateP2": "Guarde-o no painel e reanalise após as correções",
-    "guestGateP3": "Relatórios com a sua marca para clientes",
-    "guestGateP4": "Analise mais sites",
-    "guestGateCta": "Crie uma conta gratuita para guardar e descarregar este relatório",
+    "guestGateP1": "Guarde este relatório no seu painel",
+    "guestGateP2": "Faça 3 auditorias por mês",
+    "guestGateP3": "Mantenha o histórico de relatórios",
+    "guestGateP4": "Volte a analisar após cada correção",
+    "guestGateCta": "Crie uma conta gratuita para guardar este relatório",
     "guestGateSub": "Sem cartão. Demora cerca de 20 segundos."
   },
   "semrush": {
@@ -1537,7 +1555,7 @@
       },
       "trialAndAnnual": {
         "title": "Teste gratuito de 7 dias, faturação anual e promessa de reembolso",
-        "desc": "O Pro agora começa com um teste gratuito de 7 dias. Existe um plano anual de $180 (dois meses grátis, $15/mês), e todos os planos pagos estão cobertos por uma garantia de reembolso de 30 dias. Também entraram no ar duas novas páginas de referência: uma lista comparada de ferramentas de auditoria de sites com IA e uma página de estatísticas de auditoria de sites com fontes."
+        "desc": "O Pro agora começa com um teste gratuito de 7 dias. Existe um plano anual de $180 (dois meses grátis, $15/mês), e todos os planos pagos estão cobertos por uma garantia de reembolso de 30 dias. Também entraram no ar duas novas páginas de referência: uma lista comparada de ferramentas de auditoria de sites com IA e uma página de estatísticas de auditoria de sites com fontes. Garantia de reembolso de 30 dias, sem perguntas."
       },
       "moreLanguages": {
         "title": "O SiteScoper agora fala 9 idiomas",
@@ -1602,6 +1620,10 @@
       "findingLabels": {
         "title": "As conclusões mostram verificação confirmada ou hipótese de IA",
         "desc": "Cada conclusão do relatório é rotulada para distinguir problemas confirmados tecnicamente de inferências de IA, e as auditorias já não apresentam estatísticas sem fonte como factos."
+      },
+      "preAdsFunnel": {
+        "title": "Um caminho mais simples da auditoria ao Pro",
+        "desc": "A primeira auditoria continua sem conta, os preços e reembolsos são consistentes, o Fix Pass de $9 tem uma página pública e os relatórios semanais e lembretes de expiração ajudam a acompanhar as correções."
       }
     }
   },
@@ -1747,7 +1769,21 @@
     "wildcardTitle": "Teste qualquer endereço",
     "wildcardDesc": "A sua conta pode desbloquear as ferramentas do Fix Pass para qualquer endereço. Introduza um abaixo.",
     "signedOutTitle": "Inicie sessão para ver o seu Fix Pass",
-    "signedOutDesc": "Comprou o passe de 9 $? Inicie sessão com o mesmo e-mail usado no pagamento e as suas correções, o PDF e o Site Watch aparecem aqui."
+    "signedOutDesc": "Comprou o passe de 9 $? Inicie sessão com o mesmo e-mail usado no pagamento e as suas correções, o PDF e o Site Watch aparecem aqui.",
+    "salesTitle": "Correções prontas para colar",
+    "salesSubtitle": "Transforme a auditoria em alterações concretas sem outra subscrição.",
+    "salesCta": "Execute primeiro a sua auditoria gratuita.",
+    "salesCtaNote": "O Fix Pass é comprado dentro do relatório.",
+    "salesOneTime": "Pagamento único",
+    "salesIncludes": "O que está incluído",
+    "salesBenefit1": "Correções de código prontas para colar",
+    "salesBenefit2": "Exportação em PDF",
+    "salesBenefit3": "30 dias de Site Watch",
+    "salesWhoTitle": "Para quem é",
+    "salesWhoBody": "Para fundadores que já têm um relatório e querem implementar as principais correções.",
+    "salesCompare": "O Fix Pass é um impulso único de $9 para um relatório; o Pro custa $19/mês com auditorias ilimitadas e monitorização contínua.",
+    "salesSampleTitle": "Exemplo de correção de código",
+    "salesSampleDesc": "Exemplo ilustrativo — o seu passe gera correções a partir da sua própria auditoria."
   },
   "roastComparison": {
     "title": "Roast de sites: quatro ferramentas comparadas",

@@ -19,12 +19,12 @@
     "fixPass": "Fix Pass 9 $"
   },
   "hero": {
-    "badge": "Powered by Gemini 2.5 Pro · 20+ dimensioni di analisi",
+    "badge": "Powered by Gemini 2.5 Pro · 6–9 categorie di analisi",
     "title1": "Un audit",
     "title2": "brutalmente onesto del tuo sito",
     "title3": "in meno di 30 secondi.",
     "subtitle": "Ricevi il feedback di un partner senior di YC — con un piano d'azione di 7 giorni, benchmark di settore e riscritture concrete pronte da pubblicare.",
-    "signUpForThree": "Fai il tuo primo audit — senza account",
+    "signUpForThree": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese.",
     "freemium": "Freemium — nessuna carta",
     "export": "Export PDF e link pubblico",
     "badgeFoundersLine": "Creato da founder, per founder",
@@ -33,14 +33,14 @@
     "actionableFixes": "Audit del sito con IA: correzioni UX e SEO in 60 secondi.",
     "description": "L'<1>auditor AI per siti web</1> che salta la checklist di 200 punti e ti offre le 3 correzioni di UX, SEO e copy davvero utili da fare questa settimana, con un piano d'azione chiaro degno di un senior product strategist.",
     "freePlanBadge": "Piano gratuito · 3 scansioni complete al mese · Nessuna carta di credito",
-    "freeScansFootnote": "Il primo audit non richiede un account · Nessuna carta · Risultati in circa 60 secondi",
+    "freeScansFootnote": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese.",
     "multiPageCrawl": "Scansione approfondita multi-pagina",
     "createAccountCta": "Crea un account gratuito",
     "createAccountSub": "— conserva la cronologia dei tuoi report e ti permette di rianalizzare dopo ogni correzione.",
     "upgradeCta": "Passa a Pro",
     "upgradeSub": "— analisi illimitate, scansioni multi-pagina approfondite, esportazioni PDF e link condivisibili.",
     "evidenceCaption": "Un verdetto reale, non una checklist. Ogni analisi viene valutata allo stesso modo.",
-    "proofNoCard": "Nessun account per il primo audit — 3 audit completi al mese dopo la registrazione",
+    "proofNoCard": "Nessuna carta di credito richiesta",
     "proofSpeed": "Report completo in circa 60 secondi",
     "proofSample": "Vedi un report di esempio reale"
   },
@@ -116,7 +116,11 @@
     "confirm": "Elimina definitivamente",
     "deleted": "Account eliminato",
     "deletedDesc": "Il tuo account e tutti i dati associati sono stati rimossi.",
-    "exported": "Dati esportati"
+    "exported": "Dati esportati",
+    "weeklyTitle": "Email di scansione settimanale",
+    "weeklyDesc": "Una nuova scansione automatica del tuo sito più recente ogni settimana. Disattiva le email qui o con il link di disiscrizione presente in ogni email.",
+    "weeklyToggle": "Email di scansione settimanale",
+    "weeklyFailed": "Impossibile salvare questa impostazione"
   },
   "footer": {
     "tagline": "Analisi di siti web con IA",
@@ -146,7 +150,7 @@
   },
   "pricing": {
     "title": "Prezzi semplici e onesti",
-    "subtitle": "Prova SiteScoper gratis — 3 scansioni al mese, senza carta. Quando sei pronto ad accelerare, passa a Pro.",
+    "subtitle": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese. Pro: 19 $/mese o 15 $/mese con fatturazione annuale (180 $).",
     "subtitlePro": "Sei su Pro — grazie per supportare SiteScoper. Gestisci o annulla il tuo piano in qualsiasi momento dal tuo account.",
     "startFree": "Inizia gratis",
     "goDashboard": "Vai al pannello",
@@ -167,18 +171,20 @@
     "trialSubAnnual": "Gratis per 7 giorni, poi 180 $/anno. Disdici quando vuoi prima della fine.",
     "freeNoChat": "Niente chat AI, export PDF o confronto con i concorrenti",
     "guaranteeTitle": "Garanzia soddisfatti o rimborsati 30 giorni",
-    "guaranteeBody": "Se SiteScoper non trova almeno tre correzioni utili, scrivici entro 30 giorni e rimborsiamo tutto. Senza moduli né domande.",
+    "guaranteeBody": "Sì — 30 giorni, senza domande. Scrivici e ti rimborsiamo l’intero importo.",
     "faqTitle": "Domande sui prezzi",
     "faq1q": "Serve una carta per provare SiteScoper?",
-    "faq1a": "No. Il piano gratuito include tre audit completi al mese senza carta. La carta serve solo per la prova Pro di 7 giorni.",
+    "faq1a": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese. La carta serve solo per iniziare la prova Pro di 7 giorni.",
     "faq2q": "Cosa succede quando finisce la prova?",
     "faq2a": "La fatturazione Pro parte automaticamente con il piano scelto. Disdici durante la prova dal tuo account e non ti verrà addebitato nulla.",
     "faq3q": "Posso disdire quando voglio?",
     "faq3a": "Sì, con un clic dal tuo account. L'accesso Pro continua fino alla fine del periodo già pagato.",
     "faq4q": "Qual è la differenza tra mensile e annuale?",
-    "faq4a": "Esattamente le stesse funzioni. L'annuale costa 180 $ all'anno, cioè 15 $ al mese: due mesi gratis rispetto al mensile.",
+    "faq4a": "Pro: 19 $/mese o 15 $/mese con fatturazione annuale (180 $).",
     "faq5q": "Offrite rimborsi?",
-    "faq5a": "Sì — 30 giorni, senza domande. Scrivici e rimborsiamo l'intero importo."
+    "faq5a": "Sì — 30 giorni, senza domande. Scrivici e ti rimborsiamo l’intero importo.",
+    "proPriceSummary": "Pro: 19 $/mese o 15 $/mese con fatturazione annuale (180 $).",
+    "proTrialNote": "Inizia con una prova gratuita di 7 giorni."
   },
   "landing": {
     "cta": {
@@ -194,9 +200,9 @@
       "q1": "In cosa siete diversi dagli altri tool SEO?",
       "a1": "La maggior parte dei tool SEO ti dà una checklist tecnica. SiteScoper agisce come uno stratega di prodotto senior — valuta il messaggio, il posizionamento, la value prop e i segnali di fiducia oltre alla tecnica. Un feedback vero e opinato che puoi davvero usare.",
       "q2": "Fate crawling di tutto il sito?",
-      "a2": "Facciamo crawling fino a 8 delle tue pagine più importanti — di solito home, pricing, features, docs, about e signup. Abbastanza contesto per capire il prodotto.",
+      "a2": "Facciamo crawling fino a 9 delle tue pagine più importanti — di solito home, pricing, features, docs, about e signup. Abbastanza contesto per capire il prodotto.",
       "q3": "Quanto costa?",
-      "a3": "Hai 3 scansioni gratis al mese senza carta. Per scansioni illimitate, simulazione prodotto, confronto competitor, export PDF e chat con il report, passa a SiteScoper Pro dalla pagina prezzi.",
+      "a3": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese. Audit illimitati, Site Watch, monitoraggio dei punteggi, confronto con i competitor, PDF e chat con il report.",
       "q4": "Quanto è accurato il feedback dell'IA?",
       "a4": "L'IA usa modelli di frontiera (GPT-5 / Gemini Pro) con prompt affinati da designer di prodotto esperti. Non è perfetta — ma trova problemi che anche i founder esperti si perdono.",
       "q5": "Posso esportare l'analisi?",
@@ -248,7 +254,7 @@
     },
     "categories": {
       "badge": "Cosa analizziamo",
-      "title": "20+ dimensioni di eccellenza web",
+      "title": "6–9 categorie di analisi, in ordine di priorità",
       "subtitle": "Andiamo ben oltre la SEO superficiale per valutare ciò che davvero fa convertire, trattenere e crescere un sito.",
       "c1t": "Prodotto & Value Prop",
       "c1d": "La tua value prop è chiara in 5 secondi? Il prodotto risolve un problema reale?",
@@ -282,7 +288,7 @@
       "f1t": "IA brutalmente onesta",
       "f1d": "Feedback vero di prodotto, non checklist SEO generiche. Come un partner YC che rivede il tuo sito.",
       "f2t": "Crawling multi-pagina",
-      "f2d": "Facciamo crawling fino a 8 delle pagine più importanti — pricing, features, docs, signup — per contesto profondo.",
+      "f2d": "Facciamo crawling fino a 9 delle pagine più importanti — pricing, features, docs, signup — per contesto profondo.",
       "f3t": "Insight di strategia",
       "f3d": "Posizionamento, messaggio, chiarezza della value prop, segnali di fiducia — analizzati da un'IA che capisce.",
       "f4t": "Audit SEO & tecnico",
@@ -299,7 +305,7 @@
     "whyPay": {
       "badge": "Prezzi semplici",
       "title": "Inizia gratis. Passa a Pro quando fai sul serio.",
-      "subtitle": "Ogni founder ha 3 scansioni gratis al mese. Lancia più veloce con SiteScoper Pro — scansioni illimitate, simulazione profonda, confronto, chat e PDF.",
+      "subtitle": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese. Audit illimitati, Site Watch, monitoraggio dei punteggi, confronto con i competitor, PDF e chat con il report.",
       "free": "Gratis",
       "pro": "Pro",
       "perMonth": "/mese",
@@ -317,11 +323,15 @@
       "pro4": "Chat col tuo report (IA)",
       "pro5": "Export PDF con un click",
       "pro6": "Cronologia illimitata e ricercabile",
-      "pro7": "Scansioni prioritarie con Gemini"
+      "pro7": "Scansioni prioritarie con Gemini",
+      "proPriceSummary": "Pro: 19 $/mese o 15 $/mese con fatturazione annuale (180 $).",
+      "proTrial": "Inizia con una prova gratuita di 7 giorni.",
+      "pro8": "Site Watch / monitoraggio settimanale",
+      "pro9": "Monitoraggio dei punteggi nel tempo"
     },
     "scope": {
       "title": "Cosa copre davvero un audit di SiteScoper",
-      "intro": "Ogni scansione esegue gli stessi quattro passaggi sulla tua pagina: lo stesso terreno che un consulente copre in un audit a pagamento, in circa un minuto e in linguaggio chiaro.",
+      "intro": "Ogni scansione esamina 6–9 categorie di analisi — lo stesso ambito di un audit a pagamento, in circa un minuto e in linguaggio chiaro.",
       "seo": {
         "title": "Audit SEO che indicano la correzione",
         "body": "Title, meta description, struttura dei titoli, tag canonici, link interni, dati strutturati e indicizzabilità. Invece di una tabella superato/non superato ottieni il title riscritto, il blocco schema mancante e il motivo per cui conta."
@@ -446,7 +456,13 @@
       "tabLinks": "Link",
       "tabPerf": "Perf.",
       "tabA11y": "A11y"
-    }
+    },
+    "fixPassOfferTitle": "Site Watch termina tra {{days}} giorni",
+    "fixPassOfferExpired": "Site Watch è terminato",
+    "fixPassOfferChanges": "{{count}} modifiche/regressioni dal tuo audit.",
+    "fixPassOfferCredit": "I tuoi 9 $ vengono scalati dal primo mese di Pro.",
+    "fixPassOfferReport": "Apri l’ultimo report",
+    "fixPassOfferCta": "Usa il mio credito Pro da 9 $"
   },
   "admin": {
     "title": "Pannello Admin — SiteScoper",
@@ -700,7 +716,9 @@
     "s7Title": "7. Minori",
     "s7Body": "SiteScoper non è destinato a utenti di età inferiore ai 13 anni. Non raccogliamo consapevolmente dati da minori.",
     "s8Title": "8. Modifiche alla presente informativa",
-    "s8Body": "Potremmo aggiornare periodicamente questa informativa. La data \"Ultimo aggiornamento\" in alto riflette le modifiche più recenti."
+    "s8Body": "Potremmo aggiornare periodicamente questa informativa. La data \"Ultimo aggiornamento\" in alto riflette le modifiche più recenti.",
+    "s9Title": "9. Misurazione pubblicitaria",
+    "s9Body": "Quando la misurazione di Google Ads è configurata, possiamo conservare gli ID dei clic pubblicitari e i parametri della campagna dalla prima pagina di arrivo e collegarli al primo audit, all’account e ai pagamenti per misurare registrazioni e acquisti. I tag e gli eventi di conversione di Google funzionano solo dove consentiti. Restano disattivati nelle regioni che richiedono il consenso o quando non può essere determinato; Global Privacy Control o un rifiuto esplicito li blocca ovunque. Puoi revocare l’autorizzazione tramite il segnale privacy del browser; l’attribuzione interna delle visite resta separata."
   },
   "legalTerms": {
     "title": "Termini di servizio",
@@ -924,7 +942,7 @@
       "faq4q": "In cosa si differenzia da Semrush, Ahrefs o SEOptimer?",
       "faq4a": "Questi strumenti sono eccellenti scanner basati su regole rivolti a professionisti SEO. SiteScoper è pensato per founder, indie hacker e piccole imprese che vogliono un elenco chiaro e prioritizzato di correzioni — non un foglio di calcolo di 200 righe.",
       "faq5q": "Esiste un audit sito web gratuito?",
-      "faq5a": "Sì. Ogni nuovo account riceve un audit gratuito così puoi vedere il report completo prima di effettuare l'upgrade.",
+      "faq5a": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese.",
       "ctaTitle": "Fai l'audit del tuo sito in 60 secondi",
       "ctaBody": "Gratis da provare, senza carta di credito. Scopri cosa segnala l'IA di SiteScoper sulla tua homepage prima del tuo prossimo lancio."
     },
@@ -1374,7 +1392,7 @@
   },
   "index": {
     "metaTitle": "Basta indovinare, inizia a crescere — Auditor AI per siti web in 60 secondi | SiteScoper",
-    "metaDescription": "SiteScoper è l'auditor AI per siti web che offre correzioni pratiche di UX e SEO in 60 secondi. Inizia gratis — 3 scansioni complete al mese, nessuna carta di credito.",
+    "metaDescription": "Il primo audit non richiede un account. Crea un account gratuito per 3 audit al mese. Report completo in circa 60 secondi.",
     "ogTitle": "Auditor UX AI e controllo SEO istantaneo | SiteScoper",
     "ogDescription": "Audit AI istantaneo di UX, SEO e conversioni del tuo sito. Le 3 correzioni davvero utili da fare questa settimana.",
     "visitSite": "Visita il sito",
@@ -1409,17 +1427,17 @@
     "upsellP3": "Export PDF e link di condivisione",
     "upsellP4": "Confronto diretto con i concorrenti",
     "upsellCta": "Inizia la prova gratuita di 7 giorni",
-    "upsellSub": "Poi 15 $/mese con pagamento annuale. Disdici quando vuoi, rimborso 30 giorni.",
+    "upsellSub": "Pro: 19 $/mese o 15 $/mese con fatturazione annuale (180 $). Garanzia di rimborso di 30 giorni, senza domande.",
     "anonUsedTitle": "Hai già usato il tuo audit gratuito",
     "anonUsedDesc": "Crea un account gratuito per fare altri audit e conservare i tuoi report.",
     "downloadNeedsAccount": "Scarica questo report — account gratuito",
     "guestGateTitle": "Il tuo report è pronto. Conservalo.",
     "guestGateBody": "Questo audit resta disponibile 24 ore. Crea un account gratuito e finirà direttamente nella tua dashboard: non perdi nulla.",
-    "guestGateP1": "Scarica questo report in PDF",
-    "guestGateP2": "Salvalo nella dashboard e rianalizza dopo le correzioni",
-    "guestGateP3": "Report personalizzati con il tuo marchio",
-    "guestGateP4": "Analizza altri siti",
-    "guestGateCta": "Crea un account gratuito per salvare e scaricare questo report",
+    "guestGateP1": "Salva questo report nella dashboard",
+    "guestGateP2": "Esegui 3 audit al mese",
+    "guestGateP3": "Conserva la cronologia dei report",
+    "guestGateP4": "Ripeti la scansione dopo ogni correzione",
+    "guestGateCta": "Crea un account gratuito per salvare questo report",
     "guestGateSub": "Nessuna carta. Ci vogliono circa 20 secondi."
   },
   "semrush": {
@@ -1537,7 +1555,7 @@
       },
       "trialAndAnnual": {
         "title": "Prova gratuita di 7 giorni, pagamento annuale e garanzia di rimborso",
-        "desc": "Pro ora inizia con una prova gratuita di 7 giorni. C'è un piano annuale da 180 $ (due mesi gratis, 15 $/mese) e ogni piano a pagamento è coperto da una garanzia di rimborso di 30 giorni. Online anche due nuove pagine di riferimento: un confronto degli strumenti di audit web con AI e una pagina di statistiche con fonti."
+        "desc": "Pro ora inizia con una prova gratuita di 7 giorni. C'è un piano annuale da 180 $ (due mesi gratis, 15 $/mese) e ogni piano a pagamento è coperto da una garanzia di rimborso di 30 giorni. Online anche due nuove pagine di riferimento: un confronto degli strumenti di audit web con AI e una pagina di statistiche con fonti. Garanzia di rimborso di 30 giorni, senza domande."
       },
       "moreLanguages": {
         "title": "SiteScoper ora parla 9 lingue",
@@ -1602,6 +1620,10 @@
       "findingLabels": {
         "title": "I risultati indicano controllo verificato o ipotesi IA",
         "desc": "Ogni risultato del report è etichettato per distinguere i problemi confermati tecnicamente dalle deduzioni dell'IA, e gli audit non presentano più statistiche senza fonte come fatti."
+      },
+      "preAdsFunnel": {
+        "title": "Un percorso più semplice dall’audit a Pro",
+        "desc": "Il primo audit resta senza account, prezzi e rimborsi sono coerenti, il Fix Pass da 9 $ ha una pagina pubblica e i report settimanali e promemoria di scadenza aiutano a seguire le correzioni."
       }
     }
   },
@@ -1747,7 +1769,21 @@
     "wildcardTitle": "Prova qualsiasi indirizzo",
     "wildcardDesc": "Il tuo account può sbloccare gli strumenti del Fix Pass per qualsiasi indirizzo. Inseriscine uno qui sotto.",
     "signedOutTitle": "Accedi per vedere il tuo Fix Pass",
-    "signedOutDesc": "Hai comprato il pass da 9 $? Accedi con la stessa email usata al pagamento e qui troverai le correzioni, il PDF e Site Watch."
+    "signedOutDesc": "Hai comprato il pass da 9 $? Accedi con la stessa email usata al pagamento e qui troverai le correzioni, il PDF e Site Watch.",
+    "salesTitle": "Correzioni pronte da incollare",
+    "salesSubtitle": "Trasforma l’audit in modifiche concrete senza un altro abbonamento.",
+    "salesCta": "Esegui prima il tuo audit gratuito.",
+    "salesCtaNote": "Il Fix Pass si acquista all’interno del report.",
+    "salesOneTime": "Pagamento unico",
+    "salesIncludes": "Cosa include",
+    "salesBenefit1": "Correzioni di codice pronte da incollare",
+    "salesBenefit2": "Esportazione PDF",
+    "salesBenefit3": "30 giorni di Site Watch",
+    "salesWhoTitle": "A chi è rivolto",
+    "salesWhoBody": "Ai founder che hanno già un report e vogliono applicare da soli le correzioni principali.",
+    "salesCompare": "Il Fix Pass è un potenziamento una tantum da 9 $ per un report; Pro costa 19 $/mese con audit illimitati e monitoraggio continuo.",
+    "salesSampleTitle": "Esempio di correzione del codice",
+    "salesSampleDesc": "Esempio illustrativo: il pass genera correzioni dal tuo audit."
   },
   "roastComparison": {
     "title": "Roast del sito web: quattro strumenti a confronto",

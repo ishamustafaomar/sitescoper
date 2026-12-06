@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { attributionSchema } from "@/lib/marketing-attribution";
 
 /**
  * Stores the result of a free, no-account audit for 24 hours so it can be
@@ -44,10 +45,18 @@ export const Route = createFileRoute("/api/public/save-anonymous-audit")({
             categories?: unknown;
             scrape_data?: unknown;
             custom_instructions?: string;
+            marketing_attribution?: unknown;
           };
 
           if (!body?.url || typeof body.url !== "string" || typeof body.overall_score !== "number") {
             return Response.json({ error: "Invalid payload" }, { status: 400 });
+          }
+
+          const attribution = typeof body.marketing_attribution === "undefined"
+            ? null
+            : attributionSchema.safeParse(body.marketing_attribution);
+          if (attribution && !attribution.success) {
+            return Response.json({ error: "Invalid attribution" }, { status: 400 });
           }
 
           const { error } = await supabaseAdmin.from("anonymous_audits").insert({
@@ -58,6 +67,7 @@ export const Route = createFileRoute("/api/public/save-anonymous-audit")({
             categories: (body.categories ?? []) as never,
             scrape_data: (body.scrape_data ?? null) as never,
             custom_instructions: body.custom_instructions?.trim() || null,
+            marketing_attribution: attribution?.success ? attribution.data : null,
           });
           if (error) throw error;
 

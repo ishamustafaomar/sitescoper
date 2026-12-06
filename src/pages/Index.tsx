@@ -34,6 +34,8 @@ import { useSubscription } from "@/hooks/useSubscription";
 import { StreamingProgress } from "@/components/StreamingProgress";
 import { QuickPreviewCard } from "@/components/AiExtras";
 import { hasUsedFreeAudit, markFreeAuditUsed, saveAnonymousAudit } from "@/lib/anon-audit";
+import { readLandingAttribution } from "@/lib/marketing-attribution";
+import { trackAdConversion } from "@/lib/ad-conversions";
 import { useExperiment } from "@/lib/ab";
 
 
@@ -115,6 +117,8 @@ const Index = () => {
       const result = await analyzeWebsite(data.markdown || "", url, data.images, data.detectedSections, instructions);
       setAnalysis(result);
       setStep("done");
+      void trackAdConversion("audit_completed");
+      const attribution = readLandingAttribution();
 
       const scrapePayload = {
         screenshot: data.screenshot,
@@ -141,6 +145,7 @@ const Index = () => {
           categories: result.categories,
           scrape_data: scrapePayload,
           custom_instructions: instructions.trim() || undefined,
+          marketing_attribution: attribution,
         });
         return;
       }
@@ -177,6 +182,7 @@ const Index = () => {
           categories: result.categories as any,
           custom_instructions: instructions.trim() || null,
           scrape_data: scrapePayload as any,
+          marketing_attribution: attribution as any,
         } as any);
     } catch (err: any) {
       console.error(err);
@@ -225,7 +231,7 @@ const Index = () => {
 
   const handleExportPDF = () => {
     if (!user) {
-      navigate("/auth");
+      document.getElementById("guest-signup")?.scrollIntoView({ behavior: "smooth", block: "center" });
       return;
     }
     if (analysis && currentUrl) {
@@ -316,14 +322,6 @@ const Index = () => {
                       </span>
                     </div>
 
-                    {!user && (
-                      <p className="mt-2 text-[12px] font-body">
-                        <Link to="/auth" className="text-foreground underline underline-offset-4 decoration-[hsl(var(--accent))] decoration-2 hover:text-[hsl(var(--accent))] transition-colors">
-                          {t("hero.createAccountCta", "Create a free account")}
-                        </Link>{" "}
-                        <span className="text-muted-foreground">{t("hero.createAccountSub", "— keeps your report history and lets you re-scan after every fix.")}</span>
-                      </p>
-                    )}
                     {user && !isPro && (
                       <p className="mt-2 text-[12px] font-body">
                         <Link to="/pricing" className="text-foreground underline underline-offset-4 decoration-[hsl(var(--accent))] decoration-2 hover:text-[hsl(var(--accent))] transition-colors">
@@ -476,6 +474,7 @@ const Index = () => {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.3 }}
+                  id="guest-signup"
                   className="border border-foreground bg-secondary p-6 md:p-8"
                 >
                   <h3 className="font-heading text-2xl mb-2">
@@ -549,7 +548,7 @@ const Index = () => {
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                     <span className="text-[12px] font-body text-muted-foreground">
-                      {t("index.upsellSub", "Then $15/mo billed yearly. Cancel any time, 30-day refund.")}
+                      {t("index.upsellSub", "Pro: $19/month, or $15/month billed yearly ($180). 30-day money-back guarantee, no questions asked.")}
                     </span>
                   </div>
                 </motion.div>

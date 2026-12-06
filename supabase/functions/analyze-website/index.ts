@@ -4,7 +4,7 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers":
-    "authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version, x-anon-session",
+    "authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version, x-anon-session, x-cron-secret, x-weekly-user-id",
 };
 
 serve(async (req) => {
@@ -16,7 +16,17 @@ serve(async (req) => {
     const authHeader = req.headers.get("Authorization");
     const anonSession = (req.headers.get("x-anon-session") || "").trim();
     let authorized = false;
-    if (authHeader?.startsWith("Bearer ")) {
+    const cronSecret = req.headers.get("x-cron-secret");
+    const weeklyUserId = req.headers.get("x-weekly-user-id") ?? "";
+    if (cronSecret && /^[0-9a-f-]{36}$/i.test(weeklyUserId)) {
+      const cronAdmin = createClient(
+        Deno.env.get("SUPABASE_URL")!,
+        Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
+      );
+      const { data: cronRow } = await cronAdmin.from("internal_cron_secret").select("secret").eq("id", 1).maybeSingle();
+      authorized = !!cronRow?.secret && cronRow.secret === cronSecret;
+    }
+    if (!authorized && authHeader?.startsWith("Bearer ")) {
       const sb = createClient(
         Deno.env.get("SUPABASE_URL")!,
         Deno.env.get("SUPABASE_ANON_KEY")!,

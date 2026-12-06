@@ -70,6 +70,11 @@ const Privacy = () => {
               <p>{t("legalPrivacy.s8Body")}</p>
             </div>
 
+            <div>
+              <h2 className="text-xl font-heading font-semibold mb-2">{t("legalPrivacy.s9Title")}</h2>
+              <p>{t("legalPrivacy.s9Body")}</p>
+            </div>
+
           </section>
         </motion.div>
       </main>

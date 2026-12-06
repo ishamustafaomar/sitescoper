@@ -2,12 +2,12 @@
 
 > AI website audit tool: paste a URL and get a scored report on UX, SEO, copy, conversion and speed in about 60 seconds, with fixes ranked by impact. First audit is free with no account.
 
-SiteScoper crawls up to 8 of a site's most important pages and uses frontier AI models to produce opinionated, prioritized recommendations rather than a 200-row checklist. Built for founders, indie hackers, marketers and small agencies. Pro ($19/month) adds unlimited audits, weekly Site Watch monitoring, Competitor Radar, PDF export and white-label reports. A $9 one-time Audit & Fix Pass unlocks generated fixes and 30 days of monitoring for a single site.
+SiteScoper crawls up to 9 of a site's most important pages and uses frontier AI models to produce opinionated, prioritized recommendations rather than a 200-row checklist. Built for founders, indie hackers, marketers and small agencies. Pro: $19/month, or $15/month billed yearly ($180), adds unlimited audits, weekly Site Watch monitoring, score tracking, Competitor Radar, PDF export and white-label reports. A $9 one-time Audit & Fix Pass unlocks generated fixes and 30 days of monitoring for a single site.
 
 ## Pages
 
 - [Home](/): Run a free AI website audit and see the product overview.
-- [Pricing](/pricing): Free plan with no card. Pro: $19/month or $180/year with a 7-day trial and 30-day refund. Audit & Fix Pass: $9 one-time.
+- [Pricing](/pricing): First audit needs no account. Create a free account for 3 audits a month. Pro: $19/month, or $15/month billed yearly ($180), with a 7-day trial and 30-day money-back guarantee, no questions asked. Audit & Fix Pass: $9 one-time.
 - [AI website audit tool](/ai-website-audit-tool): What the audit checks, how scoring works, and how it compares with Lighthouse and SEO crawlers.
 - [Best AI website audit tools 2026](/best-ai-website-audit-tools): Comparison of SiteScoper, Lighthouse, Semrush, Ahrefs, Screaming Frog and Clarity, with pricing and what each is best at.
 - [White-label SEO reports](/white-label-seo-reports): Branded PDF audit reports for agencies and freelancers.
