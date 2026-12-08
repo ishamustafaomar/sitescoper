@@ -71,6 +71,13 @@
       "when": 1796594489592,
       "tag": "0009_pre_ads_funnel_retention_attribution",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796771466022,
+      "tag": "0010_track_weekly_rescan_attempts",
+      "breakpoints": true
     }
   ]
 }

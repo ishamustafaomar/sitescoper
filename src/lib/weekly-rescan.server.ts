@@ -79,6 +79,7 @@ export async function runWeeklyRescans(options: {
   now: Date;
   cronSecret: string;
   sendEmail: (template: string, to: string, options: Record<string, any>) => Promise<unknown>;
+  runAudit?: typeof runEngine;
 }): Promise<number> {
   const { admin, now, cronSecret } = options;
   if (!cronSecret) return 0;
@@ -87,7 +88,7 @@ export async function runWeeklyRescans(options: {
       .select("id,user_id,website_id,url,overall_score,categories,created_at")
       .order("created_at", { ascending: false }).limit(500),
     admin.from("monitor_settings")
-      .select("user_id,weekly_rescan_email_enabled,last_weekly_rescan_at").limit(1000),
+      .select("user_id,weekly_rescan_email_enabled,last_weekly_rescan_at,last_weekly_rescan_attempt_at").limit(1000),
   ]);
   const settings = new Map((settingsRows ?? []).map((row) => [row.user_id, row]));
   const latestByUser = new Map<string, AnalysisRow>();
@@ -95,18 +96,28 @@ export async function runWeeklyRescans(options: {
     if (!latestByUser.has(row.user_id)) latestByUser.set(row.user_id, row);
   }
   const due = [...latestByUser.values()].filter((row) => {
-    const last = settings.get(row.user_id)?.last_weekly_rescan_at ?? row.created_at;
+    const userSettings = settings.get(row.user_id);
+    const last = userSettings?.last_weekly_rescan_attempt_at ?? userSettings?.last_weekly_rescan_at ?? row.created_at;
     return now.getTime() - new Date(last).getTime() >= WEEK_MS;
   }).sort((a, b) => {
-    const aLast = settings.get(a.user_id)?.last_weekly_rescan_at ?? a.created_at;
-    const bLast = settings.get(b.user_id)?.last_weekly_rescan_at ?? b.created_at;
+    const aSettings = settings.get(a.user_id);
+    const bSettings = settings.get(b.user_id);
+    const aLast = aSettings?.last_weekly_rescan_attempt_at ?? aSettings?.last_weekly_rescan_at ?? a.created_at;
+    const bLast = bSettings?.last_weekly_rescan_attempt_at ?? bSettings?.last_weekly_rescan_at ?? b.created_at;
     return new Date(aLast).getTime() - new Date(bLast).getTime();
   }).slice(0, MAX_WEEKLY_RESCANS);
 
   let completed = 0;
   for (const previous of due) {
     try {
-      const { scraped, analysis } = await runEngine(previous.url, previous.user_id, cronSecret);
+      // Record the attempt before scraping. Failures and interruptions then
+      // back off for a week instead of monopolizing every subsequent run.
+      await admin.from("monitor_settings").upsert({
+        user_id: previous.user_id,
+        last_weekly_rescan_attempt_at: now.toISOString(),
+      }, { onConflict: "user_id" });
+      const runAudit = options.runAudit ?? runEngine;
+      const { scraped, analysis } = await runAudit(previous.url, previous.user_id, cronSecret);
       const scrapeData = {
         screenshot: scraped.screenshot, metadata: scraped.metadata, links: scraped.links, images: scraped.images,
         image_suggestions: analysis.image_suggestions, site_category: analysis.site_category,

@@ -653,6 +653,7 @@ export type Database = {
           last_digest_at: string | null
           last_weekly_rescan_analysis_id: string | null
           last_weekly_rescan_at: string | null
+          last_weekly_rescan_attempt_at: string | null
           updated_at: string
           user_id: string
           weekly_rescan_email_enabled: boolean
@@ -664,6 +665,7 @@ export type Database = {
           last_digest_at?: string | null
           last_weekly_rescan_analysis_id?: string | null
           last_weekly_rescan_at?: string | null
+          last_weekly_rescan_attempt_at?: string | null
           updated_at?: string
           user_id: string
           weekly_rescan_email_enabled?: boolean
@@ -674,6 +676,7 @@ export type Database = {
           last_digest_at?: string | null
           last_weekly_rescan_analysis_id?: string | null
           last_weekly_rescan_at?: string | null
+          last_weekly_rescan_attempt_at?: string | null
           updated_at?: string
           user_id?: string
           weekly_rescan_email_enabled?: boolean

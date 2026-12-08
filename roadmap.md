@@ -1,5 +1,9 @@
 # Roadmap — Organic search growth (Sep 21, 2026)
 
+## Monitoring reliability fixes (Dec 8, 2026)
+- [x] Isolate each Fix Pass reminder so user lookup, Stripe credit and email failures cannot pause the shared monitoring job.
+- [x] Track weekly re-scan attempts separately from successes so a failing site cannot block the queue; two regression tests, typecheck and build passed.
+
 ## Regional consent and remaining funnel checks (Dec 6, 2026)
 - [x] Replace skip-tracking with regional per-purpose consent, update privacy in nine languages, and test regional/GPC/withdrawal behavior.
 - [x] Real /landing-page-audit guest flow returned successful scrape, analysis and temporary report; URL form verified above fold at 390×844.

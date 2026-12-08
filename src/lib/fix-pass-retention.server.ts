@@ -120,3 +120,44 @@ export async function retentionDetails(admin: SupabaseClient, pass: FixPassReten
     latestReportPath: latest?.id ? `/analysis/${latest.id}` : "/dashboard",
   };
 }
+
+export async function sendFixPassExpiryReminders(options: {
+  admin: SupabaseClient;
+  passes: FixPassRetentionRow[];
+  now: Date;
+  sendEmail: (template: string, to: string, options: Record<string, any>) => Promise<unknown>;
+  ensureCredit?: typeof ensureFixPassProCredit;
+  getDetails?: typeof retentionDetails;
+}): Promise<number> {
+  const ensureCredit = options.ensureCredit ?? ensureFixPassProCredit;
+  const getDetails = options.getDetails ?? retentionDetails;
+  let sent = 0;
+
+  for (const pass of options.passes) {
+    try {
+      const { data: authUser } = await options.admin.auth.admin.getUserById(pass.user_id);
+      const email = authUser?.user?.email;
+      if (!email) continue;
+      const details = await getDetails(options.admin, pass);
+      await ensureCredit(options.admin, pass, email);
+      await options.sendEmail("fix-pass-expiry", email, {
+        templateData: {
+          changeCount: details.changeCount,
+          reportUrl: `https://sitescoper.com${details.latestReportPath}`,
+          daysLeft: 5,
+        },
+        idempotencyKey: `fix-pass-expiry-${pass.id}`,
+      });
+      await options.admin.from("fix_passes")
+        .update({ day_25_email_sent_at: options.now.toISOString() })
+        .eq("id", pass.id);
+      sent += 1;
+    } catch (error) {
+      // A customer lookup, Stripe or delivery failure is local to this reminder.
+      // Never let it pause monitor checks, digests and weekly re-scans for everyone.
+      console.error("Fix Pass expiry reminder failed", pass.id, error);
+    }
+  }
+
+  return sent;
+}
