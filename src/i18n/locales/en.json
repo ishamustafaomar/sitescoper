@@ -1480,7 +1480,9 @@
     "title": "Technical SEO",
     "rescanToPopulate": "Re-scan this site to populate technical SEO checks.",
     "healthTitle": "Technical SEO health",
-    "passingLabel": "passing"
+    "passingLabel": "passing",
+    "unverified": "Not checked",
+    "unverifiedNote": "Some checks couldn't be read from this page and are left out of the score rather than marked as missing."
   },
   "scoreTrend": {
     "title": "Score over time",

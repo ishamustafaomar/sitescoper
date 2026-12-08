@@ -1,7 +1,7 @@
-import { CheckCircle2, XCircle, Shield } from "lucide-react";
+import { CheckCircle2, XCircle, Shield, HelpCircle } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-interface Check { name: string; passed: boolean; detail: string }
+interface Check { name: string; passed: boolean; detail: string; status?: "unverified"; evidence?: string }
 interface Props { report?: { score: number; checks: Check[] } | null }
 
 export function TechSeoPanel({ report }: Props) {
@@ -16,8 +16,10 @@ export function TechSeoPanel({ report }: Props) {
       </div>
     );
   }
-  const passed = report.checks.filter((c) => c.passed).length;
-  const total = report.checks.length;
+  const verified = report.checks.filter((c) => c.status !== "unverified");
+  const passed = verified.filter((c) => c.passed).length;
+  const total = verified.length;
+  const unverifiedCount = report.checks.length - total;
   const score = report.score;
   const scoreColor = score >= 80 ? "text-accent" : score >= 50 ? "text-primary" : "text-destructive";
 
@@ -33,20 +35,35 @@ export function TechSeoPanel({ report }: Props) {
         </div>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-        {report.checks.map((c) => (
-          <div key={c.name} className="flex items-start gap-2 p-2.5 rounded-lg bg-muted/30">
-            {c.passed ? (
-              <CheckCircle2 className="h-4 w-4 text-accent mt-0.5 shrink-0" />
-            ) : (
-              <XCircle className="h-4 w-4 text-destructive mt-0.5 shrink-0" />
-            )}
-            <div className="min-w-0">
-              <p className="text-xs font-heading font-medium">{c.name}</p>
-              <p className="text-[11px] text-muted-foreground font-body truncate">{c.detail}</p>
-            </div>
-          </div>
-        ))}
+        {report.checks.map((c) => {
+          const unverified = c.status === "unverified";
+          return (
+            <details key={c.name} className="group p-2.5 rounded-lg bg-muted/30">
+              <summary className="flex items-start gap-2 cursor-pointer list-none">
+                {unverified ? (
+                  <HelpCircle className="h-4 w-4 text-muted-foreground mt-0.5 shrink-0" />
+                ) : c.passed ? (
+                  <CheckCircle2 className="h-4 w-4 text-accent mt-0.5 shrink-0" />
+                ) : (
+                  <XCircle className="h-4 w-4 text-destructive mt-0.5 shrink-0" />
+                )}
+                <div className="min-w-0">
+                  <p className="text-xs font-heading font-medium">{c.name}</p>
+                  <p className="text-[11px] text-muted-foreground font-body truncate">
+                    {unverified ? t("techSeo.unverified") : c.detail}
+                  </p>
+                </div>
+              </summary>
+              {c.evidence && (
+                <p className="mt-1.5 pl-6 text-[10px] text-muted-foreground font-body break-all">{c.evidence}</p>
+              )}
+            </details>
+          );
+        })}
       </div>
+      {unverifiedCount > 0 && (
+        <p className="text-[11px] text-muted-foreground font-body">{t("techSeo.unverifiedNote")}</p>
+      )}
     </div>
   );
 }

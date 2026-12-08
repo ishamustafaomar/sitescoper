@@ -1480,7 +1480,9 @@
     "title": "SEO tecnico",
     "rescanToPopulate": "Riscansiona questo sito per popolare i controlli SEO tecnici.",
     "healthTitle": "Stato di salute SEO tecnico",
-    "passingLabel": "superati"
+    "passingLabel": "superati",
+    "unverified": "Non verificato",
+    "unverifiedNote": "Alcuni controlli non sono stati letti da questa pagina e sono esclusi dal punteggio invece di risultare mancanti."
   },
   "scoreTrend": {
     "title": "Punteggio nel tempo",

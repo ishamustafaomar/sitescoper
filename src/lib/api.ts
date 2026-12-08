@@ -35,7 +35,7 @@ export interface ScrapeResult {
   tech_seo?: TechSeoReport;
 }
 
-export interface TechSeoCheck { name: string; passed: boolean; detail: string; }
+export interface TechSeoCheck { name: string; passed: boolean; detail: string; status?: "unverified"; evidence?: string; }
 export interface TechSeoReport { score: number; checks: TechSeoCheck[]; }
 
 export interface ScrapeProgressEvent { type: "progress"; step: string; label: string; percent: number; }

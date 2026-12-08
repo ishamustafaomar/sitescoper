@@ -1480,7 +1480,9 @@
     "title": "Technische SEO",
     "rescanToPopulate": "Scan deze site opnieuw om technische SEO-controles te vullen.",
     "healthTitle": "Technische SEO-gezondheid",
-    "passingLabel": "geslaagd"
+    "passingLabel": "geslaagd",
+    "unverified": "Niet gecontroleerd",
+    "unverifiedNote": "Sommige controles konden op deze pagina niet worden gelezen en tellen niet mee in de score, in plaats van als ontbrekend te worden gemarkeerd."
   },
   "scoreTrend": {
     "title": "Score in de tijd",

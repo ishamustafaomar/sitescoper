@@ -9,54 +9,59 @@ const corsHeaders = {
 
 const FIRECRAWL_V2 = "https://api.firecrawl.dev/v2";
 
-// Lightweight tech-SEO checks computed from raw HTML — runs fast, before AI.
-// These are deterministic and don't need an LLM call.
-function runTechSeoChecks(html: string, url: string): {
+// Lightweight tech-SEO checks — deterministic, no AI.
+// Reads the raw page HTML first, falls back to the parsed page metadata (the
+// same data the Page Info card shows), and marks a check "unverified" instead
+// of failing it when the HTML we received has no <head> to inspect.
+type TechCheck = { name: string; passed: boolean; detail: string; status?: "unverified"; evidence?: string };
+function metaVal(meta: any, ...keys: string[]): string {
+  for (const k of keys) {
+    const v = meta?.[k];
+    const s = Array.isArray(v) ? v[0] : v;
+    if (typeof s === "string" && s.trim()) return s.trim();
+  }
+  return "";
+}
+function runTechSeoChecks(html: string, url: string, meta: any = {}): {
   score: number;
-  checks: { name: string; passed: boolean; detail: string }[];
+  checks: TechCheck[];
 } {
-  const checks: { name: string; passed: boolean; detail: string }[] = [];
-  const lower = (html || "").toLowerCase();
-  const titleMatch = html.match(/<title[^>]*>([^<]+)<\/title>/i);
-  const title = titleMatch?.[1]?.trim() || "";
-  checks.push({
-    name: "Title tag",
-    passed: title.length >= 10 && title.length <= 70,
-    detail: title ? `${title.length} chars` : "missing",
-  });
-  const descMatch = html.match(/<meta[^>]+name=["']description["'][^>]*content=["']([^"']*)["']/i);
-  const desc = descMatch?.[1]?.trim() || "";
-  checks.push({
-    name: "Meta description",
-    passed: desc.length >= 50 && desc.length <= 170,
-    detail: desc ? `${desc.length} chars` : "missing",
-  });
+  html = html || "";
+  const checks: TechCheck[] = [];
+  const hasHead = /<head\b/i.test(html) || /<title\b/i.test(html);
+  const add = (name: string, found: boolean, ok: boolean, detail: string, source: string) => {
+    if (!found && !hasHead) {
+      checks.push({ name, passed: false, status: "unverified", detail: "not checked (page head unavailable)", evidence: `No <head> in HTML received for ${url}` });
+    } else {
+      checks.push({ name, passed: ok, detail, evidence: `${source} · ${url}` });
+    }
+  };
+  const htmlTitle = html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1]?.trim() || "";
+  const title = htmlTitle || metaVal(meta, "title", "ogTitle", "og:title");
+  add("Title tag", !!title, title.length >= 10 && title.length <= 70, title ? `${title.length} chars` : "missing", htmlTitle ? "raw HTML" : "page metadata");
+  const htmlDesc = html.match(/<meta[^>]+name=["']description["'][^>]*content=["']([^"']*)["']/i)?.[1]?.trim()
+    || html.match(/<meta[^>]+content=["']([^"']*)["'][^>]*name=["']description["']/i)?.[1]?.trim() || "";
+  const desc = htmlDesc || metaVal(meta, "description", "ogDescription", "og:description");
+  add("Meta description", !!desc, desc.length >= 50 && desc.length <= 170, desc ? `${desc.length} chars` : "missing", htmlDesc ? "raw HTML" : "page metadata");
   const h1Count = (html.match(/<h1\b/gi) || []).length;
-  checks.push({
-    name: "Single H1",
-    passed: h1Count === 1,
-    detail: `${h1Count} H1 tags`,
-  });
-  const hasViewport = /<meta[^>]+name=["']viewport["']/i.test(html);
-  checks.push({ name: "Viewport meta", passed: hasViewport, detail: hasViewport ? "present" : "missing" });
-  const hasLang = /<html[^>]+\blang=["'][^"']+["']/i.test(html);
-  checks.push({ name: "HTML lang attr", passed: hasLang, detail: hasLang ? "present" : "missing" });
-  const hasCanonical = /<link[^>]+rel=["']canonical["']/i.test(html);
-  checks.push({ name: "Canonical link", passed: hasCanonical, detail: hasCanonical ? "present" : "missing" });
-  const hasOg = /<meta[^>]+property=["']og:title["']/i.test(html);
-  checks.push({ name: "Open Graph tags", passed: hasOg, detail: hasOg ? "present" : "missing" });
+  checks.push({ name: "Single H1", passed: h1Count === 1, detail: `${h1Count} H1 tags`, evidence: `rendered HTML · ${url}` });
+  const viewport = /<meta[^>]+name=["']viewport["']/i.test(html) || !!metaVal(meta, "viewport");
+  add("Viewport meta", viewport, viewport, viewport ? "present" : "missing", "HTML/metadata");
+  const lang = /<html[^>]+\blang=["'][^"']+["']/i.test(html) || !!metaVal(meta, "language", "lang");
+  add("HTML lang attr", lang, lang, lang ? "present" : "missing", "HTML/metadata");
+  const canonical = /<link[^>]+rel=["']canonical["']/i.test(html) || !!metaVal(meta, "canonical", "canonicalUrl");
+  add("Canonical link", canonical, canonical, canonical ? "present" : "missing", "HTML/metadata");
+  const og = /<meta[^>]+property=["']og:title["']/i.test(html) || !!metaVal(meta, "ogTitle", "og:title");
+  add("Open Graph tags", og, og, og ? "present" : "missing", "HTML/metadata");
   const isHttps = url.startsWith("https://");
   checks.push({ name: "HTTPS", passed: isHttps, detail: isHttps ? "secure" : "not HTTPS" });
   const imgs = html.match(/<img\b[^>]*>/gi) || [];
   const imgsWithAlt = imgs.filter((t) => /\balt\s*=\s*["'][^"']+["']/i.test(t)).length;
   const altCoverage = imgs.length === 0 ? 1 : imgsWithAlt / imgs.length;
-  checks.push({
-    name: "Image alt text",
-    passed: altCoverage >= 0.8,
-    detail: imgs.length === 0 ? "no images" : `${imgsWithAlt}/${imgs.length} have alt`,
-  });
-  const passed = checks.filter((c) => c.passed).length;
-  const score = Math.round((passed / checks.length) * 100);
+  checks.push({ name: "Image alt text", passed: altCoverage >= 0.8, detail: imgs.length === 0 ? "no images" : `${imgsWithAlt}/${imgs.length} have alt` });
+  const verified = checks.filter((c) => c.status !== "unverified");
+  const passed = verified.filter((c) => c.passed).length;
+  const score = verified.length ? Math.round((passed / verified.length) * 100) : 0;
   return { score, checks };
 }
 
@@ -506,7 +511,7 @@ serve(async (req) => {
           const scrapeHome = async (waitFor: number) => {
             const data = await firecrawlRequest("/scrape", {
               url: inputUrl,
-              formats: ["markdown", "html", "screenshot", "links"],
+              formats: ["markdown", "html", "rawHtml", "screenshot", "links"],
               onlyMainContent: false,
               waitFor,
             }, FIRECRAWL_API_KEY);
@@ -545,7 +550,7 @@ serve(async (req) => {
 
           // Tier 1: fast deterministic tech-SEO checks (no AI)
           sendProgress("tech_seo", "Running tech SEO checks", 30);
-          const techSeo = runTechSeoChecks(homeResult.html || "", inputUrl!);
+          const techSeo = runTechSeoChecks(homeResult.rawHtml || homeResult.html || "", inputUrl!, homeResult.metadata);
           send({ type: "tech_seo", data: techSeo });
 
           // Step 2: map site

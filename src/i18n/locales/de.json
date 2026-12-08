@@ -1480,7 +1480,9 @@
     "title": "Technisches SEO",
     "rescanToPopulate": "Scanne diese Website erneut, um technische SEO-Checks zu erhalten.",
     "healthTitle": "Technischer SEO-Zustand",
-    "passingLabel": "bestanden"
+    "passingLabel": "bestanden",
+    "unverified": "Nicht geprüft",
+    "unverifiedNote": "Einige Prüfungen konnten auf dieser Seite nicht gelesen werden und fließen nicht in die Punktzahl ein, statt als fehlend markiert zu werden."
   },
   "scoreTrend": {
     "title": "Score im Zeitverlauf",

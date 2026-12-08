@@ -1480,7 +1480,9 @@
     "title": "技術的SEO",
     "rescanToPopulate": "このサイトを再スキャンして技術的SEOチェックを実行してください。",
     "healthTitle": "技術的SEOの健全性",
-    "passingLabel": "合格"
+    "passingLabel": "合格",
+    "unverified": "未確認",
+    "unverifiedNote": "このページから読み取れなかった項目は「欠落」とせず、スコアから除外しています。"
   },
   "scoreTrend": {
     "title": "スコアの推移",

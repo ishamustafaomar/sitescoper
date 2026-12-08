@@ -1480,7 +1480,9 @@
     "title": "SEO técnico",
     "rescanToPopulate": "Reanalise este site para preencher as verificações técnicas de SEO.",
     "healthTitle": "Saúde técnica de SEO",
-    "passingLabel": "aprovadas"
+    "passingLabel": "aprovadas",
+    "unverified": "Não verificado",
+    "unverifiedNote": "Algumas verificações não puderam ser lidas nesta página e ficam fora da pontuação em vez de aparecerem como ausentes."
   },
   "scoreTrend": {
     "title": "Pontuação ao longo do tempo",

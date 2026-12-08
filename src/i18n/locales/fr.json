@@ -1480,7 +1480,9 @@
     "title": "SEO technique",
     "rescanToPopulate": "Relancez une analyse de ce site pour remplir les contrôles SEO techniques.",
     "healthTitle": "État de santé SEO technique",
-    "passingLabel": "réussis"
+    "passingLabel": "réussis",
+    "unverified": "Non vérifié",
+    "unverifiedNote": "Certains contrôles n'ont pas pu être lus sur cette page : ils sont exclus du score au lieu d'être marqués comme manquants."
   },
   "scoreTrend": {
     "title": "Score dans le temps",

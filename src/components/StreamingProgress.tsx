@@ -107,8 +107,8 @@ export function StreamingProgress({ step, url, percent, label, techSeo }: Props)
             <div className="grid grid-cols-2 gap-1.5">
               {techSeo.checks.map((c) => (
                 <div key={c.name} className="flex items-center gap-1.5 text-[11px] font-body">
-                  <span className={c.passed ? "text-[hsl(var(--score-good))]" : "text-[hsl(var(--score-bad))]"}>
-                    {c.passed ? "✓" : "✗"}
+                  <span className={c.status === "unverified" ? "text-muted-foreground" : c.passed ? "text-[hsl(var(--score-good))]" : "text-[hsl(var(--score-bad))]"}>
+                    {c.status === "unverified" ? "?" : c.passed ? "✓" : "✗"}
                   </span>
                   <span className="truncate">{c.name}</span>
                 </div>

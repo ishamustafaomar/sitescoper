@@ -1480,7 +1480,9 @@
     "title": "Techniczne SEO",
     "rescanToPopulate": "Zeskanuj ponownie tę stronę, aby uzupełnić kontrole technicznego SEO.",
     "healthTitle": "Kondycja technicznego SEO",
-    "passingLabel": "zaliczonych"
+    "passingLabel": "zaliczonych",
+    "unverified": "Nie sprawdzono",
+    "unverifiedNote": "Niektórych testów nie udało się odczytać z tej strony, więc nie liczą się do wyniku zamiast być oznaczone jako brakujące."
   },
   "scoreTrend": {
     "title": "Wynik w czasie",
