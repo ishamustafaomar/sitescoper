@@ -141,12 +141,12 @@ async function scrapeRaw(url: string): Promise<{ markdown: string; html: string 
     const res = await fetch("https://api.firecrawl.dev/v2/scrape", {
       method: "POST",
       headers: { Authorization: `Bearer ${FIRECRAWL_API_KEY}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ url, formats: ["markdown", "html"], onlyMainContent: false }),
+      body: JSON.stringify({ url, formats: ["markdown", "rawHtml", "html"], onlyMainContent: false }),
     });
     const data = await res.json();
     if (!res.ok) return `Fetch failed: ${data.error || res.status}`;
     const result = data.data || data;
-    return { markdown: (result.markdown || "").slice(0, 30000), html: (result.html || "").slice(0, 60000) };
+    return { markdown: (result.markdown || "").slice(0, 30000), html: (result.rawHtml || result.html || "").slice(0, 60000) };
   } catch (e) {
     console.error("scrapeRaw error", e);
     return "Fetch error: request failed";
@@ -215,13 +215,13 @@ async function rescanSection(url: string, keyword: string): Promise<string> {
     const res = await fetch("https://api.firecrawl.dev/v2/scrape", {
       method: "POST",
       headers: { Authorization: `Bearer ${FIRECRAWL_API_KEY}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ url, formats: ["markdown", "html"], onlyMainContent: false }),
+      body: JSON.stringify({ url, formats: ["markdown", "rawHtml", "html"], onlyMainContent: false }),
     });
     const data = await res.json();
     if (!res.ok) return `Rescan failed: ${data.error || res.status}`;
     const result = data.data || data;
     const md: string = (result.markdown || "").slice(0, 30000);
-    const html: string = (result.html || "").slice(0, 30000);
+    const html: string = (result.rawHtml || result.html || "").slice(0, 30000);
 
     // Find candidate paragraphs / headings matching the keyword
     const kw = keyword.toLowerCase().split(/\s+/)[0];

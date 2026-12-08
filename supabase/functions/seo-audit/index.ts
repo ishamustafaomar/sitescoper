@@ -281,7 +281,7 @@ Deno.serve(async (req) => {
       headers: { 'Authorization': `Bearer ${fcKey}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         url,
-        formats: ['html', 'links'],
+        formats: ['rawHtml', 'html', 'links'],
         onlyMainContent: false,
       }),
     });
@@ -295,7 +295,7 @@ Deno.serve(async (req) => {
     }
 
     const doc = fcJson.data ?? fcJson;
-    const html: string = doc.html ?? doc.rawHtml ?? '';
+    const html: string = doc.rawHtml || doc.html || '';
     const metadata = doc.metadata ?? {};
     const finalUrl = metadata.sourceURL ?? metadata.url ?? url;
 

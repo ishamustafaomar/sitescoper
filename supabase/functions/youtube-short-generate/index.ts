@@ -70,12 +70,12 @@ async function auditTargetSite(url: string): Promise<{ facts: RealFact[]; title:
   const r = await fetch("https://api.firecrawl.dev/v2/scrape", {
     method: "POST",
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ url, formats: ["html"], onlyMainContent: false }),
+    body: JSON.stringify({ url, formats: ["rawHtml", "html"], onlyMainContent: false }),
   });
   if (!r.ok) return { facts: [], title: "", description: "" };
   const j = await r.json();
   const doc = j.data ?? j;
-  const html: string = doc.html ?? doc.rawHtml ?? "";
+  const html: string = doc.rawHtml || doc.html || "";
   if (!html) return { facts: [], title: "", description: "" };
 
   const headMatch = html.match(/<head[\s\S]*?<\/head>/i);
