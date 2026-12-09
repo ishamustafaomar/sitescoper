@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
-import { Globe, Search, Sparkles, FileText, Eye, Brain, Layers, CheckCircle2, Shield } from "lucide-react";
+import { Globe, Sparkles, FileText, Eye, Brain, Layers, CheckCircle2, Shield, ChevronDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import type { TechSeoReport } from "@/lib/api";
+import { TechSeoCheckElements } from "@/components/TechSeoCheckElements";
 
 interface Props {
   step: "scraping" | "analyzing";
@@ -104,15 +105,41 @@ export function StreamingProgress({ step, url, percent, label, techSeo }: Props)
               </div>
               <span className="text-xs font-heading font-semibold tabular-nums">{techSeo.score}/100</span>
             </div>
+            {techSeo.checks.some((c) => !c.passed && c.status !== "unverified") && (
+              <p className="mb-2 text-[11px] font-body text-muted-foreground">{t("techSeo.fixWhileWaiting")}</p>
+            )}
             <div className="grid grid-cols-2 gap-1.5">
-              {techSeo.checks.map((c) => (
-                <div key={c.name} className="flex items-center gap-1.5 text-[11px] font-body">
-                  <span className={c.status === "unverified" ? "text-muted-foreground" : c.passed ? "text-[hsl(var(--score-good))]" : "text-[hsl(var(--score-bad))]"}>
-                    {c.status === "unverified" ? "?" : c.passed ? "✓" : "✗"}
-                  </span>
-                  <span className="truncate">{c.name}</span>
-                </div>
-              ))}
+              {techSeo.checks.map((c) => {
+                const unverified = c.status === "unverified";
+                if (c.passed && !unverified) {
+                  return (
+                    <div key={c.name} className="flex items-center gap-1.5 text-[11px] font-body">
+                      <span className="text-[hsl(var(--score-good))]">✓</span>
+                      <span className="truncate">{c.name}</span>
+                    </div>
+                  );
+                }
+                return (
+                  <details
+                    key={c.name}
+                    className={`group col-span-2 rounded-lg border px-2.5 py-2 ${unverified ? "border-border bg-muted/20" : "border-destructive/20 bg-destructive/5"}`}
+                  >
+                    <summary className="flex cursor-pointer list-none items-start gap-1.5 text-[11px] font-body">
+                      <span className={unverified ? "text-muted-foreground" : "text-destructive"}>{unverified ? "?" : "✗"}</span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-heading font-medium">{c.name}</span>
+                        <span className="block text-muted-foreground">{unverified ? t("techSeo.unverified") : c.detail}</span>
+                        <span className="mt-0.5 block text-[10px] text-primary">{t("techSeo.reviewDetails")}</span>
+                      </span>
+                      <ChevronDown className="mt-0.5 h-3.5 w-3.5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+                    </summary>
+                    <div className="ml-5 mt-1">
+                      <TechSeoCheckElements check={c} />
+                      {c.evidence && <p className="mt-2 break-all text-[10px] font-body text-muted-foreground">{c.evidence}</p>}
+                    </div>
+                  </details>
+                );
+              })}
             </div>
           </motion.div>
         )}

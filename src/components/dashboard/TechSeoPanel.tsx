@@ -1,8 +1,10 @@
 import { CheckCircle2, XCircle, Shield, HelpCircle } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-interface Check { name: string; passed: boolean; detail: string; status?: "unverified"; evidence?: string }
-interface Props { report?: { score: number; checks: Check[] } | null }
+import type { TechSeoCheck } from "@/lib/api";
+import { TechSeoCheckElements } from "@/components/TechSeoCheckElements";
+
+interface Props { report?: { score: number; checks: TechSeoCheck[] } | null }
 
 export function TechSeoPanel({ report }: Props) {
   const { t } = useTranslation();
@@ -54,9 +56,12 @@ export function TechSeoPanel({ report }: Props) {
                   </p>
                 </div>
               </summary>
-              {c.evidence && (
-                <p className="mt-1.5 pl-6 text-[10px] text-muted-foreground font-body break-all">{c.evidence}</p>
-              )}
+              <div className="pl-6">
+                <TechSeoCheckElements check={c} />
+                {c.evidence && (
+                  <p className="mt-1.5 text-[10px] text-muted-foreground font-body break-all">{c.evidence}</p>
+                )}
+              </div>
             </details>
           );
         })}

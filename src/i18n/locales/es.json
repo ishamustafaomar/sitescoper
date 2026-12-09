@@ -1482,7 +1482,14 @@
     "healthTitle": "Estado técnico del SEO",
     "passingLabel": "aprobados",
     "unverified": "No comprobado",
-    "unverifiedNote": "Algunas comprobaciones no se pudieron leer en esta página y no cuentan en la puntuación, en lugar de marcarse como ausentes."
+    "unverifiedNote": "Algunas comprobaciones no se pudieron leer en esta página y no cuentan en la puntuación, en lugar de marcarse como ausentes.",
+    "fixWhileWaiting": "Empieza por estas correcciones concretas mientras termina el análisis profundo de IA.",
+    "reviewDetails": "Ver detalles",
+    "elementsToReview": "Elementos exactos que debes revisar",
+    "currentValue": "Valor actual",
+    "imageLabel": "Imagen {{number}}",
+    "headingLabel": "Encabezado H1 {{number}}",
+    "moreElements": "+{{count}} más no mostrados"
   },
   "scoreTrend": {
     "title": "Puntuación a lo largo del tiempo",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "Preferencias regionales de cookies",
         "desc": "La publicidad espera tu permiso donde se solicita, con ajustes separados de analítica y publicidad."
+      },
+      "precheckDetails": {
+        "title": "Detalles prácticos de la pre-comprobación",
+        "desc": "Las comprobaciones técnicas fallidas ahora muestran las imágenes, encabezados y metadatos exactos que debes corregir mientras termina el resto de la auditoría."
       }
     }
   },

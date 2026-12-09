@@ -7,6 +7,7 @@ export type ChangelogEntry = {
 
 // Add new big changes at the top. `id` must be stable & unique.
 export const CHANGELOG: ChangelogEntry[] = [
+  { id: "2026-12-09-precheck-details", date: "2026-12-09", titleKey: "changelog.entries.precheckDetails.title", descKey: "changelog.entries.precheckDetails.desc" },
   { id: "2026-12-06-regional-consent", date: "2026-12-06", titleKey: "changelog.entries.regionalConsent.title", descKey: "changelog.entries.regionalConsent.desc" },
   { id: "2026-12-06-pre-ads-funnel", date: "2026-12-06", titleKey: "changelog.entries.preAdsFunnel.title", descKey: "changelog.entries.preAdsFunnel.desc" },
   { id: "2026-10-27-finding-labels", date: "2026-10-27", titleKey: "changelog.entries.findingLabels.title", descKey: "changelog.entries.findingLabels.desc" },

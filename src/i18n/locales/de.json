@@ -1482,7 +1482,14 @@
     "healthTitle": "Technischer SEO-Zustand",
     "passingLabel": "bestanden",
     "unverified": "Nicht geprüft",
-    "unverifiedNote": "Einige Prüfungen konnten auf dieser Seite nicht gelesen werden und fließen nicht in die Punktzahl ein, statt als fehlend markiert zu werden."
+    "unverifiedNote": "Einige Prüfungen konnten auf dieser Seite nicht gelesen werden und fließen nicht in die Punktzahl ein, statt als fehlend markiert zu werden.",
+    "fixWhileWaiting": "Beginne mit diesen konkreten Korrekturen, während die vertiefte KI-Analyse läuft.",
+    "reviewDetails": "Details ansehen",
+    "elementsToReview": "Konkrete Elemente zur Überprüfung",
+    "currentValue": "Aktueller Wert",
+    "imageLabel": "Bild {{number}}",
+    "headingLabel": "H1-Überschrift {{number}}",
+    "moreElements": "+{{count}} weitere nicht angezeigt"
   },
   "scoreTrend": {
     "title": "Score im Zeitverlauf",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "Regionale Cookie-Auswahl",
         "desc": "Werbung wartet in Einwilligungsregionen auf deine Auswahl; Analyse und Werbung haben eigene Einstellungen."
+      },
+      "precheckDetails": {
+        "title": "Umsetzbare Details im Pre-Check",
+        "desc": "Fehlgeschlagene technische Checks zeigen jetzt die genauen Bilder, Überschriften und Metadaten zur Korrektur, während der Rest des Audits läuft."
       }
     }
   },

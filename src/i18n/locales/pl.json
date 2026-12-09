@@ -1482,7 +1482,14 @@
     "healthTitle": "Kondycja technicznego SEO",
     "passingLabel": "zaliczonych",
     "unverified": "Nie sprawdzono",
-    "unverifiedNote": "Niektórych testów nie udało się odczytać z tej strony, więc nie liczą się do wyniku zamiast być oznaczone jako brakujące."
+    "unverifiedNote": "Niektórych testów nie udało się odczytać z tej strony, więc nie liczą się do wyniku zamiast być oznaczone jako brakujące.",
+    "fixWhileWaiting": "Zacznij od tych konkretnych poprawek, zanim zakończy się pogłębiona analiza AI.",
+    "reviewDetails": "Zobacz szczegóły",
+    "elementsToReview": "Dokładne elementy do sprawdzenia",
+    "currentValue": "Obecna wartość",
+    "imageLabel": "Obraz {{number}}",
+    "headingLabel": "Nagłówek H1 {{number}}",
+    "moreElements": "+{{count}} kolejnych niepokazanych"
   },
   "scoreTrend": {
     "title": "Wynik w czasie",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "Regionalne wybory cookie",
         "desc": "Reklamy czekają na zgodę w odpowiednich regionach, z osobnymi ustawieniami analityki i reklam."
+      },
+      "precheckDetails": {
+        "title": "Praktyczne szczegóły wstępnej kontroli",
+        "desc": "Niezaliczone kontrole techniczne pokazują teraz dokładne obrazy, nagłówki i metadane do poprawienia, zanim zakończy się reszta audytu."
       }
     }
   },

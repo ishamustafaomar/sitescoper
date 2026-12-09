@@ -1482,7 +1482,14 @@
     "healthTitle": "技術的SEOの健全性",
     "passingLabel": "合格",
     "unverified": "未確認",
-    "unverifiedNote": "このページから読み取れなかった項目は「欠落」とせず、スコアから除外しています。"
+    "unverifiedNote": "このページから読み取れなかった項目は「欠落」とせず、スコアから除外しています。",
+    "fixWhileWaiting": "詳細なAI分析が完了する間に、これらの具体的な修正から始められます。",
+    "reviewDetails": "詳細を見る",
+    "elementsToReview": "確認すべき具体的な要素",
+    "currentValue": "現在の値",
+    "imageLabel": "画像 {{number}}",
+    "headingLabel": "H1見出し {{number}}",
+    "moreElements": "ほか {{count}} 件は非表示"
   },
   "scoreTrend": {
     "title": "スコアの推移",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "地域別Cookie設定",
         "desc": "同意対象地域では広告は選択を待ち、分析と広告を個別に設定できます。"
+      },
+      "precheckDetails": {
+        "title": "修正につながる事前チェック詳細",
+        "desc": "不合格の技術チェックで、監査の完了を待つ間に修正すべき画像、見出し、メタデータを具体的に確認できるようになりました。"
       }
     }
   },

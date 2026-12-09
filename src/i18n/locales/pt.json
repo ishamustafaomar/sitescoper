@@ -1482,7 +1482,14 @@
     "healthTitle": "Saúde técnica de SEO",
     "passingLabel": "aprovadas",
     "unverified": "Não verificado",
-    "unverifiedNote": "Algumas verificações não puderam ser lidas nesta página e ficam fora da pontuação em vez de aparecerem como ausentes."
+    "unverifiedNote": "Algumas verificações não puderam ser lidas nesta página e ficam fora da pontuação em vez de aparecerem como ausentes.",
+    "fixWhileWaiting": "Comece por estas correções concretas enquanto a análise aprofundada de IA termina.",
+    "reviewDetails": "Ver detalhes",
+    "elementsToReview": "Elementos exatos a revisar",
+    "currentValue": "Valor atual",
+    "imageLabel": "Imagem {{number}}",
+    "headingLabel": "Título H1 {{number}}",
+    "moreElements": "+{{count}} mais não mostrados"
   },
   "scoreTrend": {
     "title": "Pontuação ao longo do tempo",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "Escolhas regionais de cookies",
         "desc": "Publicidade aguarda a sua escolha nas regiões aplicáveis, com definições separadas para análise e publicidade."
+      },
+      "precheckDetails": {
+        "title": "Detalhes práticos da pré-verificação",
+        "desc": "As verificações técnicas falhadas agora mostram as imagens, os títulos e os metadados exatos a corrigir enquanto o resto da auditoria termina."
       }
     }
   },

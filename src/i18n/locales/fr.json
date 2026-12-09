@@ -1482,7 +1482,14 @@
     "healthTitle": "État de santé SEO technique",
     "passingLabel": "réussis",
     "unverified": "Non vérifié",
-    "unverifiedNote": "Certains contrôles n'ont pas pu être lus sur cette page : ils sont exclus du score au lieu d'être marqués comme manquants."
+    "unverifiedNote": "Certains contrôles n'ont pas pu être lus sur cette page : ils sont exclus du score au lieu d'être marqués comme manquants.",
+    "fixWhileWaiting": "Commencez par ces corrections précises pendant que l’analyse IA approfondie se termine.",
+    "reviewDetails": "Voir les détails",
+    "elementsToReview": "Éléments exacts à examiner",
+    "currentValue": "Valeur actuelle",
+    "imageLabel": "Image {{number}}",
+    "headingLabel": "Titre H1 {{number}}",
+    "moreElements": "+{{count}} autres non affichés"
   },
   "scoreTrend": {
     "title": "Score dans le temps",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "Choix régionaux de cookies",
         "desc": "La publicité attend votre accord dans les régions concernées, avec des choix distincts pour statistiques et publicité."
+      },
+      "precheckDetails": {
+        "title": "Détails exploitables du pré-contrôle",
+        "desc": "Les contrôles techniques échoués révèlent désormais les images, titres et métadonnées exacts à corriger pendant que le reste de votre audit se termine."
       }
     }
   },

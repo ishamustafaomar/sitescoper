@@ -1482,7 +1482,14 @@
     "healthTitle": "Stato di salute SEO tecnico",
     "passingLabel": "superati",
     "unverified": "Non verificato",
-    "unverifiedNote": "Alcuni controlli non sono stati letti da questa pagina e sono esclusi dal punteggio invece di risultare mancanti."
+    "unverifiedNote": "Alcuni controlli non sono stati letti da questa pagina e sono esclusi dal punteggio invece di risultare mancanti.",
+    "fixWhileWaiting": "Inizia da queste correzioni precise mentre l’analisi IA approfondita viene completata.",
+    "reviewDetails": "Vedi dettagli",
+    "elementsToReview": "Elementi precisi da controllare",
+    "currentValue": "Valore attuale",
+    "imageLabel": "Immagine {{number}}",
+    "headingLabel": "Titolo H1 {{number}}",
+    "moreElements": "+{{count}} altri non mostrati"
   },
   "scoreTrend": {
     "title": "Punteggio nel tempo",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "Scelte cookie regionali",
         "desc": "La pubblicità attende il consenso nelle regioni interessate, con scelte separate per analisi e pubblicità."
+      },
+      "precheckDetails": {
+        "title": "Dettagli pratici del pre-controllo",
+        "desc": "I controlli tecnici non superati mostrano ora le immagini, i titoli e i metadati esatti da correggere mentre il resto dell’audit viene completato."
       }
     }
   },

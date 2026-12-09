@@ -13,7 +13,16 @@ const FIRECRAWL_V2 = "https://api.firecrawl.dev/v2";
 // Reads the raw page HTML first, falls back to the parsed page metadata (the
 // same data the Page Info card shows), and marks a check "unverified" instead
 // of failing it when the HTML we received has no <head> to inspect.
-type TechCheck = { name: string; passed: boolean; detail: string; status?: "unverified"; evidence?: string };
+type TechElement = { kind: "image" | "heading" | "metadata"; index: number; value: string };
+type TechCheck = {
+  name: string;
+  passed: boolean;
+  detail: string;
+  status?: "unverified";
+  evidence?: string;
+  elements?: TechElement[];
+  elementTotal?: number;
+};
 function metaVal(meta: any, ...keys: string[]): string {
   for (const k of keys) {
     const v = meta?.[k];
@@ -29,22 +38,55 @@ function runTechSeoChecks(html: string, url: string, meta: any = {}): {
   html = html || "";
   const checks: TechCheck[] = [];
   const hasHead = /<head\b/i.test(html) || /<title\b/i.test(html);
-  const add = (name: string, found: boolean, ok: boolean, detail: string, source: string) => {
+  const clip = (value: string, max = 240) => value.replace(/\s+/g, " ").trim().slice(0, max);
+  const attr = (tag: string, name: string): string => {
+    const match = tag.match(new RegExp(`\\b${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`, "i"));
+    return clip(match?.[1] || match?.[2] || match?.[3] || "");
+  };
+  const elementProps = (elements?: TechElement[], elementTotal?: number) =>
+    elements?.length ? { elements: elements.slice(0, 5), elementTotal: elementTotal ?? elements.length } : {};
+  const add = (name: string, found: boolean, ok: boolean, detail: string, source: string, elements?: TechElement[]) => {
     if (!found && !hasHead) {
       checks.push({ name, passed: false, status: "unverified", detail: "not checked (page head unavailable)", evidence: `No <head> in HTML received for ${url}` });
     } else {
-      checks.push({ name, passed: ok, detail, evidence: `${source} · ${url}` });
+      checks.push({ name, passed: ok, detail, evidence: `${source} · ${url}`, ...elementProps(elements) });
     }
   };
   const htmlTitle = html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1]?.trim() || "";
   const title = htmlTitle || metaVal(meta, "title", "ogTitle", "og:title");
-  add("Title tag", !!title, title.length >= 10 && title.length <= 70, title ? `${title.length} chars` : "missing", htmlTitle ? "raw HTML" : "page metadata");
+  const titleOk = title.length >= 10 && title.length <= 70;
+  add(
+    "Title tag",
+    !!title,
+    titleOk,
+    title ? `${title.length} chars` : "missing",
+    htmlTitle ? "raw HTML" : "page metadata",
+    !titleOk && title ? [{ kind: "metadata", index: 1, value: clip(title) }] : undefined,
+  );
   const htmlDesc = html.match(/<meta[^>]+name=["']description["'][^>]*content=["']([^"']*)["']/i)?.[1]?.trim()
     || html.match(/<meta[^>]+content=["']([^"']*)["'][^>]*name=["']description["']/i)?.[1]?.trim() || "";
   const desc = htmlDesc || metaVal(meta, "description", "ogDescription", "og:description");
-  add("Meta description", !!desc, desc.length >= 50 && desc.length <= 170, desc ? `${desc.length} chars` : "missing", htmlDesc ? "raw HTML" : "page metadata");
+  const descOk = desc.length >= 50 && desc.length <= 170;
+  add(
+    "Meta description",
+    !!desc,
+    descOk,
+    desc ? `${desc.length} chars` : "missing",
+    htmlDesc ? "raw HTML" : "page metadata",
+    !descOk && desc ? [{ kind: "metadata", index: 1, value: clip(desc, 300) }] : undefined,
+  );
+  const h1Texts = Array.from(html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi), (match) =>
+    clip((match[1] || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&")),
+  );
   const h1Count = (html.match(/<h1\b/gi) || []).length;
-  checks.push({ name: "Single H1", passed: h1Count === 1, detail: `${h1Count} H1 tags`, evidence: `rendered HTML · ${url}` });
+  const h1Elements = h1Texts.map((value, index) => ({ kind: "heading" as const, index: index + 1, value }));
+  checks.push({
+    name: "Single H1",
+    passed: h1Count === 1,
+    detail: `${h1Count} H1 tags`,
+    evidence: `rendered HTML · ${url}`,
+    ...(h1Count === 1 ? {} : elementProps(h1Elements, h1Count)),
+  });
   const viewport = /<meta[^>]+name=["']viewport["']/i.test(html) || !!metaVal(meta, "viewport");
   add("Viewport meta", viewport, viewport, viewport ? "present" : "missing", "HTML/metadata");
   const lang = /<html[^>]+\blang=["'][^"']+["']/i.test(html) || !!metaVal(meta, "language", "lang");
@@ -56,9 +98,22 @@ function runTechSeoChecks(html: string, url: string, meta: any = {}): {
   const isHttps = url.startsWith("https://");
   checks.push({ name: "HTTPS", passed: isHttps, detail: isHttps ? "secure" : "not HTTPS" });
   const imgs = html.match(/<img\b[^>]*>/gi) || [];
-  const imgsWithAlt = imgs.filter((t) => /\balt\s*=\s*["'][^"']+["']/i.test(t)).length;
+  const missingAltImgs = imgs
+    .map((tag, index) => ({ tag, index }))
+    .filter(({ tag }) => !attr(tag, "alt"));
+  const imgsWithAlt = imgs.length - missingAltImgs.length;
   const altCoverage = imgs.length === 0 ? 1 : imgsWithAlt / imgs.length;
-  checks.push({ name: "Image alt text", passed: altCoverage >= 0.8, detail: imgs.length === 0 ? "no images" : `${imgsWithAlt}/${imgs.length} have alt` });
+  const imageElements = missingAltImgs.map(({ tag, index }) => ({
+    kind: "image" as const,
+    index: index + 1,
+    value: attr(tag, "src") || clip(tag),
+  }));
+  checks.push({
+    name: "Image alt text",
+    passed: altCoverage >= 0.8,
+    detail: imgs.length === 0 ? "no images" : `${imgsWithAlt}/${imgs.length} have alt`,
+    ...(altCoverage >= 0.8 ? {} : elementProps(imageElements, missingAltImgs.length)),
+  });
   const verified = checks.filter((c) => c.status !== "unverified");
   const passed = verified.filter((c) => c.passed).length;
   const score = verified.length ? Math.round((passed / verified.length) * 100) : 0;

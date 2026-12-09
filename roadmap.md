@@ -1,5 +1,9 @@
 # Roadmap — Organic search growth (Sep 21, 2026)
 
+## Actionable pre-check details (Dec 9, 2026)
+- [x] Show exact failing image URLs, H1 text and metadata inside the live pre-check and saved report, with five-item caps and all nine locales.
+- [x] Deploy the scrape function and verify airadar.day's live pre-check lists its missing-alt images without browser errors; frontend remains unpublished.
+
 ## Monitoring reliability fixes (Dec 8, 2026)
 - [x] Isolate each Fix Pass reminder so user lookup, Stripe credit and email failures cannot pause the shared monitoring job.
 - [x] Track weekly re-scan attempts separately from successes so a failing site cannot block the queue; two regression tests, typecheck and build passed.

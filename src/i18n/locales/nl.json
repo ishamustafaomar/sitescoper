@@ -1482,7 +1482,14 @@
     "healthTitle": "Technische SEO-gezondheid",
     "passingLabel": "geslaagd",
     "unverified": "Niet gecontroleerd",
-    "unverifiedNote": "Sommige controles konden op deze pagina niet worden gelezen en tellen niet mee in de score, in plaats van als ontbrekend te worden gemarkeerd."
+    "unverifiedNote": "Sommige controles konden op deze pagina niet worden gelezen en tellen niet mee in de score, in plaats van als ontbrekend te worden gemarkeerd.",
+    "fixWhileWaiting": "Begin met deze concrete fixes terwijl de diepere AI-analyse wordt afgerond.",
+    "reviewDetails": "Details bekijken",
+    "elementsToReview": "Exacte elementen om te controleren",
+    "currentValue": "Huidige waarde",
+    "imageLabel": "Afbeelding {{number}}",
+    "headingLabel": "H1-kop {{number}}",
+    "moreElements": "+{{count}} andere niet weergegeven"
   },
   "scoreTrend": {
     "title": "Score in de tijd",
@@ -1640,6 +1647,10 @@
       "regionalConsent": {
         "title": "Regionale cookiekeuzes",
         "desc": "Advertenties wachten op je keuze in toestemmingsregio’s, met aparte instellingen voor analyse en advertenties."
+      },
+      "precheckDetails": {
+        "title": "Direct bruikbare pre-checkdetails",
+        "desc": "Mislukte technische controles tonen nu exact welke afbeeldingen, koppen en metadata je kunt verbeteren terwijl de rest van de audit wordt afgerond."
       }
     }
   },
